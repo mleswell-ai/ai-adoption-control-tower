@@ -1,0 +1,69 @@
+{
+  "org": "org_104",
+  "menu_id": "M1",
+  "function": "Finance",
+  "mode": "agent-session check (Haiku sub-agent), not a live run",
+  "status": "complete",
+  "problems": [],
+  "run_id": "RUN-f8f666d421d1",
+  "steps": 7,
+  "tokens_in": 27551,
+  "tokens_out": 819,
+  "stop": "end_turn",
+  "error": "",
+  "facts": 58,
+  "hypotheses": [
+    {
+      "factor": "worry or job security",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Worry about AI and job security may be part of what sits behind the Finance adoption status. The change in the worry score is {F36}, and the November worry scores are {F49} for senior staff and {F43} for associates.",
+      "evidence_for": [
+        "F36",
+        "F49",
+        "F43"
+      ],
+      "evidence_against": [],
+      "would_settle": "A comparison of the Finance worry change with the firm-wide worry change over the same months, and a check of the role-level pattern across more months."
+    },
+    {
+      "factor": "seeing value",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "A lower sense of AI value may be part of the picture. The change in the see-value score is {F38}, and the November see-value scores are {F45} for associates and {F51} for senior staff.",
+      "evidence_for": [
+        "F38",
+        "F45",
+        "F51"
+      ],
+      "evidence_against": [],
+      "would_settle": "The firm-wide see-value change over the same months, and whether the Finance usage fall is concentrated in the same role levels."
+    },
+    {
+      "factor": "champion coverage",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Thin champion coverage may limit peer support in Finance, where coverage is {F30}. The Finance gap to the rest of the firm is {F13}.",
+      "evidence_for": [
+        "F30",
+        "F13"
+      ],
+      "evidence_against": [
+        "F31"
+      ],
+      "would_settle": "Champion coverage and weekly active rate for Finance compared with firm-wide coverage over the same weeks. Legal coverage is lower, so coverage alone may not separate Finance from other functions."
+    },
+    {
+      "factor": "overdue condition or control",
+      "about": "C-009",
+      "support": "not_supported",
+      "statement": "An overdue control may be unlikely to explain the Finance stall, as the one Finance condition on record appears to have been closed before its due date.",
+      "evidence_for": [],
+      "evidence_against": [
+        "F39",
+        "F40"
+      ],
+      "would_settle": "A full list of Finance conditions with their closure dates, to confirm there are no other open conditions."
+    }
+  ]
+}

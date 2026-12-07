@@ -1,0 +1,79 @@
+{
+  "org": "org_107",
+  "menu_id": "M1",
+  "function": "Finance",
+  "mode": "agent-session check (Haiku sub-agent), not a live run",
+  "status": "complete",
+  "problems": [],
+  "run_id": "RUN-335272527dcf",
+  "steps": 6,
+  "tokens_in": 22542,
+  "tokens_out": 812,
+  "stop": "end_turn",
+  "error": "",
+  "facts": 42,
+  "hypotheses": [
+    {
+      "factor": "worry or job security",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Finance staff may be more worried about AI and their jobs than before, which may sit alongside the stalled weekly active rate in {F11}.",
+      "evidence_for": [
+        "F37"
+      ],
+      "evidence_against": [],
+      "would_settle": "A pulse cut for Finance by role level, with the same measure for the rest of the firm over the same months."
+    },
+    {
+      "factor": "confidence or ability",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Finance confidence in using AI may have fallen, and staff may feel less safe saying AI is not working, which could go with the change in weekly active rate in {F12}.",
+      "evidence_for": [
+        "F35",
+        "F36"
+      ],
+      "evidence_against": [],
+      "would_settle": "Finance usage split by role level for the latest block, set against the pulse measures by role level."
+    },
+    {
+      "factor": "seeing value",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Finance may be seeing less value in AI, which could be linked to the change in weekly active rate in {F12}.",
+      "evidence_for": [
+        "F38"
+      ],
+      "evidence_against": [],
+      "would_settle": "Pulse scores for Finance by role level, compared with the rest of the firm."
+    },
+    {
+      "factor": "overdue condition or control",
+      "about": "C-009",
+      "support": "mixed",
+      "statement": "The training condition on the linked use case was marked done before its due date, in the week given in {F39}. The stall began in the week given in {F14}. The timing may connect the two, but the data does not show a connection.",
+      "evidence_for": [
+        "F14",
+        "F39"
+      ],
+      "evidence_against": [
+        "F41",
+        "F42"
+      ],
+      "would_settle": "Records of when Finance staff completed the basics module, set against the weekly active rate for the weeks around the closure."
+    },
+    {
+      "factor": "champion coverage",
+      "about": "Finance",
+      "support": "not_supported",
+      "statement": "Champion coverage in Finance is in the lower range across functions, but Legal has lower coverage and is on target, so coverage alone may not explain the stall.",
+      "evidence_for": [
+        "F30"
+      ],
+      "evidence_against": [
+        "F31"
+      ],
+      "would_settle": "Finance usage split by champion status, which was suppressed in this run."
+    }
+  ]
+}

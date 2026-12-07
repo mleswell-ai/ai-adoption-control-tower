@@ -1,0 +1,269 @@
+{
+ "status": "complete",
+ "runtime_status": "complete",
+ "problems": [],
+ "question": {
+  "menu_id": "M5",
+  "slots": {
+   "use_case": "UC-004"
+  },
+  "question": "What is the exposure from the conditions, risks or events linked to UC-004?"
+ },
+ "snapshot": ".",
+ "report": {
+  "status": "complete",
+  "hypotheses": [
+   {
+    "factor": "overdue condition or control",
+    "about": "C-007",
+    "support": "supported",
+    "statement": "The data protection impact assessment condition for UC-004 is still open and is {F5} days past its recorded due date of {F15}. The use case may be running without a required control, which could leave the firm exposed on data protection.",
+    "evidence_for": [
+     "F5",
+     "F15"
+    ],
+    "evidence_against": [],
+    "would_settle": "The Legal lead confirming whether the assessment is in progress, and whether UC-004 use should continue until it is complete."
+   },
+   {
+    "factor": "other",
+    "about": "R-001",
+    "support": "supported",
+    "statement": "The risk that summaries miss a non-standard clause and a lawyer relies on them may be the largest listed exposure linked to UC-004. It is open with a score of {F7} (likelihood {F16}, impact {F17}). The score is at or above the firm threshold of {F13}, and the impact sits at the override level of {F14}. A review is recorded for {F18}.",
+    "evidence_for": [
+     "F7",
+     "F8",
+     "F13",
+     "F14",
+     "F16",
+     "F17",
+     "F18"
+    ],
+    "evidence_against": [],
+    "would_settle": "The Legal lead confirming whether the current controls reduce likelihood, and whether the review on the recorded date will re-score the risk."
+   },
+   {
+    "factor": "benefit evidence",
+    "about": "UC-004",
+    "support": "supported",
+    "statement": "The claimed hours for UC-004 are {F4} and may lack a baseline, so they are not counted in the verified net hours of {F1}. Benefit claims for this use case may therefore be unsupported, and the exposure on the value side may be that the claimed benefit cannot be relied on.",
+    "evidence_for": [
+     "F4",
+     "F1"
+    ],
+    "evidence_against": [],
+    "would_settle": "A baseline for the Legal function being verified by the Legal lead, so the claim can be tested."
+   }
+  ],
+  "no_finding_reason": "",
+  "not_checked": [
+   "Conditions C-006 and C-008 linked to UC-004 were not looked up.",
+   "Benefit claims B-016 to B-020 were not looked up individually.",
+   "Events EV-0005, EV-0006, EV-0019, EV-0020 and EV-0026 linked to UC-004 were not looked up.",
+   "Adoption and usage for the Legal function were not checked."
+  ],
+  "flags_for_people": [
+   "Legal lead: decide whether UC-004 should continue while the data protection impact assessment is overdue.",
+   "Legal lead: verify or set a baseline for the UC-004 benefit claim.",
+   "Legal lead: confirm the review of R-001 goes ahead on the recorded date."
+  ],
+  "question": {
+   "menu_id": "M5",
+   "slots": {
+    "use_case": "UC-004"
+   },
+   "question": "What is the exposure from the conditions, risks or events linked to UC-004?"
+  },
+  "usage": {
+   "steps": 5,
+   "tokens_in": 13895,
+   "tokens_out": 676,
+   "seconds": 2.541,
+   "stop_reason": "end_turn"
+  }
+ },
+ "facts": [
+  {
+   "id": "F1",
+   "measure": "verified net hours (capacity, not cash)",
+   "group": "Firm",
+   "period": "as of 2026-11-29",
+   "value": 3903,
+   "unit": "hours",
+   "source": "data/benefits_log.csv",
+   "call": "value_risk_summary#2"
+  },
+  {
+   "id": "F2",
+   "measure": "cautious scenario",
+   "group": "Firm",
+   "period": "as of 2026-11-29",
+   "value": 1951,
+   "unit": "hours",
+   "source": "data/config.json",
+   "call": "value_risk_summary#2"
+  },
+  {
+   "id": "F3",
+   "measure": "downside scenario",
+   "group": "Firm",
+   "period": "as of 2026-11-29",
+   "value": 975,
+   "unit": "hours",
+   "source": "data/config.json",
+   "call": "value_risk_summary#2"
+  },
+  {
+   "id": "F4",
+   "measure": "unverified claimed hours (not counted)",
+   "group": "UC-004",
+   "period": "as of 2026-11-29",
+   "value": 412,
+   "unit": "hours",
+   "source": "data/benefits_log.csv",
+   "call": "value_risk_summary#2"
+  },
+  {
+   "id": "F5",
+   "measure": "days overdue",
+   "group": "C-007",
+   "period": "as of 2026-11-29",
+   "value": 29,
+   "unit": "days",
+   "source": "data/conditions.csv",
+   "call": "value_risk_summary#2"
+  },
+  {
+   "id": "F6",
+   "measure": "days overdue",
+   "group": "C-015",
+   "period": "as of 2026-11-29",
+   "value": 15,
+   "unit": "days",
+   "source": "data/conditions.csv",
+   "call": "value_risk_summary#2"
+  },
+  {
+   "id": "F7",
+   "measure": "risk score (likelihood x impact)",
+   "group": "R-001",
+   "period": "as of 2026-11-29",
+   "value": 15,
+   "unit": "score",
+   "source": "data/risks.csv",
+   "call": "value_risk_summary#2"
+  },
+  {
+   "id": "F8",
+   "measure": "risk impact",
+   "group": "R-001",
+   "period": "as of 2026-11-29",
+   "value": 5,
+   "unit": "impact on a 1 to 5 scale",
+   "source": "data/risks.csv",
+   "call": "value_risk_summary#2"
+  },
+  {
+   "id": "F9",
+   "measure": "risk score (likelihood x impact)",
+   "group": "R-003",
+   "period": "as of 2026-11-29",
+   "value": 12,
+   "unit": "score",
+   "source": "data/risks.csv",
+   "call": "value_risk_summary#2"
+  },
+  {
+   "id": "F10",
+   "measure": "risk impact",
+   "group": "R-003",
+   "period": "as of 2026-11-29",
+   "value": 4,
+   "unit": "impact on a 1 to 5 scale",
+   "source": "data/risks.csv",
+   "call": "value_risk_summary#2"
+  },
+  {
+   "id": "F11",
+   "measure": "risk score (likelihood x impact)",
+   "group": "R-002",
+   "period": "as of 2026-11-29",
+   "value": 10,
+   "unit": "score",
+   "source": "data/risks.csv",
+   "call": "value_risk_summary#2"
+  },
+  {
+   "id": "F12",
+   "measure": "risk impact",
+   "group": "R-002",
+   "period": "as of 2026-11-29",
+   "value": 5,
+   "unit": "impact on a 1 to 5 scale",
+   "source": "data/risks.csv",
+   "call": "value_risk_summary#2"
+  },
+  {
+   "id": "F13",
+   "measure": "risk threshold",
+   "group": "Firm",
+   "period": "as of 2026-11-29",
+   "value": 12,
+   "unit": "score",
+   "source": "data/config.json",
+   "call": "value_risk_summary#2"
+  },
+  {
+   "id": "F14",
+   "measure": "risk impact override (always listed at this impact or more)",
+   "group": "Firm",
+   "period": "as of 2026-11-29",
+   "value": 5,
+   "unit": "impact on a 1 to 5 scale",
+   "source": "data/config.json",
+   "call": "value_risk_summary#2"
+  },
+  {
+   "id": "F15",
+   "measure": "due_date",
+   "group": "C-007",
+   "period": "as recorded",
+   "value": "2026-10-31",
+   "unit": "date or text",
+   "source": "data/conditions.csv",
+   "call": "item_lookup#3"
+  },
+  {
+   "id": "F16",
+   "measure": "likelihood",
+   "group": "R-001",
+   "period": "as recorded",
+   "value": 3,
+   "unit": "number",
+   "source": "data/risks.csv",
+   "call": "item_lookup#4"
+  },
+  {
+   "id": "F17",
+   "measure": "impact",
+   "group": "R-001",
+   "period": "as recorded",
+   "value": 5,
+   "unit": "number",
+   "source": "data/risks.csv",
+   "call": "item_lookup#4"
+  },
+  {
+   "id": "F18",
+   "measure": "review_date",
+   "group": "R-001",
+   "period": "as recorded",
+   "value": "2026-12-15",
+   "unit": "date or text",
+   "source": "data/risks.csv",
+   "call": "item_lookup#4"
+  }
+ ],
+ "insufficient": [],
+ "checked_at": "2026-12-06T17:20:35+00:00"
+}

@@ -1,0 +1,23 @@
+Ledgerline Research Ltd (fictional) - Customer Terms of Service (synthetic document for Fictional Services)
+Version 3.1
+
+1. Definitions and scope
+Fees are payable annually in advance and are exclusive of VAT, which shall be added at the prevailing rate.
+Standard support is available between 09:00 and 17:30 UK time on Business Days, excluding bank holidays in England.
+
+2. Customer data and model training
+The Supplier shall not use Customer Data, including prompts, inputs and outputs, to train, retrain or improve any machine learning or foundation model.
+
+3. Retention and deletion
+Inputs and outputs are retained for no longer than thirty (30) days for the purpose of abuse monitoring, after which they are permanently deleted.
+
+4. Where data is processed
+Data at rest and in transit remains within the Supplier's UK region. Support access from outside the UK is not permitted.
+
+5. Sub-processors
+The Supplier uses a single cloud hosting sub-processor and a single support ticketing sub-processor, both identified in the Data Processing Addendum.
+
+6. General
+Nothing in this Agreement limits or excludes liability for death or personal injury caused by negligence, or for fraud or fraudulent misrepresentation.
+Standard support is available between 09:00 and 17:30 UK time on Business Days, excluding bank holidays in England.
+This Agreement and any dispute or claim arising out of or in connection with it shall be governed by and construed in accordance with the law of England and Wales.

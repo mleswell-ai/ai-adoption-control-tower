@@ -1,0 +1,3 @@
+date 2026-12-07, no model, synthetic data, commit: see RESULTS.md (fault 5 only, re-run after its target text was moved to blocks() in core/reviewer.py; the full t35 run in t35.txt is the measured record)
+CAUGHT  5 pass accepted with a major finding  [core/reviewer.py]  assertion or error, exit 1
+1 of 1 deliberate faults caught

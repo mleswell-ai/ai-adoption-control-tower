@@ -1,0 +1,32 @@
+﻿Checking Fictional Services data against data-dictionary.md
+
+  PASS  config.json                
+  PASS  rules/rules.json           valid JSON (contents tested in T07)
+  PASS  staff.csv                  1500 rows
+  PASS  usage_weekly.csv           39000 rows
+  PASS  pulse_monthly.csv          4050 rows
+  PASS  capability_results.csv     2761 rows
+  PASS  use_case_backlog.csv       30 rows
+  PASS  use_case_register.csv      12 rows
+  PASS  conditions.csv             20 rows
+  PASS  benefits_log.csv           60 rows
+  PASS  risks.csv                  10 rows
+  PASS  approvals.csv              0 rows
+  PASS  intake_answers.csv         0 rows
+  PASS  routing.csv                6 rows
+  PASS  decision_log.csv           0 rows
+  PASS  data_v2/copilot_usage_export.csv 39000 rows
+  PASS  data_v2/pulse_comments.csv 1600 rows
+  PASS  data_v2/champion_log.csv   1039 rows
+  PASS  data_v2/helpdesk_tickets.csv 556 rows
+  PASS  data_v2/events.csv         28 rows
+  PASS  data_v2/idea_submissions.csv 5 rows
+  PASS  data_v2/benefit_claims.csv 61 rows
+  PASS  data_v2/licence_costs.csv  24 rows
+  PASS  data_v2/past_decisions.csv 7 rows
+  PASS  data_v2/arrivals.csv       32 rows
+  PASS  data_v2/text_labels_open.csv 3148 rows
+  PASS  data_v2/vendor_terms/index.csv 9 rows
+  PASS  data/codebook.json         11 codes
+
+28 of 28 files PASS

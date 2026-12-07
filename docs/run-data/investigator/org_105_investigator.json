@@ -1,0 +1,67 @@
+{
+  "org": "org_105",
+  "menu_id": "M1",
+  "function": "Finance",
+  "mode": "agent-session check (Haiku sub-agent), not a live run",
+  "status": "complete",
+  "problems": [],
+  "run_id": "RUN-28313051483a",
+  "steps": 6,
+  "tokens_in": 22060,
+  "tokens_out": 765,
+  "stop": "end_turn",
+  "error": "",
+  "facts": 41,
+  "hypotheses": [
+    {
+      "factor": "worry or job security",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Finance sentiment has moved on worry about AI and job security and on feeling safe to say AI is not working, which may be linked to the stalling of weekly active use. The data here does not show that link directly.",
+      "evidence_for": [
+        "F35",
+        "F36"
+      ],
+      "evidence_against": [],
+      "would_settle": "A pulse cut for Finance by role level, and a count of Finance comment themes for the same months, to see whether the worry is concentrated in some groups."
+    },
+    {
+      "factor": "champion coverage",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Finance champion coverage at {F30} may be part of the stall, but Advisory has a similar coverage at {F27} and is on target, so coverage may not be the main factor.",
+      "evidence_for": [
+        "F30"
+      ],
+      "evidence_against": [
+        "F27"
+      ],
+      "would_settle": "Weekly active rate by champion status for Finance over more than one block, once the groups are large enough to report."
+    },
+    {
+      "factor": "benefit evidence",
+      "about": "R-010",
+      "support": "mixed",
+      "statement": "The open risk on commentary that repeats last month's explanation may point to Finance benefit evidence that is not being refreshed. The review date has not yet passed.",
+      "evidence_for": [
+        "F39"
+      ],
+      "evidence_against": [
+        "F41"
+      ],
+      "would_settle": "The commentary for the latest two months checked against the Finance benefit claims, and whether the risk owner has updated the risk."
+    },
+    {
+      "factor": "overdue condition or control",
+      "about": "C-009",
+      "support": "not_supported",
+      "statement": "The AI basics module condition C-009 may be behind the stalling, but its record shows it as done before its due date.",
+      "evidence_for": [],
+      "evidence_against": [
+        "F37",
+        "F38"
+      ],
+      "would_settle": "Confirmation from the Finance lead that all Finance staff have completed the module, which the item record does not show."
+    }
+  ]
+}

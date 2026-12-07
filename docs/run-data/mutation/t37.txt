@@ -1,0 +1,17 @@
+date 2026-12-07, no model, synthetic data, commit: see RESULTS.md
+BASELINE (no fault): all pass
+CAUGHT  1 the over budget check removed  [core/plan.py]  assertion or error, exit 1 (FAIL: test_no_top_issue_and_the_model_fills_at_most_three (tests.test_plan.TestChoose.test_no_top_issue_and_the_model_fills_at_most_three))
+CAUGHT  2 a choice not in the eligible list is kept  [core/plan.py]  assertion or error, exit 1 (ERROR: test_real_item_for_a_function_not_flagged_for_it_is_dropped (tests.test_plan.TestEnforce.test_real_item_for_a_function_not_flagged_for_it_is_dropped))
+CAUGHT  3 the slot value check removed  [core/plan.py]  assertion or error, exit 1 (FAIL: test_slot_value_not_in_the_flags_is_dropped (tests.test_plan.TestEnforce.test_slot_value_not_in_the_flags_is_dropped))
+CAUGHT  4 the top issue is not forced into slot 1  [core/plan.py]  assertion or error, exit 1 (FAIL: test_a_missing_instructions_file_keeps_slot_1 (tests.test_plan.TestChoose.test_a_missing_instructions_file_keeps_slot_1))
+CAUGHT  5 a figure conflict is not reported and hold is False  [core/wave.py]  assertion or error, exit 1 (FAIL: test_a_different_unit_for_one_key_is_a_conflict (tests.test_wave.TestJoin.test_a_different_unit_for_one_key_is_a_conflict))
+CAUGHT  6 a failed run is treated as usable  [core/wave.py]  assertion or error, exit 1 (FAIL: test_rate_limit_in_run_2_of_3_that_fails_again_is_not_available (tests.test_wave.TestWaveWithScriptedInvestigators.test_rate_limit_in_run_2_of_3_that_fails_again_is_not_available))
+CAUGHT  7 the worker job writes a Decision Log row  [core/wave.py]  assertion or error, exit 1 (ERROR: test_log_row_evidence_names_every_attempt (tests.test_wave.TestWaveWithScriptedInvestigators.test_log_row_evidence_names_every_attempt))
+CAUGHT  8 one crashed or unstarted run aborts the wave  [core/wave.py]  assertion or error, exit 1 (ERROR: test_spend_cap_from_the_model_client_stops_the_pack (tests.test_wave.TestWaveWithScriptedInvestigators.test_spend_cap_from_the_model_client_stops_the_pack))
+CAUGHT  9 the provenance check removed  [core/pack_v2.py]  assertion or error, exit 1 (FAIL: test_a_changed_value_or_period_in_an_evidence_line_is_caught (tests.test_pack_v2.TestFactsAsShown.test_a_changed_value_or_period_in_an_evidence_line_is_caught))
+CAUGHT  10 the follow-up line says worked for moved  [core/pack_v2.py]  assertion or error, exit 1 (FAIL: test_moved_and_did_not_move_render_exactly (tests.test_pack_v2.TestOutcomes.test_moved_and_did_not_move_render_exactly) (result='moved'))
+CAUGHT  11 submit ignores the figure hold  [core/pack_run.py]  assertion or error, exit 1 (FAIL: test_conflicting_figures_hold_a5_and_submit_refuses_until_the_cause_is_recorded (tests.test_pack_run.TestFigureHold.test_conflicting_figures_hold_a5_and_submit_refuses_until_the_cause_is_recorded))
+CAUGHT  12 the routing fingerprint gate removed  [core/router_v2.py]  assertion or error, exit 1 (FAIL: test_unapproved_value_refuses_and_shows_fingerprint (tests.test_router_v2.TestGate.test_unapproved_value_refuses_and_shows_fingerprint))
+12 of 12 deliberate faults caught by an assertion or error; 0 caught only by timeout (counted separately); 0 missed; 0 could not be applied
+
+[COMPLETED] exit code 0, run time 780 s

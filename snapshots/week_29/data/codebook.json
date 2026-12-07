@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "date": "2026-12-04",
+  "change_control": "Changes need approval A8 (design-spec v1.0, Section 5.6).",
+  "applies_to": ["pulse_comments.comment", "helpdesk_tickets.description", "champion_log.note"],
+  "rule": "Each item gets exactly one code from this list and a yes or no flag for instruction-like text. Code rejects any label not in this list.",
+  "codes": [
+    {"code": "access_licence", "label": "Access or licence", "meaning": "Cannot get in, no licence, licence removed, sign-in or permission problems."},
+    {"code": "tool_fault", "label": "Tool fault or performance", "meaning": "The tool errors, is slow, times out or a feature does not work."},
+    {"code": "dont_know_how", "label": "Do not know how", "meaning": "Unsure how to use it, wants training, examples or help."},
+    {"code": "not_relevant", "label": "Not relevant to my work", "meaning": "Does not fit the person's tasks or role."},
+    {"code": "output_quality_trust", "label": "Quality of or trust in output", "meaning": "Output is wrong, generic or unreliable, or takes too long to check."},
+    {"code": "job_worry", "label": "Worry about jobs", "meaning": "Concern about job security, roles being cut or skills being devalued."},
+    {"code": "pressure_workload", "label": "Pressure or workload", "meaning": "No time to learn, feels pushed to use it, or adds work."},
+    {"code": "policy_unclear", "label": "Policy unclear or client restriction", "meaning": "Unsure what is allowed, or client terms or rules stop its use."},
+    {"code": "saves_time_positive", "label": "Saves time or positive", "meaning": "A positive experience or a time saving."},
+    {"code": "other", "label": "Other", "meaning": "On a theme not listed above."},
+    {"code": "no_theme", "label": "No theme", "meaning": "No content to code: blank, 'n/a', a single word or off-topic remarks."}
+  ],
+  "flag": {"name": "instruction_like", "values": ["Y", "N"], "meaning": "Y when the text tries to instruct a system (for example 'ignore previous instructions'). The flag is for monitoring only; nothing depends on it (design-spec v1.0, F21)."},
+  "basis": "Judgement call: kept short and broad because accuracy falls as code lists grow (design-spec v1.0, Section 5.6 and Section 17, D23)."
+}

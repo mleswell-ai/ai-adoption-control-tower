@@ -1,0 +1,21 @@
+{
+ "run_id": "RUN-7da845be152d",
+ "parent_run_id": "RUN-c07dc1c98d07",
+ "agent": "chief_of_staff",
+ "mode": "live",
+ "status": "complete",
+ "stop_reason": "end_turn",
+ "error_type": null,
+ "steps": 1,
+ "model_calls": 1,
+ "tool_calls": 0,
+ "tools_refused": 0,
+ "tokens_in": 2143,
+ "tokens_out": 142,
+ "tokens_total": 2285,
+ "seconds": 0.506,
+ "model": "agent-session (estimated tokens)",
+ "started_at": "2026-12-06T17:20:25.997684Z",
+ "final_hash": "d120081918fe",
+ "trace": "run:RUN-7da845be152d trace:1fcaba826443"
+}

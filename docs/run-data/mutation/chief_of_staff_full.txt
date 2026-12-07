@@ -1,0 +1,36 @@
+date 2026-12-07, no model, synthetic data, commit: see RESULTS.md (full run, no time limit, after the 60-minute run timed out)
+CAUGHT  a tie is guessed, not clarified
+CAUGHT  requests to act are routed, not refused
+CAUGHT  R4 with two functions is guessed
+CAUGHT  refusal phrases matched loosely
+CAUGHT  row R0 can be deleted
+CAUGHT  unknown handlers allowed
+CAUGHT  handler order can be changed
+CAUGHT  top issue prefers Watch
+CAUGHT  provenance check off
+CAUGHT  decisions cap lifted
+CAUGHT  overdue conditions in the wrong order
+CAUGHT  A5 approved without the check question
+CAUGHT  A5 approved after a mismatch
+CAUGHT  A5 check accepts extra figures
+CAUGHT  A5 check need not match the source figure
+CAUGHT  unapproved routing change accepted
+CAUGHT  idea text checked as if it were an instruction
+CAUGHT  over-long requests cut silently
+CAUGHT  full function name not matched
+CAUGHT  figures in words allowed
+CAUGHT  a stalling function described as rising
+CAUGHT  em dash allowed in the narrative
+CAUGHT  one-page limit off
+CAUGHT  duplicate plans allowed
+CAUGHT  stale pack approved
+CAUGHT  edited run file accepted
+CAUGHT  edited frozen pack accepted
+CAUGHT  causes stated as fact allowed
+CAUGHT  money claims allowed
+CAUGHT  a specialist failure stops the pack instead of showing not available
+CAUGHT  same run submitted twice
+CAUGHT  routing fingerprint missing from log rows
+
+32 of 32 planted faults caught.
+EXIT 0

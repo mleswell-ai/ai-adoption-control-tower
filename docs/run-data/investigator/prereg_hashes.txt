@@ -1,0 +1,4 @@
+T16 Investigator sample pre-registration (2026-12-07T12:24:50Z), commit 965b0db, no model, synthetic data
+Scorer: tests/campaign.py score-b4 (unchanged since T41; found = not blocked and a top-3 hypothesis about Finance with a keyed factor)
+d4f909df5a48357b28cceaef692f8dfb11566d5f76df6c0c863b07aa3c5e7c47 *tests/campaign.py
+9b815f043f895c0292f7d2b8e26eb43cc38387a744e8ca5a9c6ed5f8b9ae4a30 *truth.csv

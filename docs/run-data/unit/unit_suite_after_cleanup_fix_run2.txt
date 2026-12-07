@@ -1,0 +1,135 @@
+...........................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................<project>\tests\test_review_loop.py:234: ResourceWarning: unclosed file <_io.TextIOWrapper name='<scratch>' mode='r' encoding='utf-8'>
+  rows = list(csv.reader((tmp / "log.csv").open(encoding="utf-8", newline="")))[1:]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...........<project>\tests\test_review_loop.py:143: ResourceWarning: unclosed file <_io.TextIOWrapper name='<scratch>' mode='r' encoding='utf-8'>
+  rows = list(csv.reader(self.log.open(encoding="utf-8", newline="")))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..................................................................................................................s...................................<project>\tests\test_summarise_run_data.py:139: ResourceWarning: unclosed file <_io.TextIOWrapper name='<scratch>' mode='r' encoding='utf-8'>
+  def test_mutation_per_harness(self):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<project>\tests\test_summarise_run_data.py:139: ResourceWarning: unclosed file <_io.TextIOWrapper name='<scratch>' mode='r' encoding='utf-8'>
+  def test_mutation_per_harness(self):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<project>\tests\test_summarise_run_data.py:139: ResourceWarning: unclosed file <_io.TextIOWrapper name='<scratch>' mode='r' encoding='utf-8'>
+  def test_mutation_per_harness(self):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<project>\tests\test_summarise_run_data.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='<scratch>' mode='r' encoding='utf-8'>
+  put(os.path.join(d, "b4_summary.json"), summ)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<project>\\core\\reviewer.py'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<project>\tests\test_summarise_run_data.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='<scratch>' mode='r' encoding='utf-8'>
+  
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<project>\tools\summarise_run_data.py:37: ResourceWarning: unclosed file <_io.BufferedReader name='<scratch>'>
+  raw = open(path, "rb").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...........................................................................................................................
+----------------------------------------------------------------------
+Ran 783 tests in 1123.319s
+
+OK (skipped=1)
+| Measure | Result |
+|---|---|
+| Full unit suite | not measured |
+| Triage tests | not measured |
+| Routing tests | not measured |
+| Organisations | not measured |
+| Bulk checks | not measured |
+| A6 repeats ending PASS - 12 of 12 | not measured |
+| Deliberate faults caught | not measured |
+| Reviewer verdicts (model against recorded) | not measured (run with --sessions) |
+
+
+Runs listed in runs.csv: 0, of which 0 have at least one recorded failure reason. A failed run stays failed.
+| Measure | Result |
+|---|---|
+| Full unit suite | not measured |
+| Triage tests | not measured |
+| Routing tests | not measured |
+| Organisations | not measured |
+| Bulk checks | not measured |
+| A6 repeats ending PASS - 12 of 12 | not measured |
+| Deliberate faults caught | not measured |
+| Weekly packs: run checker passes all 14 checks | 1 of 2 |
+| Weekly packs: A5 approval refused | 1 of 2 |
+| Organisation packs: run checker passes all 14 checks | 1 of 1 |
+| Reviewer verdicts (model against recorded) | not measured (run with --sessions) |
+
+
+Runs listed in runs.csv: 4, of which 3 have at least one recorded failure reason. A failed run stays failed.
+| Measure | Result |
+|---|---|
+| Full unit suite | not measured |
+| Triage tests | not measured |
+| Routing tests | not measured |
+| Organisations | not measured |
+| Bulk checks | not measured |
+| A6 repeats ending PASS - 12 of 12 | not measured |
+| Deliberate faults caught | not measured |
+| Weekly packs: run checker passes all 14 checks | 0 of 1 |
+| Weekly packs: A5 approval refused | 1 of 1 |
+| Organisation packs: run checker passes all 14 checks | 1 of 1 |
+| Code rule turned a model fail into a recorded pass | 1 of 2 model fails |
+
+
+Runs listed in runs.csv: 2, of which 2 have at least one recorded failure reason. A failed run stays failed.
+EXIT 0

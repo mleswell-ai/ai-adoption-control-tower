@@ -1,0 +1,1 @@
+{"org": "org_102", "function": "Finance", "status": "blocked", "problems": ["not_checked: contains '4-week', a number or reference that is neither an inserted fact nor an item reference returned by a tool"], "steps": 3}

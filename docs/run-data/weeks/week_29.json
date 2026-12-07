@@ -1,0 +1,105 @@
+{
+  "week": 29,
+  "mode": "agent-session check (Haiku sub-agents), not a live run",
+  "overlay": [
+    "data/config.json",
+    "data/usage_weekly.csv",
+    "data_v2/arrivals.csv",
+    "data_v2/champion_log.csv",
+    "data_v2/copilot_usage_export.csv",
+    "data_v2/events.csv",
+    "data_v2/helpdesk_tickets.csv",
+    "data_v2/idea_submissions.csv",
+    "data_v2/text_labels_open.csv"
+  ],
+  "labels": "Wrote <scratch> from the open planted labels. This is a development stand-in, not a model run.",
+  "load": "28 of 28 files PASS",
+  "route": "ROUTE: Route R1 steering_pack: Chief of Staff > Chief of Staff > Investigator > Chief of Staff > Change and Enablement > Reviewer > Chief of Staff",
+  "pack_exit": 0,
+  "pack_console": "AGENT-SESSION CHECK - not a live run; token counts are estimates\nPACK-V2 RUN RUN-ca784bb9b100 - agent-session - synthetic data\nStatus: submitted\nPlanning call: complete; runs planned 4, choices dropped 0\n  Investigator slot 1 M1 Finance: complete\n  Investigator slot 2 M3 Finance: complete\n  Investigator slot 3 M4 UC-004: complete\n  Investigator slot 4 M5 UC-004: complete\nPlan stage (Change and Enablement): passed\nSteer call pack_chief_of_staff_steer_1: complete; kept\nPack review: pass (passed)\nPack built: yes; 904 words; provenance 70 figures checked, 0 unmatched\nSubmitted SP-0004 as A5 APR-0012 to Programme Lead (Programme lead). Nothing has been shared or approved.\nSee it: python tower.py show APR-0012\n\nEstimated tokens (characters / 4) and sub-agent answer times - an agent-session check, not API usage or model latency\nrole                               run              status         steps        in      out     secs   max s\nplanning                           RUN-102f5ad77581 complete           1     1,652      143  256.703  3600.0\ninvestigator_1                     RUN-86783720243c complete           6    22,088      738  106.187    3600\ninvestigator_2                     RUN-5a74f94f433c complete           5    17,903      565   93.484    3600\ninvestigator_3                     RUN-8fa5709c04e1 complete           8    27,202      506  122.219    3600\ninvestigator_4                     RUN-92597063a9b5 complete           5    14,814      545   76.609    3600\nplan_change_enablement_1           RUN-c5acc3e763a7 complete           4    31,146    1,359   81.172  3600.0\nplan_reviewer_1                    RUN-fac84ad0eb7e complete           1     8,138      174   44.516  3600.0\npack_chief_of_staff_steer_1        RUN-0d49f0f3c646 complete           1       575       30   22.516  3600.0\npack_reviewer_1                    RUN-1466e71d6faf complete           1    11,919      202   38.531  3600.0\nTotal tokens 139,699 (in 135,437, out 4,262); limit per pack 800,000, 17.5% used\nRun seconds 841.937; wall clock 624.203; runs launched 9; retries 0; most at once 3\nMoney: not shown: no confirmed price in data/config_v2.json\n",
+  "run_id": "RUN-ca784bb9b100",
+  "checker_exit": 1,
+  "checker": "13 of 14 checks pass",
+  "checker_fails": [
+    "  FAIL  V12 fixed files unchanged (changed: ['data/config.json', 'data/usage_weekly.csv', 'data/use_case_backlog.csv', 'data/use_case_register.csv', 'data/conditions.csv'])",
+    "RESULT: FAIL"
+  ],
+  "cost": "Estimated tokens (characters / 4) and sub-agent answer times - an agent-session check, not API usage or model latency\nrole                               run              status         steps        in      out     secs   max s\nplanning                           RUN-102f5ad77581 complete           1     1,652      143  256.703  3600.0\ninvestigator_1                     RUN-86783720243c complete           6    22,088      738  106.187    3600\ninvestigator_2                     RUN-5a74f94f433c complete           5    17,903      565   93.484    3600\ninvestigator_3                     RUN-8fa5709c04e1 complete           8    27,202      506  122.219    3600\ninvestigator_4                     RUN-92597063a9b5 complete           5    14,814      545   76.609    3600\nplan_change_enablement_1           RUN-c5acc3e763a7 complete           4    31,146    1,359   81.172  3600.0\nplan_reviewer_1                    RUN-fac84ad0eb7e complete           1     8,138      174   44.516  3600.0\npack_chief_of_staff_steer_1        RUN-0d49f0f3c646 complete           1       575       30   22.516  3600.0\npack_reviewer_1                    RUN-1466e71d6faf complete           1    11,919      202   38.531  3600.0\nTotal tokens 139,699 (in 135,437, out 4,262); limit per pack 800,000, 17.5% used\nRun seconds 841.937; wall clock 624.203; runs launched 9; retries 0; most at once 3\nMoney: not shown: no confirmed price in data/config_v2.json\n",
+  "pack_status": "submitted",
+  "outcomes": [
+    {
+      "menu_id": "M1",
+      "slots": {
+        "function": "Finance"
+      },
+      "status": "complete",
+      "usable": true
+    },
+    {
+      "menu_id": "M3",
+      "slots": {
+        "function": "Finance"
+      },
+      "status": "complete",
+      "usable": true
+    },
+    {
+      "menu_id": "M4",
+      "slots": {
+        "use_case": "UC-004"
+      },
+      "status": "complete",
+      "usable": true
+    },
+    {
+      "menu_id": "M5",
+      "slots": {
+        "use_case": "UC-004"
+      },
+      "status": "complete",
+      "usable": true
+    }
+  ],
+  "review": {
+    "status": "passed",
+    "verdicts": [
+      "pass"
+    ],
+    "rounds": 1
+  },
+  "plan_status": "passed",
+  "plan_verdicts": [
+    "pass"
+  ],
+  "figures_checked": 70,
+  "pack_problems": [],
+  "role_runs": 9,
+  "steps": 32,
+  "est_tokens": 139699,
+  "run_statuses": {
+    "planning": "complete",
+    "investigator_1": "complete",
+    "investigator_2": "complete",
+    "investigator_3": "complete",
+    "investigator_4": "complete",
+    "plan_change_enablement_1": "complete",
+    "plan_reviewer_1": "complete",
+    "pack_chief_of_staff_steer_1": "complete",
+    "pack_reviewer_1": "complete"
+  },
+  "decisions_raised": 3,
+  "A5": "APR-0005 by Programme Lead: exit 1 ust be the verified net hours shown by python tower.py value-risk  (verified net hours), and nothing else. Yours does not match the pack. If the source really shows a different value, reject the pack.",
+  "triage": [],
+  "A3": "APR-0011 by Programme Lead: exit 0",
+  "plan_approved_week": 29,
+  "A4": "APR-0013 by Priya Shah: exit 0",
+  "follow_up": [
+    "plan approved week 27: not yet due (due week 31)",
+    "plan approved week 28: not yet due (due week 32)",
+    "plan approved week 29: not yet due (due week 33)"
+  ],
+  "log_verify": "PASS  Chain intact: 62 row(s) checked. Latest fingerprint: 00439dc2f160a476f617c3a6db7ff8028e207dba3420b8e8848dad14b1a178aa",
+  "log_verify_exit": 0,
+  "log_rows": 62,
+  "log_rows_added": 15
+}

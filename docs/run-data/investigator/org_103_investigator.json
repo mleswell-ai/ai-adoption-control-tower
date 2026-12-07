@@ -1,0 +1,18 @@
+{
+  "org": "org_103",
+  "menu_id": "M1",
+  "function": "Finance",
+  "mode": "agent-session check (Haiku sub-agent), not a live run",
+  "status": "blocked",
+  "problems": [
+    "hypothesis 3: the statement states a cause as fact ('because')"
+  ],
+  "run_id": "RUN-85648380f7ed",
+  "steps": 5,
+  "tokens_in": 18877,
+  "tokens_out": 824,
+  "stop": "end_turn",
+  "error": "",
+  "facts": 47,
+  "hypotheses": null
+}

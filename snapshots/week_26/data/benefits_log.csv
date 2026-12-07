@@ -1,0 +1,61 @@
+benefit_id,use_case_id,owner_role,period,claimed_hours,checking_hours,rework_hours,baseline_id,baseline_verified,verified_by_owner,verified_by_lead
+B-001,UC-001,Audit lead,2026-07,144,27,7,BL-001,Y,Helen Marsh,Programme Lead
+B-002,UC-001,Audit lead,2026-08,176,29,14,BL-001,Y,Helen Marsh,Programme Lead
+B-003,UC-001,Audit lead,2026-09,105,23,8,BL-001,Y,Helen Marsh,Programme Lead
+B-004,UC-001,Audit lead,2026-10,101,14,4,BL-001,Y,Helen Marsh,Programme Lead
+B-005,UC-001,Audit lead,2026-11,155,30,10,BL-001,Y,Helen Marsh,Programme Lead
+B-006,UC-002,Tax lead,2026-07,58,12,4,BL-002,Y,Daniel Osei,Programme Lead
+B-007,UC-002,Tax lead,2026-08,134,17,5,BL-002,Y,Daniel Osei,Programme Lead
+B-008,UC-002,Tax lead,2026-09,134,24,7,BL-002,Y,Daniel Osei,Programme Lead
+B-009,UC-002,Tax lead,2026-10,67,9,2,BL-002,Y,Daniel Osei,Programme Lead
+B-010,UC-002,Tax lead,2026-11,106,13,7,BL-002,Y,Daniel Osei,Programme Lead
+B-011,UC-003,Advisory lead,2026-07,66,8,6,BL-003,Y,Ruth Calloway,Programme Lead
+B-012,UC-003,Advisory lead,2026-08,117,22,5,BL-003,Y,Ruth Calloway,Programme Lead
+B-013,UC-003,Advisory lead,2026-09,145,26,9,BL-003,Y,Ruth Calloway,Programme Lead
+B-014,UC-003,Advisory lead,2026-10,140,18,11,BL-003,Y,Ruth Calloway,Programme Lead
+B-015,UC-003,Advisory lead,2026-11,166,26,15,BL-003,Y,Ruth Calloway,Programme Lead
+B-016,UC-004,Legal lead,2026-07,43,7,3,,N,,
+B-017,UC-004,Legal lead,2026-08,96,19,8,,N,,
+B-018,UC-004,Legal lead,2026-09,93,14,6,,N,,
+B-019,UC-004,Legal lead,2026-10,90,13,3,,N,,
+B-020,UC-004,Legal lead,2026-11,90,16,4,,N,,
+B-021,UC-005,Finance lead,2026-07,83,14,5,BL-005,Y,Priya Shah,Programme Lead
+B-022,UC-005,Finance lead,2026-08,32,6,3,BL-005,Y,Priya Shah,Programme Lead
+B-023,UC-005,Finance lead,2026-09,39,5,1,BL-005,Y,Priya Shah,Programme Lead
+B-024,UC-005,Finance lead,2026-10,43,6,3,BL-005,Y,Priya Shah,Programme Lead
+B-025,UC-005,Finance lead,2026-11,63,9,5,BL-005,Y,Priya Shah,Programme Lead
+B-026,UC-006,People lead,2026-07,32,5,2,BL-006,Y,Gareth Lloyd,Programme Lead
+B-027,UC-006,People lead,2026-08,48,6,1,BL-006,Y,Gareth Lloyd,Programme Lead
+B-028,UC-006,People lead,2026-09,57,9,2,BL-006,Y,Gareth Lloyd,Programme Lead
+B-029,UC-006,People lead,2026-10,49,10,3,BL-006,Y,Gareth Lloyd,Programme Lead
+B-030,UC-006,People lead,2026-11,62,13,4,BL-006,Y,Gareth Lloyd,Programme Lead
+B-031,UC-007,Technology lead,2026-07,85,10,3,BL-007,Y,Mei Lin Chow,Programme Lead
+B-032,UC-007,Technology lead,2026-08,97,17,7,BL-007,Y,Mei Lin Chow,Programme Lead
+B-033,UC-007,Technology lead,2026-09,43,7,3,BL-007,Y,Mei Lin Chow,Programme Lead
+B-034,UC-007,Technology lead,2026-10,60,7,5,BL-007,Y,Mei Lin Chow,Programme Lead
+B-035,UC-007,Technology lead,2026-11,36,5,2,BL-007,Y,Mei Lin Chow,Programme Lead
+B-036,UC-008,Business Development and Marketing lead,2026-07,41,6,3,BL-008,Y,Tom Ashworth,Programme Lead
+B-037,UC-008,Business Development and Marketing lead,2026-08,53,10,3,BL-008,Y,Tom Ashworth,Programme Lead
+B-038,UC-008,Business Development and Marketing lead,2026-09,62,10,5,BL-008,Y,Tom Ashworth,Programme Lead
+B-039,UC-008,Business Development and Marketing lead,2026-10,57,11,2,BL-008,Y,Tom Ashworth,Programme Lead
+B-040,UC-008,Business Development and Marketing lead,2026-11,35,6,2,BL-008,Y,Tom Ashworth,Programme Lead
+B-041,UC-009,Audit lead,2026-07,232,38,17,BL-009,Y,Helen Marsh,Programme Lead
+B-042,UC-009,Audit lead,2026-08,233,48,8,BL-009,Y,Helen Marsh,Programme Lead
+B-043,UC-009,Audit lead,2026-09,134,26,5,BL-009,Y,Helen Marsh,Programme Lead
+B-044,UC-009,Audit lead,2026-10,98,15,8,BL-009,Y,Helen Marsh,Programme Lead
+B-045,UC-009,Audit lead,2026-11,131,29,4,BL-009,Y,Helen Marsh,Programme Lead
+B-046,UC-010,Tax lead,2026-07,76,10,3,BL-010,Y,Daniel Osei,Programme Lead
+B-047,UC-010,Tax lead,2026-08,58,9,5,BL-010,Y,Daniel Osei,Programme Lead
+B-048,UC-010,Tax lead,2026-09,93,15,5,BL-010,Y,Daniel Osei,Programme Lead
+B-049,UC-010,Tax lead,2026-10,88,11,6,BL-010,Y,Daniel Osei,Programme Lead
+B-050,UC-010,Tax lead,2026-11,82,11,4,BL-010,Y,Daniel Osei,Programme Lead
+B-051,UC-011,Advisory lead,2026-07,92,12,4,BL-011,Y,Ruth Calloway,Programme Lead
+B-052,UC-011,Advisory lead,2026-08,65,11,3,BL-011,Y,Ruth Calloway,Programme Lead
+B-053,UC-011,Advisory lead,2026-09,121,18,8,BL-011,Y,Ruth Calloway,Programme Lead
+B-054,UC-011,Advisory lead,2026-10,173,22,6,BL-011,Y,Ruth Calloway,Programme Lead
+B-055,UC-011,Advisory lead,2026-11,157,22,6,BL-011,Y,Ruth Calloway,Programme Lead
+B-056,UC-012,Technology lead,2026-07,38,8,2,BL-012,Y,Mei Lin Chow,Programme Lead
+B-057,UC-012,Technology lead,2026-08,63,9,4,BL-012,Y,Mei Lin Chow,Programme Lead
+B-058,UC-012,Technology lead,2026-09,68,11,4,BL-012,Y,Mei Lin Chow,Programme Lead
+B-059,UC-012,Technology lead,2026-10,39,5,3,BL-012,Y,Mei Lin Chow,Programme Lead
+B-060,UC-012,Technology lead,2026-11,70,11,5,BL-012,Y,Mei Lin Chow,Programme Lead

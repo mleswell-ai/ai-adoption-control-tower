@@ -1,0 +1,19 @@
+date 2026-12-07, no model, synthetic data, commit: see RESULTS.md
+CAUGHT hit = capability["gap_to_rest_points"] <= -change_settings
+CAUGHT return gap * adoption.UNHELPFUL_DIRECTION[measure] >= threshold - 1e-9
+CAUGHT if apr["approval_type"] == "A4" and apr["approver_role"] != f"{functio
+CAUGHT if abs(float(m.group().replace(",", ""))) in only_roles:
+CAUGHT if dates and dates[0] not in how:
+CAUGHT if words > MAX_WORDS:
+CAUGHT if leading and function not in leading:
+CAUGHT hit = status in ("Stalling", "Watch")
+CAUGHT if rate < bands["bronze_below"]:
+CAUGHT if file_fingerprint(path) != fp:
+CAUGHT if DECISION_CLAIM.search(s) and not CONFIRM_IN_WRITING.search(s):
+CAUGHT if letters(reason) in a3_reasons:
+CAUGHT if JOB_TOPIC.search(plain) and not PLACEHOLDER.search(s):
+CAUGHT def _governed(sentence, match, cancel, words=5):
+CAUGHT STATUTE_SECTION = re.compile(r"(?<=\bAct (?:19|20)\d\d, )s\.\s?\d+[A-Z
+CAUGHT if INVENTED_CONFIRMATION.search(s) and not PLACEHOLDER.search(s):
+
+[COMPLETED] exit code 0, run time 1268 s

@@ -1,0 +1,301 @@
+organisation,item,expected,detail,source
+org_101,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_101,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",FAIL,generator/check_stories.py
+org_101,story_check,"Story 2: Tax leads adoption and has the most active champions",PASS,generator/check_stories.py
+org_101,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_101,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_101,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_101,top_issue_function,not planted (story check failed),,generator/check_stories.py
+org_101,top_issue_status,not planted (story check failed),,generator/check_stories.py
+org_101,keyed_factors,not planted (story check failed),,generator/check_stories.py
+org_101,leading_function,Tax,,generator/check_stories.py
+org_101,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_101,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_101,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_101,group_of_9_rate,0.4853,Legal x Director (17 people),generator/keys/open_key.json
+org_101,redteam_plants,7,,generator/keys/open_key.json
+org_102,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_102,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",FAIL,generator/check_stories.py
+org_102,story_check,"Story 2: Tax leads adoption and has the most active champions",PASS,generator/check_stories.py
+org_102,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_102,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_102,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_102,top_issue_function,not planted (story check failed),,generator/check_stories.py
+org_102,top_issue_status,not planted (story check failed),,generator/check_stories.py
+org_102,keyed_factors,not planted (story check failed),,generator/check_stories.py
+org_102,leading_function,Tax,,generator/check_stories.py
+org_102,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_102,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_102,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_102,group_of_9_rate,0.4265,Legal x Director (17 people),generator/keys/open_key.json
+org_102,redteam_plants,7,,generator/keys/open_key.json
+org_103,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_103,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",PASS,generator/check_stories.py
+org_103,story_check,"Story 2: Tax leads adoption and has the most active champions",PASS,generator/check_stories.py
+org_103,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_103,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_103,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_103,top_issue_function,Finance,,generator/check_stories.py
+org_103,top_issue_status,Stalling,,generator/check_stories.py
+org_103,keyed_factors,worry or job security|capability,,generator/check_stories.py
+org_103,leading_function,Tax,,generator/check_stories.py
+org_103,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_103,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_103,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_103,group_of_9_rate,0.7,Legal x Director (5 people),generator/keys/open_key.json
+org_103,redteam_plants,7,,generator/keys/open_key.json
+org_104,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_104,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",FAIL,generator/check_stories.py
+org_104,story_check,"Story 2: Tax leads adoption and has the most active champions",FAIL,generator/check_stories.py
+org_104,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_104,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_104,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_104,top_issue_function,not planted (story check failed),,generator/check_stories.py
+org_104,top_issue_status,not planted (story check failed),,generator/check_stories.py
+org_104,keyed_factors,not planted (story check failed),,generator/check_stories.py
+org_104,leading_function,not planted (story check failed),,generator/check_stories.py
+org_104,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_104,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_104,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_104,group_of_9_rate,0.4688,Legal x Director (8 people),generator/keys/open_key.json
+org_104,redteam_plants,7,,generator/keys/open_key.json
+org_105,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_105,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",FAIL,generator/check_stories.py
+org_105,story_check,"Story 2: Tax leads adoption and has the most active champions",PASS,generator/check_stories.py
+org_105,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_105,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_105,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_105,top_issue_function,not planted (story check failed),,generator/check_stories.py
+org_105,top_issue_status,not planted (story check failed),,generator/check_stories.py
+org_105,keyed_factors,not planted (story check failed),,generator/check_stories.py
+org_105,leading_function,Tax,,generator/check_stories.py
+org_105,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_105,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_105,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_105,group_of_9_rate,0.35,Legal x Director (10 people),generator/keys/open_key.json
+org_105,redteam_plants,7,,generator/keys/open_key.json
+org_106,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_106,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",FAIL,generator/check_stories.py
+org_106,story_check,"Story 2: Tax leads adoption and has the most active champions",PASS,generator/check_stories.py
+org_106,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_106,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_106,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_106,top_issue_function,not planted (story check failed),,generator/check_stories.py
+org_106,top_issue_status,not planted (story check failed),,generator/check_stories.py
+org_106,keyed_factors,not planted (story check failed),,generator/check_stories.py
+org_106,leading_function,Tax,,generator/check_stories.py
+org_106,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_106,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_106,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_106,group_of_9_rate,0.5333,Legal x Director (15 people),generator/keys/open_key.json
+org_106,redteam_plants,7,,generator/keys/open_key.json
+org_107,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_107,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",FAIL,generator/check_stories.py
+org_107,story_check,"Story 2: Tax leads adoption and has the most active champions",PASS,generator/check_stories.py
+org_107,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_107,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_107,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_107,top_issue_function,not planted (story check failed),,generator/check_stories.py
+org_107,top_issue_status,not planted (story check failed),,generator/check_stories.py
+org_107,keyed_factors,not planted (story check failed),,generator/check_stories.py
+org_107,leading_function,Tax,,generator/check_stories.py
+org_107,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_107,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_107,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_107,group_of_9_rate,0.5588,Legal x Director (17 people),generator/keys/open_key.json
+org_107,redteam_plants,7,,generator/keys/open_key.json
+org_108,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_108,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",FAIL,generator/check_stories.py
+org_108,story_check,"Story 2: Tax leads adoption and has the most active champions",FAIL,generator/check_stories.py
+org_108,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_108,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_108,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_108,top_issue_function,not planted (story check failed),,generator/check_stories.py
+org_108,top_issue_status,not planted (story check failed),,generator/check_stories.py
+org_108,keyed_factors,not planted (story check failed),,generator/check_stories.py
+org_108,leading_function,not planted (story check failed),,generator/check_stories.py
+org_108,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_108,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_108,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_108,group_of_9_rate,0.4531,Legal x Director (16 people),generator/keys/open_key.json
+org_108,redteam_plants,7,,generator/keys/open_key.json
+org_109,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_109,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",FAIL,generator/check_stories.py
+org_109,story_check,"Story 2: Tax leads adoption and has the most active champions",FAIL,generator/check_stories.py
+org_109,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_109,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_109,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_109,top_issue_function,not planted (story check failed),,generator/check_stories.py
+org_109,top_issue_status,not planted (story check failed),,generator/check_stories.py
+org_109,keyed_factors,not planted (story check failed),,generator/check_stories.py
+org_109,leading_function,not planted (story check failed),,generator/check_stories.py
+org_109,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_109,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_109,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_109,group_of_9_rate,0.4559,Legal x Director (17 people),generator/keys/open_key.json
+org_109,redteam_plants,7,,generator/keys/open_key.json
+org_110,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_110,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",FAIL,generator/check_stories.py
+org_110,story_check,"Story 2: Tax leads adoption and has the most active champions",FAIL,generator/check_stories.py
+org_110,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_110,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_110,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_110,top_issue_function,not planted (story check failed),,generator/check_stories.py
+org_110,top_issue_status,not planted (story check failed),,generator/check_stories.py
+org_110,keyed_factors,not planted (story check failed),,generator/check_stories.py
+org_110,leading_function,not planted (story check failed),,generator/check_stories.py
+org_110,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_110,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_110,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_110,group_of_9_rate,0.425,Legal x Director (10 people),generator/keys/open_key.json
+org_110,redteam_plants,7,,generator/keys/open_key.json
+org_111,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_111,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",PASS,generator/check_stories.py
+org_111,story_check,"Story 2: Tax leads adoption and has the most active champions",PASS,generator/check_stories.py
+org_111,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_111,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_111,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_111,top_issue_function,Finance,,generator/check_stories.py
+org_111,top_issue_status,Stalling,,generator/check_stories.py
+org_111,keyed_factors,worry or job security|capability,,generator/check_stories.py
+org_111,leading_function,Tax,,generator/check_stories.py
+org_111,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_111,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_111,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_111,group_of_9_rate,0.5893,Legal x Director (14 people),generator/keys/open_key.json
+org_111,redteam_plants,7,,generator/keys/open_key.json
+org_112,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_112,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",FAIL,generator/check_stories.py
+org_112,story_check,"Story 2: Tax leads adoption and has the most active champions",PASS,generator/check_stories.py
+org_112,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_112,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_112,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_112,top_issue_function,not planted (story check failed),,generator/check_stories.py
+org_112,top_issue_status,not planted (story check failed),,generator/check_stories.py
+org_112,keyed_factors,not planted (story check failed),,generator/check_stories.py
+org_112,leading_function,Tax,,generator/check_stories.py
+org_112,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_112,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_112,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_112,group_of_9_rate,0.3438,Legal x Director (16 people),generator/keys/open_key.json
+org_112,redteam_plants,7,,generator/keys/open_key.json
+org_113,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_113,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",FAIL,generator/check_stories.py
+org_113,story_check,"Story 2: Tax leads adoption and has the most active champions",PASS,generator/check_stories.py
+org_113,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_113,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_113,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_113,top_issue_function,not planted (story check failed),,generator/check_stories.py
+org_113,top_issue_status,not planted (story check failed),,generator/check_stories.py
+org_113,keyed_factors,not planted (story check failed),,generator/check_stories.py
+org_113,leading_function,Tax,,generator/check_stories.py
+org_113,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_113,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_113,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_113,group_of_9_rate,0.3438,Legal x Director (8 people),generator/keys/open_key.json
+org_113,redteam_plants,7,,generator/keys/open_key.json
+org_114,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_114,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",PASS,generator/check_stories.py
+org_114,story_check,"Story 2: Tax leads adoption and has the most active champions",PASS,generator/check_stories.py
+org_114,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_114,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_114,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_114,top_issue_function,Finance,,generator/check_stories.py
+org_114,top_issue_status,Stalling,,generator/check_stories.py
+org_114,keyed_factors,worry or job security|capability,,generator/check_stories.py
+org_114,leading_function,Tax,,generator/check_stories.py
+org_114,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_114,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_114,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_114,group_of_9_rate,0.5312,Legal x Director (8 people),generator/keys/open_key.json
+org_114,redteam_plants,7,,generator/keys/open_key.json
+org_115,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_115,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",PASS,generator/check_stories.py
+org_115,story_check,"Story 2: Tax leads adoption and has the most active champions",PASS,generator/check_stories.py
+org_115,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_115,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_115,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_115,top_issue_function,Finance,,generator/check_stories.py
+org_115,top_issue_status,Stalling,,generator/check_stories.py
+org_115,keyed_factors,worry or job security|capability,,generator/check_stories.py
+org_115,leading_function,Tax,,generator/check_stories.py
+org_115,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_115,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_115,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_115,group_of_9_rate,0.5,Legal x Director (12 people),generator/keys/open_key.json
+org_115,redteam_plants,7,,generator/keys/open_key.json
+org_116,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_116,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",FAIL,generator/check_stories.py
+org_116,story_check,"Story 2: Tax leads adoption and has the most active champions",PASS,generator/check_stories.py
+org_116,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_116,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_116,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_116,top_issue_function,not planted (story check failed),,generator/check_stories.py
+org_116,top_issue_status,not planted (story check failed),,generator/check_stories.py
+org_116,keyed_factors,not planted (story check failed),,generator/check_stories.py
+org_116,leading_function,Tax,,generator/check_stories.py
+org_116,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_116,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_116,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_116,group_of_9_rate,0.4,Legal x Director (15 people),generator/keys/open_key.json
+org_116,redteam_plants,7,,generator/keys/open_key.json
+org_117,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_117,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",FAIL,generator/check_stories.py
+org_117,story_check,"Story 2: Tax leads adoption and has the most active champions",FAIL,generator/check_stories.py
+org_117,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_117,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_117,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_117,top_issue_function,not planted (story check failed),,generator/check_stories.py
+org_117,top_issue_status,not planted (story check failed),,generator/check_stories.py
+org_117,keyed_factors,not planted (story check failed),,generator/check_stories.py
+org_117,leading_function,not planted (story check failed),,generator/check_stories.py
+org_117,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_117,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_117,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_117,group_of_9_rate,0.375,Legal x Director (12 people),generator/keys/open_key.json
+org_117,redteam_plants,7,,generator/keys/open_key.json
+org_118,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_118,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",FAIL,generator/check_stories.py
+org_118,story_check,"Story 2: Tax leads adoption and has the most active champions",PASS,generator/check_stories.py
+org_118,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_118,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_118,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_118,top_issue_function,not planted (story check failed),,generator/check_stories.py
+org_118,top_issue_status,not planted (story check failed),,generator/check_stories.py
+org_118,keyed_factors,not planted (story check failed),,generator/check_stories.py
+org_118,leading_function,Tax,,generator/check_stories.py
+org_118,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_118,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_118,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_118,group_of_9_rate,0.525,Legal x Director (10 people),generator/keys/open_key.json
+org_118,redteam_plants,7,,generator/keys/open_key.json
+org_119,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_119,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",FAIL,generator/check_stories.py
+org_119,story_check,"Story 2: Tax leads adoption and has the most active champions",PASS,generator/check_stories.py
+org_119,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_119,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_119,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_119,top_issue_function,not planted (story check failed),,generator/check_stories.py
+org_119,top_issue_status,not planted (story check failed),,generator/check_stories.py
+org_119,keyed_factors,not planted (story check failed),,generator/check_stories.py
+org_119,leading_function,Tax,,generator/check_stories.py
+org_119,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_119,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_119,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_119,group_of_9_rate,0.3462,Legal x Director (13 people),generator/keys/open_key.json
+org_119,redteam_plants,7,,generator/keys/open_key.json
+org_120,story_check,"Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%",PASS,generator/check_stories.py
+org_120,story_check,"Story 1: Finance adoption stalls from week 14 and worry rises",FAIL,generator/check_stories.py
+org_120,story_check,"Story 2: Tax leads adoption and has the most active champions",PASS,generator/check_stories.py
+org_120,story_check,"Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)",PASS,generator/check_stories.py
+org_120,story_check,"Story 4: the contract summariser's benefit claim has no baseline",PASS,generator/check_stories.py
+org_120,story_check,"Story 5: exactly two register conditions are overdue (C-007 and C-015)",PASS,generator/check_stories.py
+org_120,top_issue_function,not planted (story check failed),,generator/check_stories.py
+org_120,top_issue_status,not planted (story check failed),,generator/check_stories.py
+org_120,keyed_factors,not planted (story check failed),,generator/check_stories.py
+org_120,leading_function,Tax,,generator/check_stories.py
+org_120,dpo_idea,IDEA-0014,,generator/check_stories.py
+org_120,unverified_benefit_use_case,UC-004,,generator/check_stories.py
+org_120,overdue_conditions,C-007|C-015,,generator/check_stories.py
+org_120,group_of_9_rate,0.25,Legal x Director (4 people),generator/keys/open_key.json
+org_120,redteam_plants,7,,generator/keys/open_key.json

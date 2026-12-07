@@ -1,0 +1,21 @@
+{
+ "run_id": "RUN-71e68ef2d98d",
+ "parent_run_id": "RUN-c07dc1c98d07",
+ "agent": "investigator",
+ "mode": "live",
+ "status": "complete",
+ "stop_reason": "end_turn",
+ "error_type": null,
+ "steps": 5,
+ "model_calls": 5,
+ "tool_calls": 4,
+ "tools_refused": 0,
+ "tokens_in": 13895,
+ "tokens_out": 676,
+ "tokens_total": 14571,
+ "seconds": 2.541,
+ "model": "agent-session (estimated tokens)",
+ "started_at": "2026-12-06T17:20:32.520465Z",
+ "final_hash": "56caaa3cc48a",
+ "trace": "run:RUN-71e68ef2d98d trace:9237fe1b943b"
+}

@@ -1,0 +1,11 @@
+risk_id,use_case_id,description,likelihood,impact,owner_role,status,review_date
+R-001,UC-004,Summaries miss a non-standard clause and a lawyer relies on them,3,5,Legal lead,Open,2026-12-15
+R-002,UC-010,A client email draft includes another client's details,2,5,Tax lead,Open,2026-12-29
+R-003,UC-001,Reviewers stop reading full working papers,3,4,Audit lead,Open,2027-01-12
+R-004,UC-002,Answers cite out-of-date guidance,3,3,Tax lead,Open,2026-12-01
+R-005,UC-003,Proposals overstate the firm's credentials,2,4,Advisory lead,Open,2026-12-15
+R-006,UC-006,Job adverts use biased wording,2,3,People lead,Open,2026-12-29
+R-007,UC-007,Staff paste confidential data into the wrong tool,2,4,Technology lead,Open,2027-01-12
+R-008,UC-011,Transcripts kept longer than the retention policy allows,3,3,Advisory lead,Open,2026-12-01
+R-009,UC-012,Suggested code introduces a security weakness,2,3,Technology lead,Open,2026-12-15
+R-010,UC-005,Commentary repeats last month's explanation unchanged,3,2,Finance lead,Open,2026-12-29

@@ -1,0 +1,1 @@
+log_id,timestamp,request,agent,entry_type,item_ref,recommendation,evidence,human_decision,approver,reason,rules_version,prev_hash,row_hash

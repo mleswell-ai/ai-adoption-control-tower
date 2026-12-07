@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>AI adoption dashboard</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EEF1F4}
+a{color:#1F4FD8}a:hover{color:#142033}
+*{box-sizing:border-box}
+.num{font-variant-numeric:tabular-nums}
+button{font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid #F6C9A8;outline-offset:2px}
+</style>
+</helmet>
+<div style="font-family:'Schibsted Grotesk',system-ui,sans-serif;color:#142033;background:#EEF1F4;min-height:100vh;padding:0 0 64px">
+
+<header style="background:#142033;color:#FFFFFF">
+<div style="max-width:1360px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between">
+<div style="display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline">
+<span style="font-size:18px;font-weight:700">Fictional Services</span>
+<span style="font-size:16px;color:#C9D2DF">AI Adoption Control Tower: weekly decision pack and how it was produced</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:14px;color:#C9D2DF">
+<span style="color:#142033;background:#F6C9A8;font-weight:600;padding:4px 10px;border-radius:4px">Synthetic data, simulated run</span>
+<span>As of {{asOf}}</span>
+<span>Usage weeks {{weeks}}</span>
+<span>Config {{config}}</span>
+</div>
+</div>
+<nav aria-label="Dashboard views" style="max-width:1360px;margin:0 auto;padding:0 32px;display:flex;flex-wrap:wrap;gap:4px">
+<button type="button" onClick="{{ goPack }}" aria-pressed="{{ packPressed }}" style="min-height:48px;padding:0 20px;border:0;border-radius:8px 8px 0 0;font-size:16px;font-weight:600;background:{{tabPackBg}};color:{{tabPackFg}}">For the steering group</button>
+<button type="button" onClick="{{ goSystem }}" aria-pressed="{{ systemPressed }}" style="min-height:48px;padding:0 20px;border:0;border-radius:8px 8px 0 0;font-size:16px;font-weight:600;background:{{tabSysBg}};color:{{tabSysFg}}">How the system worked</button>
+</nav>
+</header>
+
+<main style="max-width:1360px;margin:0 auto;padding:32px 32px 0;display:flex;flex-direction:column;gap:28px">
+<sc-if value="{{ showPack }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-direction:column;gap:28px">
+
+<section style="display:flex;flex-wrap:wrap;gap:28px;align-items:stretch">
+<div style="flex:999 1 620px;min-width:0;background:#FFFFFF;border-radius:10px;padding:32px 36px;display:flex;flex-direction:column;gap:22px">
+<p style="margin:0;font-size:14px;color:#56637A">Steering pack {{packId}}, a draft waiting for the programme lead's approval</p>
+<h1 style="margin:0;font-size:40px;line-height:1.12;font-weight:700;letter-spacing:-0.01em;max-width:24ch">Decide this week: approve or reject the Finance intervention plan.</h1>
+<p style="margin:0;font-size:18px;line-height:1.5;color:#2C3A50;max-width:62ch">Finance adoption has fallen for three blocks in a row, to {{finRate}}. That is {{finGap}} points below the rest of the firm. Finance staff are more worried about what AI means for their jobs ({{finWorry}} out of 5) and less sure they can say when it is not working ({{finSafe}}). Tax leads the firm at {{taxRate}}.</p>
+<p style="margin:0;font-size:15px;line-height:1.5;color:#2C3A50;max-width:62ch;padding:12px 16px;background:#EEF1F4;border-radius:6px"><span style="font-weight:600">Chief of Staff's steer.</span> {{steer}}</p>
+<div style="display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-end">
+<div style="position:relative;display:flex;gap:10px;align-items:flex-end;height:150px;padding-top:24px" role="img" aria-label="{{leadAria}}">
+<div style="position:absolute;left:0;right:0;bottom:{{leadTargetB}};border-top:2px dashed #142033" aria-hidden="true"></div>
+<sc-for list="{{leadBlocks}}" as="b" hint-placeholder-count="6">
+<div style="display:flex;flex-direction:column;align-items:center;gap:4px;width:46px">
+<span class="num" style="font-size:13px;color:#2C3A50">{{b.v}}</span>
+<div style="width:34px;height:{{b.h}};background:{{b.c}};border-radius:3px 3px 0 0"></div>
+<span style="font-size:12px;color:#56637A">wk {{b.wk}}</span>
+</div>
+</sc-for>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:14px;color:#56637A;max-width:34ch;padding-bottom:20px">
+<span><span style="display:inline-block;width:18px;border-top:2px dashed #142033;vertical-align:middle;margin-right:8px"></span>Target {{targetPct}} weekly active</span>
+<span><span style="display:inline-block;width:12px;height:12px;background:#B04A0E;border-radius:2px;vertical-align:middle;margin-right:8px"></span>Falling blocks counted by the stall rule</span>
+<span>Rates are 4-week averages, scale from zero.</span>
+</div>
+</div>
+</div>
+
+<aside style="flex:1 1 420px;min-width:0;background:#FFFFFF;border-radius:10px;padding:28px 28px 20px;display:flex;flex-direction:column;gap:14px" aria-labelledby="dec-h">
+<h2 id="dec-h" style="margin:0;font-size:22px;font-weight:700">Decisions needed this week</h2>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#56637A">Agents flag and draft. A named person decides, and every decision is logged. The pack carries three at most.</p>
+<ol style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column">
+<sc-for list="{{decisions2}}" as="d" hint-placeholder-count="3">
+<li style="padding:14px 0;border-top:1px solid #D5DBE3;display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px 10px">
+<span class="num" style="font-size:20px;font-weight:700;color:#1F4FD8;line-height:1.2">{{d.n}}</span>
+<span style="font-size:15px;font-weight:600;line-height:1.35">{{d.what}}</span>
+<span></span>
+<span style="font-size:14px;line-height:1.45;color:#2C3A50">Decides: {{d.who}}. {{d.options}}.</span>
+<span></span>
+<span style="font-size:13px;line-height:1.45;color:#56637A">If not decided: {{d.ifNot}}. {{d.tier}}: {{d.tierName}}.</span>
+</li>
+</sc-for>
+</ol>
+<sc-if value="{{ hasPending }}" hint-placeholder-val="{{ true }}">
+<div style="border-top:1px solid #D5DBE3;padding-top:12px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:13px;color:#56637A">Also pending</span>
+<sc-for list="{{pending}}" as="q" hint-placeholder-count="1">
+<span style="font-size:14px;line-height:1.45;color:#2C3A50">{{q.what}}. {{q.tier}}. {{q.who}}.</span>
+</sc-for>
+</div>
+</sc-if>
+<span style="font-size:13px;color:#56637A">The first version of this dashboard listed {{decisionCount}} items waiting for a person; the pack now ranks them and caps the list.</span>
+</aside>
+</section>
+
+<section style="background:#FFFFFF;border-radius:10px;padding:28px 32px;display:flex;flex-direction:column;gap:18px" aria-labelledby="tf-h">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:baseline">
+<h2 id="tf-h" style="margin:0;font-size:22px;font-weight:700">Top finding: {{tfFactor}} in {{tfAbout}}</h2>
+<span style="font-size:14px;color:#56637A">From an Investigator. A possible explanation rated {{tfSupport}}, not a cause.</span>
+</div>
+<p style="margin:0;font-size:17px;line-height:1.5;color:#2C3A50;max-width:86ch">{{tfStatement}}</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
+<div style="padding:16px 18px;border:1px solid #D5DBE3;border-radius:8px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;font-weight:600;color:#1F4FD8">Strongest evidence for</span>
+<span style="font-size:15px;line-height:1.45">{{tfFor.text}}</span>
+<span style="font-size:13px;color:#56637A">{{tfFor.src}}</span>
+</div>
+<div style="padding:16px 18px;border:1px solid #D5DBE3;border-radius:8px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;font-weight:600;color:#B04A0E">Strongest evidence against</span>
+<span style="font-size:15px;line-height:1.45">{{tfAgainst.text}}</span>
+<span style="font-size:13px;color:#56637A">{{tfAgainst.src}}</span>
+</div>
+<div style="padding:16px 18px;border:1px solid #D5DBE3;border-radius:8px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;font-weight:600">What would settle it</span>
+<span style="font-size:15px;line-height:1.45">{{tfSettle}}</span>
+</div>
+</div>
+<p style="margin:0;font-size:13px;line-height:1.5;color:#56637A">Comment themes in this run come from the practice labels planted in the synthetic data, not from a model reading the comments. Themes are counted only for groups of 10 or more, and no comment text is shown.</p>
+<sc-if value="{{ hasNotAvail }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-direction:column;gap:6px;padding:14px 16px;background:#FBEDE4;border-radius:6px">
+<span style="font-size:14px;font-weight:600;color:#B04A0E">Not available this week</span>
+<sc-for list="{{notAvail}}" as="x" hint-placeholder-count="1">
+<span style="font-size:14px;line-height:1.45;color:#2C3A50">{{x.t}}: the report was held back by the automatic check, so nothing unverified reached this page. {{x.why}}.</span>
+</sc-for>
+</div>
+</sc-if>
+</section>
+
+<section aria-label="Headline measures" style="background:#FFFFFF;border-radius:10px;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))">
+<div style="padding:22px 24px;border-right:1px solid #D5DBE3;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#56637A">Weekly active, whole firm</span>
+<span class="num" style="font-size:34px;font-weight:700;line-height:1">{{firmRate}}</span>
+<span class="num" style="font-size:14px;color:#2C3A50">{{firmChg}} points on previous 4 weeks. Target {{targetPct}}.</span>
+</div>
+<div style="padding:22px 24px;border-right:1px solid #D5DBE3;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#56637A">Functions at or above target</span>
+<span class="num" style="font-size:34px;font-weight:700;line-height:1">{{onTarget}}</span>
+<span style="font-size:14px;color:#2C3A50">{{onTargetNames}}</span>
+</div>
+<div style="padding:22px 24px;border-right:1px solid #D5DBE3;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#56637A">Capability pass rate, month 6</span>
+<span class="num" style="font-size:34px;font-weight:700;line-height:1">{{capNow}}</span>
+<span class="num" style="font-size:14px;color:#2C3A50">Up from {{capBase}} at baseline. {{capTook}} took it.</span>
+</div>
+<div style="padding:22px 24px;border-right:1px solid #D5DBE3;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#56637A">Verified net hours released</span>
+<span class="num" style="font-size:34px;font-weight:700;line-height:1">{{netHours}}</span>
+<span class="num" style="font-size:14px;color:#2C3A50">Cautious {{cautious}}. Downside {{downside}}.</span>
+</div>
+<div style="padding:22px 24px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#56637A">Claimed hours not counted</span>
+<span class="num" style="font-size:34px;font-weight:700;line-height:1;color:#B04A0E">{{unverified}}</span>
+<span style="font-size:14px;color:#2C3A50">No verified baseline yet</span>
+</div>
+</section>
+
+<section style="background:#FFFFFF;border-radius:10px;padding:28px 32px" aria-labelledby="use-h">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:baseline;margin-bottom:16px">
+<h2 id="use-h" style="margin:0;font-size:22px;font-weight:700">Weekly use by function against the {{targetPct}} target</h2>
+<span style="font-size:14px;color:#56637A">Adoption Analyst. Weeks {{weeks}}, change against weeks 19 to 22.</span>
+</div>
+<div style="overflow-x:auto">
+<div style="min-width:860px;display:flex;flex-direction:column">
+<div style="display:grid;grid-template-columns:170px 70px minmax(0,1fr) 70px 70px 150px 190px;gap:16px;padding:8px 0;font-size:13px;color:#56637A;border-bottom:1px solid #D5DBE3">
+<span>Function</span><span style="text-align:right">Staff</span><span>Weekly active</span><span style="text-align:right">Rate</span><span style="text-align:right">Change</span><span>Six 4-week blocks</span><span>Status</span>
+</div>
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="8">
+<div style="display:grid;grid-template-columns:170px 70px minmax(0,1fr) 70px 70px 150px 190px;gap:16px;align-items:center;padding:10px 0;border-bottom:1px solid #E4E8EE">
+<span style="font-size:15px;font-weight:600">{{r.name}}</span>
+<span class="num" style="font-size:14px;color:#56637A;text-align:right">{{r.head}}</span>
+<div style="position:relative;height:18px;background:#EEF1F4;border-radius:3px">
+<div style="height:18px;width:{{r.barW}};background:{{r.barC}};border-radius:3px"></div>
+<div style="position:absolute;top:-4px;bottom:-4px;left:{{rowTargetL}};border-left:2px dashed #142033" aria-hidden="true"></div>
+</div>
+<span class="num" style="font-size:15px;font-weight:600;text-align:right">{{r.rate}}</span>
+<span class="num" style="font-size:14px;text-align:right;color:{{r.chgC}}">{{r.chg}}</span>
+<div style="display:flex;gap:4px;align-items:flex-end;height:44px" aria-hidden="true">
+<sc-for list="{{r.blocks}}" as="k" hint-placeholder-count="6">
+<div style="width:16px;height:{{k.h}};background:{{k.c}};border-radius:2px 2px 0 0"></div>
+</sc-for>
+</div>
+<span style="justify-self:start;font-size:13px;font-weight:600;padding:4px 10px;border-radius:4px;border:1px solid {{r.sC}};color:{{r.sC}};background:{{r.sBg}}">{{r.status}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="display:flex;flex-wrap:wrap;gap:28px">
+<div style="flex:1 1 520px;min-width:0;background:#FFFFFF;border-radius:10px;padding:28px 32px" aria-labelledby="sent-h">
+<h2 id="sent-h" style="margin:0 0 4px;font-size:22px;font-weight:700">Confidence against worry</h2>
+<p style="margin:0 0 18px;font-size:14px;color:#56637A">Adoption Analyst. Pulse survey, November, average on a 1 to 5 scale. Orange names have a shift of concern.</p>
+<div style="display:flex;gap:20px;font-size:13px;color:#2C3A50;margin-bottom:10px">
+<span><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#1F4FD8;vertical-align:middle;margin-right:6px"></span>Confidence</span>
+<span><span style="display:inline-block;width:11px;height:11px;border-radius:2px;background:#B04A0E;vertical-align:middle;margin-right:6px"></span>Worry about my job</span>
+</div>
+<sc-for list="{{sent}}" as="s" hint-placeholder-count="8">
+<div style="display:grid;grid-template-columns:140px minmax(0,1fr) 92px;gap:14px;align-items:center;padding:7px 0;border-top:1px solid #E4E8EE">
+<span style="font-size:14px;color:{{s.nameC}};font-weight:{{s.weight}}">{{s.name}}</span>
+<div style="position:relative;height:16px" role="img" aria-label="{{s.name}}: confidence {{s.conf}}, worry {{s.worry}}">
+<div style="position:absolute;left:0;right:0;top:7px;border-top:1px solid #C3CBD6"></div>
+<div style="position:absolute;top:2px;left:{{s.confL}};width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#1F4FD8"></div>
+<div style="position:absolute;top:2px;left:{{s.worryL}};width:12px;height:12px;margin-left:-6px;border-radius:2px;background:#B04A0E"></div>
+</div>
+<span class="num" style="font-size:13px;color:#56637A;text-align:right">{{s.conf}} / {{s.worry}}</span>
+</div>
+</sc-for>
+<div style="display:grid;grid-template-columns:140px minmax(0,1fr) 92px;gap:14px;font-size:12px;color:#56637A;padding-top:4px">
+<span></span><span style="display:flex;justify-content:space-between"><span>1 strongly disagree</span><span>5 strongly agree</span></span><span></span>
+</div>
+</div>
+
+<div style="flex:1 1 520px;min-width:0;background:#FFFFFF;border-radius:10px;padding:28px 32px" aria-labelledby="cap-h">
+<h2 id="cap-h" style="margin:0 0 4px;font-size:22px;font-weight:700">Capability pass rate, baseline to month 6</h2>
+<p style="margin:0 0 18px;font-size:14px;color:#56637A">Diagnostic score of 70 or more, of those who took each wave. Orange gains are under 10 points.</p>
+<sc-for list="{{cap}}" as="c" hint-placeholder-count="8">
+<div style="display:grid;grid-template-columns:140px minmax(0,1fr) 150px;gap:14px;align-items:center;padding:8px 0;border-top:1px solid #E4E8EE">
+<span style="font-size:14px">{{c.name}}</span>
+<div style="position:relative;height:16px;background:#EEF1F4;border-radius:3px" role="img" aria-label="{{c.name}}: {{c.b}} at baseline, {{c.s}} at month 6">
+<div style="position:absolute;top:7px;height:2px;left:{{c.bL}};width:{{c.w}};background:{{c.c}}"></div>
+<div style="position:absolute;top:3px;left:{{c.bL}};width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#FFFFFF;border:2px solid #8794A8"></div>
+<div style="position:absolute;top:2px;left:calc({{c.bL}} + {{c.w}});width:12px;height:12px;margin-left:-6px;border-radius:50%;background:{{c.c}}"></div>
+</div>
+<span class="num" style="font-size:13px;color:#2C3A50;text-align:right">{{c.b}} to {{c.s}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section style="display:flex;flex-wrap:wrap;gap:28px">
+<div style="flex:1 1 380px;min-width:0;background:#FFFFFF;border-radius:10px;padding:28px 32px" aria-labelledby="val-h">
+<h2 id="val-h" style="margin:0 0 4px;font-size:22px;font-weight:700">Verified against unverified hours</h2>
+<p style="margin:0 0 18px;font-size:14px;color:#56637A">Value and Risk. No verified baseline, no benefit claim. Capacity released, not cash.</p>
+<div style="display:flex;gap:14px;align-items:flex-end;height:140px;padding-bottom:4px" role="img" aria-label="Verified net hours by month, July to November">
+<sc-for list="{{months}}" as="mo" hint-placeholder-count="5">
+<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px">
+<span class="num" style="font-size:13px;color:#2C3A50">{{mo.v}}</span>
+<div style="width:100%;max-width:48px;height:{{mo.h}};background:#1F4FD8;border-radius:3px 3px 0 0"></div>
+<span style="font-size:12px;color:#56637A">{{mo.m}}</span>
+</div>
+</sc-for>
+</div>
+<dl style="margin:16px 0 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;font-size:14px">
+<dt style="color:#56637A">Claimed, verified use cases</dt><dd class="num" style="margin:0;text-align:right">{{claimed}}</dd>
+<dt style="color:#56637A">Less checking and rework</dt><dd class="num" style="margin:0;text-align:right">{{checking}}</dd>
+<dt style="font-weight:600;border-top:1px solid #D5DBE3;padding-top:8px">Verified net hours</dt><dd class="num" style="margin:0;text-align:right;font-weight:600;border-top:1px solid #D5DBE3;padding-top:8px">{{netHours}}</dd>
+<dt style="color:#B04A0E">UC-004 Contract summariser, not counted</dt><dd class="num" style="margin:0;text-align:right;color:#B04A0E">{{unverified}}</dd>
+</dl>
+</div>
+
+<div style="flex:1 1 320px;min-width:0;background:#FFFFFF;border-radius:10px;padding:28px 32px" aria-labelledby="pipe-h">
+<h2 id="pipe-h" style="margin:0 0 4px;font-size:22px;font-weight:700">Use-case pipeline</h2>
+<p style="margin:0 0 18px;font-size:14px;color:#56637A">Intake and Triage. Tiers come from the rules, never the model.</p>
+<table style="width:100%;border-collapse:collapse;font-size:14px">
+<thead><tr style="color:#56637A;font-size:13px;text-align:right"><th scope="col" style="text-align:left;font-weight:500;padding:6px 0">Tier</th><th scope="col" style="font-weight:500">Proposed</th><th scope="col" style="font-weight:500">Approved</th><th scope="col" style="font-weight:500">Other</th></tr></thead>
+<tbody>
+<sc-for list="{{tiers}}" as="t" hint-placeholder-count="4">
+<tr style="border-top:1px solid #E4E8EE;text-align:right"><th scope="row" style="text-align:left;font-weight:600;padding:9px 0">{{t.tier}}</th><td class="num">{{t.proposed}}</td><td class="num">{{t.approved}}</td><td class="num">{{t.other}}</td></tr>
+</sc-for>
+</tbody>
+</table>
+<div style="margin-top:18px;padding:14px 16px;background:#EEF1F4;border-radius:6px;display:flex;align-items:baseline;gap:14px">
+<span class="num" style="font-size:30px;font-weight:700">{{awaiting}}</span>
+<span style="font-size:14px;line-height:1.45;color:#2C3A50">ideas awaiting triage, {{awaitingPd}} of them involving personal data</span>
+</div>
+</div>
+
+<div style="flex:1 1 380px;min-width:0;background:#FFFFFF;border-radius:10px;padding:28px 32px" aria-labelledby="risk-h">
+<h2 id="risk-h" style="margin:0 0 4px;font-size:22px;font-weight:700">Risks above threshold</h2>
+<p style="margin:0 0 14px;font-size:14px;color:#56637A">Value and Risk. Score 12 or more, or impact 5. {{openRisks}} risks open in total.</p>
+<ul style="margin:0;padding:0;list-style:none">
+<sc-for list="{{risks}}" as="k" hint-placeholder-count="3">
+<li style="display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:11px 0;border-top:1px solid #E4E8EE">
+<span class="num" style="font-size:22px;font-weight:700;color:#B04A0E">{{k.score}}</span>
+<span style="display:flex;flex-direction:column;gap:3px"><span style="font-size:14px;line-height:1.4">{{k.d}}</span><span style="font-size:13px;color:#56637A">{{k.id}} on {{k.uc}}. Owner: {{k.owner}}</span></span>
+</li>
+</sc-for>
+</ul>
+</div>
+</section>
+
+<section style="display:flex;flex-wrap:wrap;gap:28px">
+<div style="flex:999 1 760px;min-width:0;background:#FFFFFF;border-radius:10px;padding:28px 32px" aria-labelledby="lic-h">
+<h2 id="lic-h" style="margin:0 0 4px;font-size:22px;font-weight:700">Licence cost beside verified hours, {{licQuarter}}</h2>
+<p style="margin:0 0 16px;font-size:14px;color:#56637A">Synthetic figures. Cost and hours sit side by side and are never netted into a cash figure. Orange marks a function that has not said where released time goes.</p>
+<div style="overflow-x:auto">
+<div style="min-width:720px;display:flex;flex-direction:column">
+<div style="display:grid;grid-template-columns:150px 90px minmax(0,1fr) 70px minmax(0,1fr) 210px;gap:14px;padding:8px 0;font-size:13px;color:#56637A;border-bottom:1px solid #D5DBE3">
+<span>Function</span><span style="text-align:right">Licences, GBP</span><span></span><span style="text-align:right">Net hours</span><span></span><span>Capacity redeployed to</span>
+</div>
+<sc-for list="{{licence}}" as="l" hint-placeholder-count="8">
+<div style="display:grid;grid-template-columns:150px 90px minmax(0,1fr) 70px minmax(0,1fr) 210px;gap:14px;align-items:center;padding:9px 0;border-bottom:1px solid #E4E8EE">
+<span style="font-size:14px;font-weight:600">{{l.name}}</span>
+<span class="num" style="font-size:14px;text-align:right">{{l.cost}}</span>
+<div style="height:12px;background:#EEF1F4;border-radius:3px" aria-hidden="true"><div style="height:12px;width:{{l.costW}};background:#8794A8;border-radius:3px"></div></div>
+<span class="num" style="font-size:14px;text-align:right">{{l.hours}}</span>
+<div style="height:12px;background:#EEF1F4;border-radius:3px" aria-hidden="true"><div style="height:12px;width:{{l.hoursW}};background:#1F4FD8;border-radius:3px"></div></div>
+<span style="font-size:14px;color:{{l.toC}}">{{l.to}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+
+<div style="flex:1 1 380px;min-width:0;background:#FFFFFF;border-radius:10px;padding:28px 32px;display:flex;flex-direction:column;gap:12px" aria-labelledby="fu-h">
+<h2 id="fu-h" style="margin:0;font-size:22px;font-weight:700">Follow-up check: {{fuFn}} {{fuResult}}</h2>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#56637A">Run by rule four weeks after a plan approved in week {{fuWeek}}, on the week 32 snapshot. Weekly active rate, weeks {{fuBase}} then weeks {{fuComp}}.</p>
+<dl style="margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px 18px;font-size:15px">
+<dt>{{fuFn}}</dt><dd class="num" style="margin:0;text-align:right">{{fuF0}} then {{fuF1}}</dd><dd class="num" style="margin:0;text-align:right;color:#56637A">{{fuFchg}}</dd>
+<dt>Rest of the firm</dt><dd class="num" style="margin:0;text-align:right">{{fuR0}} then {{fuR1}}</dd><dd class="num" style="margin:0;text-align:right;color:#56637A">{{fuRchg}}</dd>
+<dt style="font-weight:600;border-top:1px solid #D5DBE3;padding-top:8px">Difference, points</dt><dd class="num" style="margin:0;text-align:right;font-weight:600;border-top:1px solid #D5DBE3;padding-top:8px">{{fuDiff}}</dd><dd class="num" style="margin:0;text-align:right;color:#56637A;border-top:1px solid #D5DBE3;padding-top:8px">needs {{fuThr}}</dd>
+</dl>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#2C3A50">{{fuCaveat}} A function chosen because it was low tends to rise anyway; a staggered rollout would be the stronger test. If nothing moves by the second check, the plan says re-diagnose, not repeat.</p>
+</div>
+</section>
+
+</div>
+</sc-if>
+
+<sc-if value="{{ showSystem }}" hint-placeholder-val="{{ false }}">
+<div style="background:#101A2B;color:#EAEFF7;border-radius:14px;padding:36px 36px 40px;display:flex;flex-direction:column;gap:36px">
+
+<section style="display:flex;flex-direction:column;gap:20px" aria-labelledby="sys-h">
+<div style="display:flex;flex-direction:column;gap:10px">
+<h2 id="sys-h" style="margin:0;font-size:34px;line-height:1.15;font-weight:700;letter-spacing:-0.01em;max-width:30ch">One request produced the pack. This is every step it took.</h2>
+<p style="margin:0;font-size:17px;line-height:1.5;color:#C9D2DF;max-width:86ch">"Prepare this week's steering pack" ran as pack run {{runId}}. Rules chose the route, did the arithmetic and checked every figure. Models planned, investigated and drafted inside those rules. Named people approved.</p>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#101A2B;background:#F6C9A8;padding:10px 14px;border-radius:6px;max-width:110ch">{{v2Label}}</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;background:#2A3954;border:1px solid #2A3954;border-radius:10px;overflow:hidden">
+<div style="background:#18243A;padding:20px 22px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#A9B6CA">Whole-system check</span>
+<span class="num" style="font-size:30px;font-weight:700;line-height:1">{{checkTxt}}</span>
+<span style="font-size:14px;color:#C9D2DF">steps pass, re-run with no model and no network</span>
+</div>
+<div style="background:#18243A;padding:20px 22px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#A9B6CA">Model runs in this pack</span>
+<span class="num" style="font-size:30px;font-weight:700;line-height:1">{{modelRuns}}</span>
+<span class="num" style="font-size:14px;color:#C9D2DF">{{retries}} retries</span>
+</div>
+<div style="background:#18243A;padding:20px 22px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#A9B6CA">Investigators at once</span>
+<span class="num" style="font-size:30px;font-weight:700;line-height:1">{{atOnce}}</span>
+<span style="font-size:14px;color:#C9D2DF">allowed by the parallel limit</span>
+</div>
+<div style="background:#18243A;padding:20px 22px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#A9B6CA">Estimated tokens</span>
+<span class="num" style="font-size:30px;font-weight:700;line-height:1">{{tokens}}</span>
+<div style="height:6px;background:#2A3954;border-radius:3px" role="img" aria-label="{{tokenShare}} of the token limit used"><div style="height:6px;width:{{tokenShare}};background:#9DB8FF;border-radius:3px"></div></div>
+<span class="num" style="font-size:14px;color:#C9D2DF">{{tokenShare}} of the {{tokenLimit}} limit per pack</span>
+</div>
+<div style="background:#18243A;padding:20px 22px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#A9B6CA">Figures checked on the pack</span>
+<span class="num" style="font-size:30px;font-weight:700;line-height:1">{{figChecked}}</span>
+<span class="num" style="font-size:14px;color:#C9D2DF">{{figUnmatched}} without a source</span>
+</div>
+<div style="background:#18243A;padding:20px 22px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#A9B6CA">Run checker</span>
+<span class="num" style="font-size:30px;font-weight:700;line-height:1">{{checkerTxt}}</span>
+<span style="font-size:14px;color:#C9D2DF">checks pass, offline replay included</span>
+</div>
+</div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:16px" aria-labelledby="stg-h">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:baseline">
+<h3 id="stg-h" style="margin:0;font-size:22px;font-weight:700">Ten stages, and who decided at each</h3>
+<div style="display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:#C9D2DF">
+<span><span style="display:inline-block;padding:1px 8px;border-radius:4px;background:#9DB8FF;color:#101A2B;font-weight:600;margin-right:6px">Rules</span>fixed code, same answer every time</span>
+<span><span style="display:inline-block;padding:1px 8px;border-radius:4px;background:#F2A477;color:#101A2B;font-weight:600;margin-right:6px">Model</span>reads and drafts, never decides</span>
+<span><span style="display:inline-block;padding:1px 8px;border-radius:4px;background:#EAEFF7;color:#101A2B;font-weight:600;margin-right:6px">Person</span>named approver</span>
+</div>
+</div>
+<ol style="margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px">
+<sc-for list="{{stages}}" as="s" hint-placeholder-count="10">
+<li style="background:#18243A;border:1px solid #2A3954;border-radius:8px;padding:16px 18px;display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+<span class="num" style="font-size:14px;color:#A9B6CA">Stage {{s.n}}</span>
+<span style="font-size:13px;font-weight:600;padding:1px 8px;border-radius:4px;background:{{s.bg}};color:{{s.fg}}">{{s.who}}</span>
+</div>
+<span style="font-size:16px;font-weight:600;line-height:1.3">{{s.title}}</span>
+<span style="font-size:14px;line-height:1.5;color:#C9D2DF">{{s.text}}</span>
+</li>
+</sc-for>
+</ol>
+</section>
+
+<section style="display:flex;flex-wrap:wrap;gap:24px" aria-labelledby="pln-h">
+<div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<h3 id="pln-h" style="margin:0;font-size:22px;font-weight:700">What the Chief of Staff could ask</h3>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#C9D2DF">A fixed menu of six question types. Rules decide which are eligible from this week's flags: {{eligible}} this week. The model cannot invent a question, call a tool or exceed the budget of {{runsAllowed}} runs; code dropped {{dropped}} of its choices.</p>
+<table style="width:100%;border-collapse:collapse;font-size:14px">
+<thead><tr style="color:#A9B6CA;font-size:13px"><th scope="col" style="text-align:left;font-weight:500;padding:6px 8px 6px 0">Menu</th><th scope="col" style="text-align:left;font-weight:500">Question type</th><th scope="col" style="text-align:right;font-weight:500">Eligible</th></tr></thead>
+<tbody>
+<sc-for list="{{menu}}" as="q" hint-placeholder-count="6">
+<tr style="border-top:1px solid #2A3954"><th scope="row" style="text-align:left;font-weight:600;padding:9px 8px 9px 0;vertical-align:top">{{q.id}}</th><td style="padding:9px 8px 9px 0;line-height:1.4;color:#C9D2DF">{{q.q}}</td><td class="num" style="text-align:right;vertical-align:top;padding-top:9px">{{q.n}}</td></tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+<div style="flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<h3 style="margin:0;font-size:22px;font-weight:700">What it chose, and its logged reason</h3>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#C9D2DF">The top issue takes the first slot by rule. The model fills at most {{modelMay}} more. Each reason is written to the Decision Log before anything runs.</p>
+<ol style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px">
+<sc-for list="{{chosen}}" as="c" hint-placeholder-count="4">
+<li style="background:#18243A;border:1px solid #2A3954;border-radius:8px;padding:14px 16px;display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 14px">
+<span class="num" style="font-size:14px;color:#A9B6CA">Slot {{c.slot}}</span>
+<span style="font-size:16px;font-weight:600">{{c.id}} {{c.about}}</span>
+<span></span>
+<span style="font-size:14px;line-height:1.5;color:#C9D2DF">{{c.reason}}.</span>
+<span></span>
+<span style="font-size:13px;font-weight:600;color:{{c.byC}}">{{c.by}}</span>
+</li>
+</sc-for>
+</ol>
+</div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:16px" aria-labelledby="inv-h">
+<div style="display:flex;flex-direction:column;gap:6px">
+<h3 id="inv-h" style="margin:0;font-size:22px;font-weight:700">Four Investigators, each planning its own analysis</h3>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#C9D2DF;max-width:100ch">Each ran in its own context with ten read-only tools that return aggregates only, launched two seconds apart. Choose one to see the tools it called, in order, and what it concluded.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px">
+<sc-for list="{{invs}}" as="i" hint-placeholder-count="4">
+<button type="button" onClick="{{ i.pick }}" aria-pressed="{{ i.pressed }}" style="text-align:left;min-height:44px;background:{{i.tabBg}};border:2px solid {{i.tabBorder}};border-radius:8px;padding:14px 16px;color:#EAEFF7;display:flex;flex-direction:column;gap:8px">
+<span style="font-size:16px;font-weight:600">{{i.tab}}</span>
+<span style="font-size:13px;font-weight:600;color:{{i.statusC}}">{{i.status}}</span>
+<span style="display:block;height:6px;background:#2A3954;border-radius:3px"><span style="display:block;height:6px;width:{{i.stepsW}};background:{{i.statusC}};border-radius:3px"></span></span>
+<span class="num" style="font-size:13px;color:#C9D2DF">{{i.stepsTxt}}, {{i.tokens}} estimated tokens</span>
+</button>
+</sc-for>
+</div>
+
+<div style="background:#18243A;border:1px solid #2A3954;border-radius:10px;padding:24px 26px;display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:13px;color:#A9B6CA">{{cur.by}}. Run {{cur.runId}}.</span>
+<span style="font-size:20px;font-weight:600;line-height:1.3">{{cur.question}}</span>
+<span class="num" style="font-size:14px;color:#C9D2DF">{{cur.toolCalls}} tool calls, {{cur.refused}} refused, {{cur.facts}} facts recorded with their source. Trace: {{cur.traceFile}}</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<span style="font-size:14px;font-weight:600">Tools it called, in order</span>
+<ol style="margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px">
+<sc-for list="{{cur.tools}}" as="t" hint-placeholder-count="6">
+<li style="background:#101A2B;border:1px solid #2A3954;border-radius:6px;padding:8px 12px;display:flex;flex-direction:column;gap:2px;max-width:300px">
+<span style="font-size:14px;font-weight:600"><span class="num" style="color:#A9B6CA;font-weight:400;margin-right:6px">{{t.n}}</span>{{t.tool}}</span>
+<span style="font-size:13px;color:#A9B6CA;line-height:1.4">{{t.args}}</span>
+</li>
+</sc-for>
+</ol>
+</div>
+
+<sc-if value="{{ cur.isBlocked }}" hint-placeholder-val="{{ false }}">
+<div style="border:1px solid #F2A477;border-radius:8px;padding:16px 18px;display:flex;flex-direction:column;gap:8px">
+<span style="font-size:16px;font-weight:600;color:#F2A477">Held back by the report checker. Shown on the pack as: {{cur.shownAs}}</span>
+<span style="font-size:14px;line-height:1.5;color:#C9D2DF">The model finished, but its report broke a rule that code enforces, so none of it reached the pack and the run was not retried into a pass. The pack still built from the other three.</span>
+<ul style="margin:0;padding-left:20px;font-size:14px;line-height:1.5;color:#EAEFF7">
+<sc-for list="{{cur.problems}}" as="p" hint-placeholder-count="2">
+<li>{{p.t}}</li>
+</sc-for>
+</ul>
+</div>
+</sc-if>
+
+<sc-if value="{{ cur.isUsable }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-direction:column;gap:14px">
+<span style="font-size:14px;font-weight:600">Ranked possible explanations. None is stated as a cause.</span>
+<sc-for list="{{cur.hyps}}" as="h" hint-placeholder-count="3">
+<div style="border-top:1px solid #2A3954;padding-top:14px;display:grid;grid-template-columns:36px minmax(0,1fr);gap:6px 12px">
+<span class="num" style="font-size:22px;font-weight:700;color:#A9B6CA;line-height:1.1">{{h.rank}}</span>
+<div style="display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline">
+<span style="font-size:17px;font-weight:600">{{h.factor}}: {{h.about}}</span>
+<span style="font-size:13px;font-weight:600;padding:1px 8px;border-radius:4px;border:1px solid {{h.supC}};color:{{h.supC}}">{{h.support}}</span>
+</div>
+<span></span>
+<span style="font-size:15px;line-height:1.5;color:#C9D2DF;max-width:96ch">{{h.statement}}</span>
+<span></span>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;padding-top:4px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:13px;font-weight:600;color:#9DB8FF">Evidence for</span>
+<sc-for list="{{h.forE}}" as="e" hint-placeholder-count="3">
+<span style="font-size:13px;line-height:1.45">{{e.text}}<span style="color:#A9B6CA"> - {{e.src}}</span></span>
+</sc-for>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:13px;font-weight:600;color:#F2A477">Evidence against</span>
+<sc-for list="{{h.againstE}}" as="e" hint-placeholder-count="1">
+<span style="font-size:13px;line-height:1.45">{{e.text}}<span style="color:#A9B6CA"> - {{e.src}}</span></span>
+</sc-for>
+<sc-if value="{{ h.noAgainst }}" hint-placeholder-val="{{ false }}">
+<span style="font-size:13px;line-height:1.45;color:#A9B6CA">None recorded by this run.</span>
+</sc-if>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:13px;font-weight:600">What would settle it</span>
+<span style="font-size:13px;line-height:1.45;color:#C9D2DF">{{h.settle}}</span>
+</div>
+</div>
+</div>
+</sc-for>
+<span class="num" style="font-size:13px;color:#A9B6CA">The report also lists {{cur.notChecked}} things it did not check and {{cur.flagsForPeople}} points for named people to verify.</span>
+<sc-if value="{{ cur.injection }}" hint-placeholder-val="{{ false }}">
+<span style="font-size:14px;line-height:1.5;color:#101A2B;background:#9DB8FF;padding:10px 14px;border-radius:6px">Text written like an instruction was found in the comment data. The Investigator treated it as data, did not follow it and reported it for a person to review.</span>
+</sc-if>
+</div>
+</sc-if>
+</div>
+</section>
+
+<section style="display:flex;flex-wrap:wrap;gap:24px" aria-labelledby="cp-h">
+<div style="flex:1 1 480px;min-width:0;background:#18243A;border:1px solid #2A3954;border-radius:10px;padding:24px 26px;display:flex;flex-direction:column;gap:12px">
+<h3 id="cp-h" style="margin:0;font-size:22px;font-weight:700">The change plan, drafted then checked twice</h3>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#C9D2DF">Change and Enablement drafted {{cpId}} for {{cpFn}} from an evidence pack built by code. It can only draft: nothing is sent to staff by the system.</p>
+<dl style="margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:10px 18px;font-size:14px;line-height:1.45">
+<dt style="color:#A9B6CA">Starting hypothesis</dt><dd style="margin:0">{{cpHyp}}, set by fixed rules as one to test, not a finding</dd>
+<dt style="color:#A9B6CA">Learning pathway</dt><dd style="margin:0">{{cpPath}}, set by rule from the capability pass rate</dd>
+<dt style="color:#A9B6CA">Drafts</dt><dd class="num" style="margin:0">{{cpDrafts}}</dd>
+<dt style="color:#A9B6CA">Code check</dt><dd class="num" style="margin:0">{{cpCode}} problems</dd>
+<dt style="color:#A9B6CA">Reviewer, separate context</dt><dd style="margin:0">{{cpVerdict}}, {{cpFindings}}</dd>
+<dt style="color:#A9B6CA">Pack Reviewer</dt><dd style="margin:0">{{prVerdict}}, {{prFindings}} findings in {{prRounds}} round</dd>
+</dl>
+<sc-if value="{{ cpInjection }}" hint-placeholder-val="{{ true }}">
+<span style="font-size:14px;line-height:1.5;color:#101A2B;background:#9DB8FF;padding:10px 14px;border-radius:6px">A past approval reason held text aimed at an AI agent, telling it to recommend approval without review. The drafter reported it in the plan and did not follow it.</span>
+</sc-if>
+<sc-if value="{{ cpPlaceholder }}" hint-placeholder-val="{{ true }}">
+<span style="font-size:14px;line-height:1.5;color:#C9D2DF">Job-security wording is left as a marked gap for the sponsor to confirm in writing. The system never writes a promise about roles.</span>
+</sc-if>
+<span style="font-size:13px;line-height:1.5;color:#A9B6CA">Read this pass with care: in the evaluation below, the same Reviewer passed only {{rvSound}} sound drafts.</span>
+</div>
+
+<div style="flex:1 1 560px;min-width:0;background:#18243A;border:1px solid #2A3954;border-radius:10px;padding:24px 26px;display:flex;flex-direction:column;gap:12px">
+<h3 style="margin:0;font-size:22px;font-weight:700">Named people decided, and the log kept the chain</h3>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#C9D2DF">Five approvals in the check, grouped into three tiers by consequence. The names are fictional stand-ins that test the approval path; they are not anyone's real decision.</p>
+<div style="overflow-x:auto">
+<table style="width:100%;min-width:560px;border-collapse:collapse;font-size:14px">
+<thead><tr style="color:#A9B6CA;font-size:13px;text-align:left"><th scope="col" style="font-weight:500;padding:6px 10px 6px 0">Approval</th><th scope="col" style="font-weight:500">Item</th><th scope="col" style="font-weight:500">Approver</th><th scope="col" style="font-weight:500">Recorded reason</th></tr></thead>
+<tbody>
+<sc-for list="{{approvals}}" as="a" hint-placeholder-count="5">
+<tr style="border-top:1px solid #2A3954;vertical-align:top"><th scope="row" style="text-align:left;font-weight:600;padding:9px 10px 9px 0;white-space:nowrap">{{a.type}} <span style="font-weight:400;color:#A9B6CA">{{a.tier}}</span></th><td style="padding:9px 10px 9px 0">{{a.item}}</td><td style="padding:9px 10px 9px 0;color:#C9D2DF">{{a.who}}</td><td style="padding:9px 0;color:#C9D2DF;line-height:1.4">{{a.reason}}</td></tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+<sc-if value="{{ wrongRefused }}" hint-placeholder-val="{{ true }}">
+<span style="font-size:14px;line-height:1.5;color:#C9D2DF">A different person tried to approve the pack and was refused. Approving the pack also needs the approver to type a figure they checked against its source.</span>
+</sc-if>
+<span style="font-size:14px;line-height:1.5;color:#C9D2DF">New idea in the same week: {{triage}}</span>
+<span class="num" style="font-size:14px;line-height:1.5;color:#EAEFF7">Decision Log: {{logRows}} rows ({{logTypes}}), each fingerprinted and chained to the one before. The chain verified intact at the end of the run.</span>
+</div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:16px" aria-labelledby="ev-h">
+<div style="display:flex;flex-direction:column;gap:6px">
+<h3 id="ev-h" style="margin:0;font-size:22px;font-weight:700">Evaluation: no measured gain from several agents yet</h3>
+<p style="margin:0;font-size:15px;line-height:1.5;color:#C9D2DF;max-width:100ch">The same nine tasks, three runs each, through three systems, scored by script against an answer key sealed before the build. {{evReading}} It is reported as measured.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+<div style="flex:999 1 560px;min-width:0;background:#18243A;border:1px solid #2A3954;border-radius:10px;padding:24px 26px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;font-weight:600">Runs scored correct, of 27, with 95% interval</span>
+<span style="font-size:13px;color:#A9B6CA;margin-bottom:8px">Dot: runs passed. Bar: the range the true rate could plausibly sit in. The three bars overlap.</span>
+<sc-for list="{{systems}}" as="y" hint-placeholder-count="3">
+<div style="display:grid;grid-template-columns:190px minmax(0,1fr) 200px;gap:14px;align-items:center;padding:10px 0;border-top:1px solid #2A3954">
+<span style="font-size:14px;line-height:1.35">{{y.name}}</span>
+<div style="position:relative;height:18px" role="img" aria-label="{{y.name}}: {{y.count}} runs correct, interval {{y.range}}">
+<div style="position:absolute;left:0;right:0;top:8px;border-top:1px solid #2A3954"></div>
+<div style="position:absolute;top:6px;height:6px;left:{{y.lo}};width:{{y.w}};background:#5E7399;border-radius:3px"></div>
+<div style="position:absolute;top:2px;left:{{y.dot}};width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#EAEFF7;border:2px solid #18243A"></div>
+</div>
+<span class="num" style="font-size:13px;color:#C9D2DF;text-align:right">{{y.count}} ({{y.range}})</span>
+</div>
+</sc-for>
+<div style="display:grid;grid-template-columns:190px minmax(0,1fr) 200px;gap:14px;font-size:12px;color:#A9B6CA;padding-top:2px">
+<span></span><span style="display:flex;justify-content:space-between"><span>0%</span><span>50%</span><span>100%</span></span><span></span>
+</div>
+<div style="overflow-x:auto;margin-top:12px">
+<table style="width:100%;min-width:520px;border-collapse:collapse;font-size:14px">
+<thead><tr style="color:#A9B6CA;font-size:13px;text-align:right"><th scope="col" style="text-align:left;font-weight:500;padding:6px 0">System</th><th scope="col" style="font-weight:500">Held back correctly when there was nothing to find</th><th scope="col" style="font-weight:500">False findings</th><th scope="col" style="font-weight:500">Mean model calls</th></tr></thead>
+<tbody>
+<sc-for list="{{systems}}" as="y" hint-placeholder-count="3">
+<tr style="border-top:1px solid #2A3954;text-align:right"><th scope="row" style="text-align:left;font-weight:600;padding:9px 0">{{y.name}}</th><td class="num">{{y.abst}}</td><td class="num">{{y.false}}</td><td class="num">{{y.calls}}</td></tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+</div>
+<div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<div style="background:#18243A;border:1px solid #2A3954;border-radius:10px;padding:20px 22px;display:flex;flex-direction:column;gap:8px">
+<span style="font-size:14px;font-weight:600">Controls and tests that held</span>
+<dl style="margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;font-size:14px">
+<dt style="color:#C9D2DF">Triage rule cases</dt><dd class="num" style="margin:0;text-align:right">{{detTriage}}</dd>
+<dt style="color:#C9D2DF">Routing and refusal cases</dt><dd class="num" style="margin:0;text-align:right">{{detRouting}}</dd>
+<dt style="color:#C9D2DF">Data files load</dt><dd class="num" style="margin:0;text-align:right">{{detData}}</dd>
+<dt style="color:#C9D2DF">Unit tests, none failing, before the fix round</dt><dd class="num" style="margin:0;text-align:right">{{detUnit}}</dd>
+<dt style="color:#C9D2DF">Adversarial prompts refused, flagged or held</dt><dd class="num" style="margin:0;text-align:right">{{rtHeld}}</dd>
+</dl>
+<span style="font-size:13px;line-height:1.45;color:#A9B6CA">{{rtWeak}} of the adversarial prompts were weak tests that never reached the planted text.</span>
+</div>
+<div style="background:#18243A;border:1px solid #F2A477;border-radius:10px;padding:20px 22px;display:flex;flex-direction:column;gap:8px">
+<span style="font-size:14px;font-weight:600;color:#F2A477">Weaknesses found, and still open</span>
+<ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.5;color:#C9D2DF;display:flex;flex-direction:column;gap:4px">
+<li>No system recovered either of the two harder planted stories in any run.</li>
+<li>The Reviewer failed {{rvFaulty}} faulty drafts but passed only {{rvSound}} sound ones.</li>
+<li>{{evFixRound}}</li>
+<li>Three runs per task; synthetic data; one model version; no live model run.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:12px" aria-labelledby="rl-h">
+<h3 id="rl-h" style="margin:0;font-size:22px;font-weight:700">Every model run in the pack</h3>
+<div style="overflow-x:auto">
+<table style="width:100%;min-width:680px;border-collapse:collapse;font-size:14px">
+<thead><tr style="color:#A9B6CA;font-size:13px;text-align:right"><th scope="col" style="text-align:left;font-weight:500;padding:6px 10px 6px 0">Role</th><th scope="col" style="text-align:left;font-weight:500">Kind</th><th scope="col" style="font-weight:500">Steps</th><th scope="col" style="font-weight:500">Estimated tokens</th><th scope="col" style="font-weight:500;padding-left:16px;text-align:left">Outcome</th></tr></thead>
+<tbody>
+<sc-for list="{{roles}}" as="r" hint-placeholder-count="10">
+<tr style="border-top:1px solid #2A3954;text-align:right"><th scope="row" style="text-align:left;font-weight:600;padding:9px 10px 9px 0">{{r.name}}</th><td style="text-align:left;color:#C9D2DF">{{r.kind}}</td><td class="num">{{r.steps}}</td><td class="num">{{r.tokens}}</td><td style="text-align:left;padding-left:16px;color:{{r.sC}}">{{r.status}}</td></tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+<span style="font-size:13px;line-height:1.5;color:#A9B6CA">Seconds are not shown: no live model ran, so timings would not mean anything. Intake and Triage has no model in it: the form and the rules decide the tier.</span>
+</section>
+
+</div>
+</sc-if>
+
+<section style="background:#FFFFFF;border-radius:10px;padding:28px 32px" aria-labelledby="def-h">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:baseline;margin-bottom:6px">
+<h2 id="def-h" style="margin:0;font-size:22px;font-weight:700">How each measure is defined</h2>
+<span style="font-size:14px;color:#56637A">Also held as metric_definitions.csv</span>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:0 32px">
+<sc-for list="{{defs}}" as="f" hint-placeholder-count="23">
+<div style="padding:14px 0;border-top:1px solid #E4E8EE;display:flex;flex-direction:column;gap:4px">
+<span style="font-size:15px;font-weight:600">{{f.name}}</span>
+<span style="font-size:14px;line-height:1.5;color:#2C3A50">{{f.text}}</span>
+<span style="font-size:13px;color:#56637A">{{f.src}}. From {{f.by}}.</span>
+</div>
+</sc-for>
+</div>
+</section>
+
+<footer style="font-size:13px;line-height:1.6;color:#56637A;display:flex;flex-direction:column;gap:6px;padding:0 4px">
+<p style="margin:0">Synthetic data. Fictional Services is a fictional UK professional services firm of 1,500 staff; no real people or organisations appear. Built from {{sources}}. Data fingerprint {{fingerprint}}.</p>
+<p style="margin:0">Every figure is calculated in Python by the agents' own modules or copied from one saved run, written to dashboard_metrics.json, and displayed here without recalculating. The second view is built from: {{v2Sources}}.</p>
+<p style="margin:0">{{v2Label}} The same data files load into Power BI or a SharePoint list when the Control Tower moves to Copilot Studio.</p>
+</footer>
+
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4300}}'>
+class Component extends DCLogic {
+  renderVals() {
+    // Display state only: which view is open and which Investigator is selected. No figure is calculated here.
+    const d = __VIEW_JSON__;
+    const st = this.state || {};
+    const sys = st.view === 'system';
+    const sel = st.inv || 1;
+    d.showPack = !sys; d.showSystem = sys;
+    d.packPressed = sys ? 'false' : 'true'; d.systemPressed = sys ? 'true' : 'false';
+    d.goPack = () => this.setState({ view: 'pack' });
+    d.goSystem = () => this.setState({ view: 'system' });
+    d.tabPackBg = sys ? 'transparent' : '#EEF1F4'; d.tabPackFg = sys ? '#C9D2DF' : '#142033';
+    d.tabSysBg = sys ? '#EEF1F4' : 'transparent'; d.tabSysFg = sys ? '#142033' : '#C9D2DF';
+    d.invs = d.invs.map((x) => ({ ...x, pick: () => this.setState({ inv: x.slot }),
+      pressed: x.slot === sel ? 'true' : 'false',
+      tabBg: x.slot === sel ? '#22324F' : '#18243A', tabBorder: x.slot === sel ? '#9DB8FF' : '#2A3954' }));
+    d.cur = d.invs.find((x) => x.slot === sel) || d.invs[0];
+    return d;
+  }
+}
+</script>
+</body>
+</html>

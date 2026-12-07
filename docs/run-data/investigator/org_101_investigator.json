@@ -1,0 +1,54 @@
+{
+  "org": "org_101",
+  "menu_id": "M1",
+  "function": "Finance",
+  "mode": "agent-session check (Haiku sub-agent), not a live run",
+  "status": "complete",
+  "problems": [],
+  "run_id": "RUN-97b85f9490f8",
+  "steps": 3,
+  "tokens_in": 10116,
+  "tokens_out": 626,
+  "stop": "end_turn",
+  "error": "",
+  "facts": 46,
+  "hypotheses": [
+    {
+      "factor": "worry or job security",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Worry about AI and job security may be part of what sits behind the stalled status in Finance, since the worry score has moved up by {F36} and the feel-safe score has moved down by {F35} over the pulse window.",
+      "evidence_for": [
+        "F36",
+        "F35"
+      ],
+      "evidence_against": [],
+      "would_settle": "Pulse scores for the other functions over the same months, and the week stalling began set against the pulse dates."
+    },
+    {
+      "factor": "champion coverage",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Low champion coverage may be part of the picture in Finance, where coverage sits at {F30} against {F33} in Tax, which is leading. Audit has similar coverage at {F28} and is only on watch, so coverage alone may not explain the status.",
+      "evidence_for": [
+        "F30",
+        "F33"
+      ],
+      "evidence_against": [
+        "F28"
+      ],
+      "would_settle": "Finance weekly active rate split by champion status for the latest and previous blocks."
+    },
+    {
+      "factor": "seeing value",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "A fall in the see-the-value score may be part of the picture in Finance, where the score has moved by {F38} over the pulse window.",
+      "evidence_for": [
+        "F38"
+      ],
+      "evidence_against": [],
+      "would_settle": "Finance pulse scores by role level for the same months, and benefit evidence linked to Finance."
+    }
+  ]
+}

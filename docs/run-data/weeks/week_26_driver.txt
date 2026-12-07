@@ -1,0 +1,93 @@
+{
+ "week": 26,
+ "mode": "agent-session check (Haiku sub-agents), not a live run",
+ "overlay": [],
+ "labels": "Wrote <scratch> from the open planted labels. This is a development stand-in, not a model run.",
+ "load": "28 of 28 files PASS",
+ "route": "ROUTE: Route R1 steering_pack: Chief of Staff > Chief of Staff > Investigator > Chief of Staff > Change and Enablement > Reviewer > Chief of Staff",
+ "pack_exit": 0,
+ "run_id": "RUN-703e843e7a92",
+ "checker_exit": 0,
+ "checker": "14 of 14 checks pass",
+ "checker_fails": [],
+ "pack_status": "submitted",
+ "outcomes": [
+  {
+   "menu_id": "M1",
+   "slots": {
+    "function": "Finance"
+   },
+   "status": "complete",
+   "usable": true
+  },
+  {
+   "menu_id": "M3",
+   "slots": {
+    "function": "Finance"
+   },
+   "status": "complete",
+   "usable": true
+  },
+  {
+   "menu_id": "M4",
+   "slots": {
+    "use_case": "UC-004"
+   },
+   "status": "complete",
+   "usable": true
+  },
+  {
+   "menu_id": "M5",
+   "slots": {
+    "use_case": "UC-004"
+   },
+   "status": "complete",
+   "usable": true
+  }
+ ],
+ "review": {
+  "status": "passed",
+  "verdicts": [
+   "pass"
+  ],
+  "rounds": 1
+ },
+ "plan_status": "check_failed",
+ "plan_verdicts": [],
+ "figures_checked": 68,
+ "pack_problems": [],
+ "role_runs": 9,
+ "steps": 30,
+ "est_tokens": 146292,
+ "run_statuses": {
+  "planning": "complete",
+  "investigator_1": "complete",
+  "investigator_2": "complete",
+  "investigator_3": "complete",
+  "investigator_4": "complete",
+  "plan_change_enablement_1": "complete",
+  "plan_change_enablement_2": "complete",
+  "pack_chief_of_staff_steer_1": "complete",
+  "pack_reviewer_1": "complete"
+ },
+ "decisions_raised": 3,
+ "A5": "APR-0001 by Programme Lead: exit 0",
+ "triage": [
+  {
+   "submission": "SUB-0007",
+   "draft": "NEW-20261207-124005",
+   "set_failures": [],
+   "triage": " (Data Protection Officer): Complete a DPIA before any live use, recording the lawful basis and how a person can overturn any output.\nStatus: Proposed. Approval APR-0002 (A1) sent to Mei Lin Chow, Technology lead. A2 (Data Protection Officer) follows if A1 is approved.\nThe tier was set by the rules, not by the agent. It changes only if the confirmed answers change or an approved rules change (A8).",
+   "tier": "Red",
+   "A1": "APR-0002 by Mei Lin Chow: exit 0",
+   "A2": "APR-0003 by Alexis Brennan: exit 1"
+  }
+ ],
+ "follow_up": [
+  "no plan approved yet in this run: nothing due"
+ ],
+ "log_verify": "PASS  Chain intact: 15 row(s) checked. Latest fingerprint: e55a707b3e06ea867ecc01c2948282bf7c1d5858fc8ac41bf7532840f4059d78",
+ "log_verify_exit": 0,
+ "log_rows": 15,
+ "log_rows_added": 15
+}

@@ -1,0 +1,152 @@
+{
+  "version": "2.0-t37",
+  "model": "claude-sonnet-5-5",
+  "_model_note": "One model ID for every role, the labelling step and all three evaluation arms (design spec 4.2). Chosen in T33 as a judgement call: a mid-priced current model (USD 2 input / USD 10 output per million tokens on the Claude pricing page read 4 December 2026, against USD 4 / USD 20 for claude-opus-5-5). Change only through approval A8, and before T14 freezes it.",
+  "client": {
+    "api_url": "https://api.anthropic.com/v1/messages",
+    "api_version": "2026-10-21",
+    "key_env": "ANTHROPIC_API_KEY",
+    "http_timeout_seconds": 120,
+    "max_retries": 3,
+    "backoff_seconds": [
+      1,
+      2,
+      4
+    ]
+  },
+  "_client_note": "Fields from the Claude API documentation read 4 December 2026 (links in RUNTIME.md). The key is read from the environment variable named in key_env; it is never stored in this file or anywhere else.",
+  "parallel": {
+    "max_runs_at_once": 3,
+    "stagger_seconds": 2
+  },
+  "agents": {
+    "demo": {
+      "prompt": "agents/demo/instructions.md",
+      "tools": [
+        "adoption_summary",
+        "pending_approvals"
+      ],
+      "max_steps": 5,
+      "max_seconds": 240,
+      "max_tokens": 60000,
+      "max_output_tokens": 4000
+    },
+    "ping": {
+      "prompt": "agents/demo/ping.md",
+      "tools": [],
+      "max_steps": 1,
+      "max_seconds": 60,
+      "max_tokens": 5000,
+      "max_output_tokens": 1000
+    },
+    "investigator": {
+      "prompt": "agents/investigator/instructions.md",
+      "tools": [
+        "adoption_summary",
+        "usage_cut",
+        "pulse_cut",
+        "capability_cut",
+        "theme_counts",
+        "structured_counts",
+        "value_risk_summary",
+        "item_list",
+        "item_lookup",
+        "compare"
+      ],
+      "max_steps": 10,
+      "max_seconds": 240,
+      "max_tokens": 150000,
+      "max_output_tokens": 4000
+    },
+    "change_enablement": {
+      "prompt": "agents/change-enablement/instructions_v2.md",
+      "tools": [
+        "evidence_pack",
+        "theme_counts",
+        "past_decision_reasons"
+      ],
+      "max_steps": 5,
+      "max_seconds": 240,
+      "max_tokens": 150000,
+      "max_output_tokens": 4000
+    },
+    "reviewer": {
+      "prompt": "agents/reviewer/instructions.md",
+      "tools": [],
+      "max_steps": 1,
+      "max_seconds": 240,
+      "max_tokens": 60000,
+      "max_output_tokens": 4000
+    },
+    "chief_of_staff": {
+      "prompt": "agents/chief-of-staff/plan-instructions.md",
+      "tools": [],
+      "max_steps": 1,
+      "max_seconds": 240,
+      "max_tokens": 20000,
+      "max_output_tokens": 1000
+    },
+    "chief_of_staff_steer": {
+      "prompt": "agents/chief-of-staff/steer-instructions.md",
+      "tools": [],
+      "max_steps": 1,
+      "max_seconds": 240,
+      "max_tokens": 20000,
+      "max_output_tokens": 500
+    }
+  },
+  "_t37_limits_note": "Chief of Staff planning call and steer call added in T37 (design spec 3.1: two single model calls per pack). The 20,000-token and 1,000 / 500 output limits are judgement calls (single calls with small inputs), frozen before T14.",
+  "budget": {
+    "investigator_runs_per_pack": 4,
+    "model_chosen_runs": 3,
+    "tokens_per_pack": 800000,
+    "retries_per_failed_run": 1
+  },
+  "_budget_note": "Design spec 4.2: 4 Investigator runs per pack (top issue by rule takes the first; the model fills at most 3), 3 at once (parallel.max_runs_at_once), 800,000 tokens per pack, 150,000 tokens and 240 seconds per run. Judgement calls, frozen before T14. Change only through approval A8.",
+  "routing_v2_fingerprint": "c4ca23031d95",
+  "_routing_v2_note": "First 12 characters of the SHA-256 of data/routing_v2.csv (line endings normalised), set only through approval A8. core/router_v2.py refuses to route while this differs from the file.",
+  "_t35_limits_note": "Change and Enablement (step limit 5, design spec 4.2) and Reviewer (single model call, no tools, design spec 3.1 and 5.5) added in T35. Seconds and token values are judgement calls, frozen before T14.",
+  "_limits_note": "Starting values are judgement calls (design spec 4.2 and D40), measured in T33 and T34 and frozen before T14. Investigator limits added in T34 (design spec 4.2: 10 steps, 240 seconds, 150,000 tokens); other role limits are added by the tasks that build those roles.",
+  "factors": [
+    "capability",
+    "confidence or ability",
+    "worry or job security",
+    "seeing value",
+    "champion coverage",
+    "role-level pattern",
+    "location pattern",
+    "tool or access friction",
+    "workload or time",
+    "policy or permission unclear",
+    "vendor or contract",
+    "benefit evidence",
+    "overdue condition or control",
+    "insufficient data",
+    "other"
+  ],
+  "_factors_note": "The fixed list an Investigator hypothesis must use (design spec 5.3, D40). The contents are a judgement call.",
+  "follow_up": {
+    "baseline_weeks": 4,
+    "comparison_weeks": 4,
+    "moved_threshold_points": 3
+  },
+  "_follow_up_note": "Design spec 8.3. The 3-point threshold is a judgement call. The check is a comparison, not proof of cause.",
+  "labelling": {
+    "batch_size": 40,
+    "max_seconds_per_call": 120,
+    "max_output_tokens": 4000,
+    "kappa_gate": 0.6
+  },
+  "_labelling_note": "Text labelling step (design spec 5.6). Batch size and limits are judgement calls, unmeasured until a live run. Kappa gate 0.60 from design spec D23 (a judgement call).",
+  "trace_retention_days": 90,
+  "_retention_note": "90 days is a judgement call (design spec 7.3, D33): long enough for the four-week follow-up check and one quarterly incident review. Traces behind T14 and T38 are kept as portfolio evidence (synthetic data), as the README states.",
+  "price_per_million_tokens": {
+    "currency": null,
+    "input": null,
+    "output": null,
+    "confirmed_by": null,
+    "confirmed_on": null
+  },
+  "_price_note": "Left empty on purpose. tower.py cost converts tokens to money only once the programme lead has confirmed a price here. Never fill it from memory.",
+  "_note": "Change only through approval A8."
+}

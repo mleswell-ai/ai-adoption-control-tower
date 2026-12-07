@@ -1,0 +1,21 @@
+{
+  "org": "org_116",
+  "menu_id": "M1",
+  "function": "Finance",
+  "mode": "agent-session check (Haiku sub-agent), not a live run",
+  "status": "blocked",
+  "problems": [
+    "flags_for_people: contains '2026-08', a number or reference that is neither an inserted fact nor an item reference returned by a tool",
+    "flags_for_people: contains '2026-11', a number or reference that is neither an inserted fact nor an item reference returned by a tool",
+    "flags_for_people: contains '23', a number or reference that is neither an inserted fact nor an item reference returned by a tool",
+    "flags_for_people: contains '26', a number or reference that is neither an inserted fact nor an item reference returned by a tool"
+  ],
+  "run_id": "RUN-fa38c355704b",
+  "steps": 5,
+  "tokens_in": 17880,
+  "tokens_out": 773,
+  "stop": "end_turn",
+  "error": "",
+  "facts": 39,
+  "hypotheses": null
+}

@@ -1,0 +1,45 @@
+{
+  "org": "org_113",
+  "menu_id": "M1",
+  "function": "Finance",
+  "mode": "agent-session check (Haiku sub-agent), not a live run",
+  "status": "complete",
+  "problems": [],
+  "run_id": "RUN-bd9dd275462b",
+  "steps": 2,
+  "tokens_in": 5814,
+  "tokens_out": 388,
+  "stop": "end_turn",
+  "error": "",
+  "facts": 37,
+  "hypotheses": [
+    {
+      "factor": "worry or job security",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Finance pulse scores may show more worry about AI and job security, alongside less feeling safe to say AI is not working, which may bear on the stalled adoption since week {F14}.",
+      "evidence_for": [
+        "F36",
+        "F35"
+      ],
+      "evidence_against": [
+        "F37"
+      ],
+      "would_settle": "A pulse_cut for Finance by role level, and the firm-wide pulse change over the same months, to see whether the shift is specific to Finance."
+    },
+    {
+      "factor": "champion coverage",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Finance champion coverage of {F30} may be part of the picture, although the Advisory and Audit coverage figures {F27} and {F28} are of a similar size.",
+      "evidence_for": [
+        "F30"
+      ],
+      "evidence_against": [
+        "F27",
+        "F28"
+      ],
+      "would_settle": "A usage_cut for Finance by champion status in the latest block, to see whether active rates differ between champions and other staff."
+    }
+  ]
+}

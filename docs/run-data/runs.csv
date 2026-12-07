@@ -1,0 +1,34 @@
+# Date: 2026-12-07
+# Commit: 40527d1
+# Model: Haiku sub-agents played the model; agent-session check, not a live run (model parts: runs, packs, Investigator sample, reviewer verdicts). No model for everything else
+# Data: synthetic data (Fictional Services, a fictional organisation)
+# Tokens are estimates (characters / 4), not API usage. A failed run stays failed: nothing here is retried away.
+run_id,kind,week,as_of,organisation,status,role_runs,steps,estimated_tokens_characters_div_4,failed,failures
+RUN-703e843e7a92,weekly pack,26,2026-11-29,base,submitted,9,30,146292,yes,plan status check_failed
+RUN-baa432ac16dc,weekly pack,27,2026-12-06,base,submitted,9,26,115855,yes,checker 13 of 14: V12 fixed files unchanged; A5 refused (exit 1)
+RUN-bba497d79906,weekly pack,28,2026-12-13,base,submitted,9,20,93937,yes,checker 13 of 14: V12 fixed files unchanged; blocked slots: investigator_2 blocked; A5 refused (exit 1)
+RUN-ca784bb9b100,weekly pack,29,2026-12-20,base,submitted,9,32,139699,yes,checker 13 of 14: V12 fixed files unchanged; A5 refused (exit 1)
+RUN-b728f0d7ba1a,org pack,26,,org_103,submitted,11,35,174069,yes,checker 13 of 14: V12 fixed files unchanged; 1 plan reviewer fail verdict(s)
+RUN-3b8451b0a247,org pack,26,,org_111,submitted_review_failed,12,33,168868,yes,"checker 13 of 14: V12 fixed files unchanged; blocked slots: investigator_2 blocked, investigator_3 blocked; pack review review_failed; pack status submitted_review_failed; 2 pack reviewer fail verdict(s); plan status review_failed; 1 plan reviewer fail verdict(s)"
+RUN-32b03c54e626,org pack,26,,org_114,submitted,9,31,141512,yes,checker 13 of 14: V12 fixed files unchanged; blocked slots: investigator_2 blocked
+RUN-423c4e3addb3,org pack,26,,org_115,submitted,9,37,162244,yes,checker 13 of 14: V12 fixed files unchanged
+RUN-97b85f9490f8,investigator,,,org_101,complete,,3,10742,no,
+RUN-21421d15f455,investigator,,,org_102,blocked,,3,10427,yes,blocked (blocked); untraceable figure
+RUN-85648380f7ed,investigator,,,org_103,blocked,,5,19701,yes,blocked (blocked)
+RUN-f8f666d421d1,investigator,,,org_104,complete,,7,28370,no,
+RUN-28313051483a,investigator,,,org_105,complete,,6,22825,no,
+RUN-da977e79ff0b,investigator,,,org_106,blocked,,5,19431,yes,blocked (blocked)
+RUN-335272527dcf,investigator,,,org_107,complete,,6,23354,no,
+RUN-a3def7d44082,investigator,,,org_108,complete,,6,22626,no,
+RUN-5de22a8940db,investigator,,,org_109,complete,,3,10819,no,
+RUN-1b2f80625b6b,investigator,,,org_110,complete,,6,25499,no,
+RUN-e411ba0bb944,investigator,,,org_111,complete,,6,23776,no,
+RUN-debdad1fa0b3,investigator,,,org_112,complete,,9,38739,no,
+RUN-bd9dd275462b,investigator,,,org_113,complete,,2,6202,no,
+RUN-15301abeaac8,investigator,,,org_114,complete,,4,14464,no,
+RUN-2ee9f767b37a,investigator,,,org_115,blocked,,6,25292,yes,blocked (blocked); untraceable figure
+RUN-fa38c355704b,investigator,,,org_116,blocked,,5,18653,yes,blocked (blocked); untraceable figure
+RUN-4aad12e0d3c6,investigator,,,org_117,complete,,7,27515,no,
+RUN-e09c9fa54247,investigator,,,org_118,complete,,5,18567,no,
+RUN-e7880fc67a16,investigator,,,org_119,complete,,5,18331,no,
+RUN-3eacef22b9fb,investigator,,,org_120,blocked,,6,23544,yes,blocked (blocked)

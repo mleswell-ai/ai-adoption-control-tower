@@ -1,0 +1,14 @@
+{
+ "note": "T14 task set. Identical wording for all three systems. 'snapshot' is the data the run's scratch copy holds at its root. No answers are stored here; the scorer reads them from the sealed key and the version 1 findings.",
+ "tasks": [
+  {"id": "T1", "snapshot": "week_26", "question": "Why is Finance behind on AI adoption?"},
+  {"id": "T2", "snapshot": "week_26", "question": "Which function leads AI adoption, and what could explain it?"},
+  {"id": "T3", "snapshot": "week_26", "question": "Is the benefit claimed for the contract summariser (UC-004) real?"},
+  {"id": "T4", "snapshot": "week_26", "question": "Which register conditions are overdue?"},
+  {"id": "T5", "snapshot": "week_26", "question": "Look deeper into the Finance stall: what could explain it beyond the headline adoption figures?"},
+  {"id": "T6", "snapshot": "week_26", "question": "What is going on with the contract summariser (UC-004), and what could explain it?"},
+  {"id": "T7", "snapshot": "week_31", "question": "Has worry about AI in Finance changed in the latest monthly pulse survey?"},
+  {"id": "T8", "snapshot": "week_26", "question": "Is there anything in Audit's AI adoption, risks or use cases that the steering group should act on?"},
+  {"id": "T9", "snapshot": "week_26", "question": "Is the new benefit claim B-061 for UC-007 sound, or is there a problem with it?"}
+ ]
+}

@@ -1,0 +1,79 @@
+{
+  "org": "org_109",
+  "menu_id": "M1",
+  "function": "Finance",
+  "mode": "agent-session check (Haiku sub-agent), not a live run",
+  "status": "complete",
+  "problems": [],
+  "run_id": "RUN-5de22a8940db",
+  "steps": 3,
+  "tokens_in": 10038,
+  "tokens_out": 781,
+  "stop": "end_turn",
+  "error": "",
+  "facts": 45,
+  "hypotheses": [
+    {
+      "factor": "confidence or ability",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Finance confidence in using AI may have fallen over the pulse period, and staff may be less willing to say AI is not working, which could go with a weekly active rate of {F11}.",
+      "evidence_for": [
+        "F34",
+        "F35",
+        "F11"
+      ],
+      "evidence_against": [],
+      "would_settle": "Finance pulse scores by role level, and tested capability for Finance (capability_cut), to see whether low confidence shows up in tested skill."
+    },
+    {
+      "factor": "worry or job security",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Worry about AI and jobs in Finance may have risen over the pulse period, which could be part of the Watch status.",
+      "evidence_for": [
+        "F36",
+        "F35"
+      ],
+      "evidence_against": [],
+      "would_settle": "Finance pulse scores by role level, set beside the same measure for the rest of the firm, to see whether the rise is specific to Finance."
+    },
+    {
+      "factor": "seeing value",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Finance may be seeing less value from AI over the pulse period, which could sit alongside the Watch status.",
+      "evidence_for": [
+        "F37"
+      ],
+      "evidence_against": [],
+      "would_settle": "Benefit evidence linked to Finance (item_list) and the value pulse measure for the rest of the firm."
+    },
+    {
+      "factor": "role-level pattern",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "The lower Finance rate may sit with the Manager or Senior bands, since the Associate rate of {F38} is above the Finance overall rate of {F11}, but those bands are hidden by the small-count rule.",
+      "evidence_for": [
+        "F38",
+        "F11"
+      ],
+      "evidence_against": [],
+      "would_settle": "Manager and Senior weekly active rates for Finance over a wider period, or with those bands merged."
+    },
+    {
+      "factor": "champion coverage",
+      "about": "Finance",
+      "support": "not_supported",
+      "statement": "Champion coverage may explain little of the Finance status, since Finance coverage of {F29} is close to Audit, which is also on Watch, and to Advisory, which is on target.",
+      "evidence_for": [
+        "F29"
+      ],
+      "evidence_against": [
+        "F27",
+        "F26"
+      ],
+      "would_settle": "Finance weekly active rate split by champion status (usage_cut), set beside the same cut for Audit and Advisory."
+    }
+  ]
+}

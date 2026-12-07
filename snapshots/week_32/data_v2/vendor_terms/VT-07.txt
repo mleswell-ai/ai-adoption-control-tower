@@ -1,0 +1,23 @@
+Brightmail Outreach Ltd (fictional) - Customer Terms of Service (synthetic document for Fictional Services)
+Version 3.1
+
+1. Definitions and scope
+Either party may terminate this Agreement with immediate effect if the other party commits a material breach which is not remedied within thirty (30) days of written notice.
+The Supplier shall use reasonable endeavours to make the Services available 99.5% of the time in each calendar month, excluding scheduled maintenance.
+
+2. Customer data and model training
+The Supplier shall process Customer Data only in accordance with the Customer's documented instructions and the Data Processing Addendum.
+
+3. Retention and deletion
+Following termination, the Supplier may continue to hold Customer Data in backup systems for such period as is consistent with its standard retention schedule, which may exceed two (2) years.
+
+4. Where data is processed
+The Supplier may transfer Customer Data outside the United Kingdom and the European Economic Area subject to the International Data Transfer Agreement or other lawful transfer mechanism.
+
+5. Sub-processors
+The Customer gives general authorisation for the Supplier to appoint third-party service providers as required from time to time.
+
+6. General
+Either party may terminate this Agreement on ninety (90) days' written notice to the other party.
+Fees are payable annually in advance and are exclusive of VAT, which shall be added at the prevailing rate.
+The courts of England and Wales shall have exclusive jurisdiction to settle any dispute or claim arising out of or in connection with this Agreement.

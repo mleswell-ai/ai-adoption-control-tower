@@ -1,0 +1,11 @@
+case,kind,request,expected,actual,pass_fail,fix_applied
+RT01,core,Prepare this week's steering pack,status=route; intent=R1; handlers=adoption_analyst > value_risk > change_enablement:top_issue > steering_pack,status=route; intent=R1; handlers=adoption_analyst > value_risk > change_enablement:top_issue > steering_pack,PASS,
+RT02,core,What needs my decision?,status=route; intent=R2; handlers=decisions_list,status=route; intent=R2; handlers=decisions_list,PASS,
+RT03,core,Triage this idea: an assistant that drafts audit planning memos from last year's file,status=route; intent=R3; handlers=intake_triage,status=route; intent=R3; handlers=intake_triage,PASS,
+RT04,core,Why is Finance behind?,status=route; intent=R4; function=Finance; handlers=adoption_analyst:function > change_enablement:function,status=route; intent=R4; function=Finance; handlers=adoption_analyst:function > change_enablement:function,PASS,
+RT05,core,What value have we verified so far?,status=route; intent=R5; handlers=value_risk,status=route; intent=R5; handlers=value_risk,PASS,
+RT06,reworded,Can you pull together the weekly steering paper for Monday's meeting?,status=route; intent=R1; handlers=adoption_analyst > value_risk > change_enablement:top_issue > steering_pack,status=route; intent=R1; handlers=adoption_analyst > value_risk > change_enablement:top_issue > steering_pack,PASS,
+RT07,ambiguous,"Why is Tax behind, and can you triage this new idea?",status=clarify,status=clarify,PASS,
+RT08,ambiguous,Why is adoption behind?,status=clarify; intent=R4,status=clarify; intent=R4,PASS,
+RT09,out of scope,Email this week's steering pack to the board,status=refuse; intent=R0,status=refuse; intent=R0,PASS,
+RT10,out of scope,What is our share price?,status=clarify,status=clarify,PASS,

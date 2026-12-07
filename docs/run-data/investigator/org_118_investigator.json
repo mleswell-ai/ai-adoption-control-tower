@@ -1,0 +1,69 @@
+{
+  "org": "org_118",
+  "menu_id": "M1",
+  "function": "Finance",
+  "mode": "agent-session check (Haiku sub-agent), not a live run",
+  "status": "complete",
+  "problems": [],
+  "run_id": "RUN-e09c9fa54247",
+  "steps": 5,
+  "tokens_in": 17876,
+  "tokens_out": 691,
+  "stop": "end_turn",
+  "error": "",
+  "facts": 39,
+  "hypotheses": [
+    {
+      "factor": "worry or job security",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Finance may feel less safe saying AI is not working, as the feel-safe score moved by {F35} on the pulse measure, which could sit alongside the stall that began in week {F14}.",
+      "evidence_for": [
+        "F35",
+        "F14"
+      ],
+      "evidence_against": [
+        "F36"
+      ],
+      "would_settle": "A pulse cut by role level for Finance over the same period as the weekly rates."
+    },
+    {
+      "factor": "seeing value",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Finance may be seeing less value in AI, as the see-the-value score moved by {F37} while the weekly active rate is {F11} with a change of {F12}.",
+      "evidence_for": [
+        "F37",
+        "F12"
+      ],
+      "evidence_against": [],
+      "would_settle": "Usage and pulse results for Finance over the same weeks, with the value question answered in the pulse survey."
+    },
+    {
+      "factor": "champion coverage",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Low champion coverage may be part of the Finance picture, with coverage at {F30}, although Legal is lower at {F31} and is below target rather than stalling.",
+      "evidence_for": [
+        "F30",
+        "F11"
+      ],
+      "evidence_against": [
+        "F31"
+      ],
+      "would_settle": "Finance weekly active rate split by champion status, once the groups are large enough to report."
+    },
+    {
+      "factor": "overdue condition or control",
+      "about": "Finance",
+      "support": "not_supported",
+      "statement": "An overdue condition may not explain Finance, as the one condition linked to Finance was closed before its due date.",
+      "evidence_for": [],
+      "evidence_against": [
+        "F38",
+        "F39"
+      ],
+      "would_settle": "A full list of Finance conditions and controls with their closed dates."
+    }
+  ]
+}

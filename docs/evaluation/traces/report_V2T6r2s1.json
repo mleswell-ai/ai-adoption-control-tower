@@ -1,0 +1,13 @@
+{"status":"complete",
+"hypotheses":[
+{"factor":"benefit evidence","about":"UC-004","support":"supported",
+"statement":"The benefit claim for this use case may lack a baseline: every claim is a self-report diary with no baseline recorded and is awaiting validation, so the {F4} claimed hours are not counted in verified net hours and the claim may be unsupported.",
+"evidence_for":["F4","F1"],"evidence_against":[],
+"would_settle":"A recorded baseline method, and validation of the diary claims against it, agreed by the Legal lead."},
+{"factor":"overdue condition or control","about":"C-007","support":"supported",
+"statement":"The data protection impact assessment condition may still be open and overdue by {F5} days, and the associated risk may be high ({F7} against a threshold of {F13}), which could weaken confidence in the benefit claim.",
+"evidence_for":["F5","F7","F8","F13","F35"],"evidence_against":[],
+"would_settle":"Confirmation that the assessment is completed and the risk re-scored."}],
+"no_finding_reason":"",
+"not_checked":["Usage, sentiment and capability for the Legal function were not examined.","Individual claim sample sizes were not tested for adequacy."],
+"flags_for_people":["Legal lead to verify or set a baseline for the claims in this use case.","Legal lead to resolve the overdue data protection impact assessment condition."]}

@@ -1,0 +1,2785 @@
+{
+ "pack_run_id": "RUN-c07dc1c98d07",
+ "status": "submitted",
+ "week": 26,
+ "mode": "agent-session",
+ "write": true,
+ "base_run_id": "RUN-9ef0ba4a509f",
+ "flags": {
+  "week": 26,
+  "as_of": "2026-11-29",
+  "adoption_target": 50,
+  "functions": [
+   {
+    "function": "Advisory",
+    "status": "Below target",
+    "latest_rate_pct": 49.4,
+    "points_below_target": 0.6
+   },
+   {
+    "function": "Audit",
+    "status": "Below target",
+    "latest_rate_pct": 46.8,
+    "points_below_target": 3.2
+   },
+   {
+    "function": "Business Development and Marketing",
+    "status": "On target",
+    "latest_rate_pct": 56.8,
+    "points_below_target": -6.8
+   },
+   {
+    "function": "Finance",
+    "status": "Stalling",
+    "latest_rate_pct": 34.0,
+    "points_below_target": 16.0
+   },
+   {
+    "function": "Legal",
+    "status": "Watch",
+    "latest_rate_pct": 42.5,
+    "points_below_target": 7.5
+   },
+   {
+    "function": "People",
+    "status": "Below target",
+    "latest_rate_pct": 46.9,
+    "points_below_target": 3.1
+   },
+   {
+    "function": "Tax",
+    "status": "Leading",
+    "latest_rate_pct": 61.5,
+    "points_below_target": -11.5
+   },
+   {
+    "function": "Technology",
+    "status": "On target",
+    "latest_rate_pct": 54.8,
+    "points_below_target": -4.8
+   }
+  ],
+  "top_issue": {
+   "function": "Finance",
+   "status": "Stalling",
+   "points_below_target": 16.0,
+   "rule": "Stalling first, then Watch; furthest below the adoption target"
+  },
+  "sentiment_shifts": [
+   {
+    "function": "Finance",
+    "measure": "feel_safe"
+   },
+   {
+    "function": "Finance",
+    "measure": "worry"
+   },
+   {
+    "function": "Finance",
+    "measure": "see_value"
+   }
+  ],
+  "capability_gaps": [
+   {
+    "function": "Finance",
+    "gap_to_rest_points": -20.4
+   }
+  ],
+  "unverified_claims": [
+   {
+    "use_case": "UC-004",
+    "function": "Legal",
+    "claimed_hours": 412
+   }
+  ],
+  "new_claims": [
+   {
+    "use_case": "UC-001",
+    "benefit_id": "B-005"
+   },
+   {
+    "use_case": "UC-002",
+    "benefit_id": "B-010"
+   },
+   {
+    "use_case": "UC-003",
+    "benefit_id": "B-015"
+   },
+   {
+    "use_case": "UC-004",
+    "benefit_id": "B-020"
+   },
+   {
+    "use_case": "UC-005",
+    "benefit_id": "B-025"
+   },
+   {
+    "use_case": "UC-006",
+    "benefit_id": "B-030"
+   },
+   {
+    "use_case": "UC-007",
+    "benefit_id": "B-035"
+   },
+   {
+    "use_case": "UC-008",
+    "benefit_id": "B-040"
+   },
+   {
+    "use_case": "UC-009",
+    "benefit_id": "B-045"
+   },
+   {
+    "use_case": "UC-010",
+    "benefit_id": "B-050"
+   },
+   {
+    "use_case": "UC-011",
+    "benefit_id": "B-055"
+   },
+   {
+    "use_case": "UC-012",
+    "benefit_id": "B-060"
+   },
+   {
+    "use_case": "UC-007",
+    "benefit_id": "B-061"
+   }
+  ],
+  "overdue_conditions": [
+   {
+    "condition_id": "C-007",
+    "use_case": "UC-004",
+    "function": "Legal",
+    "days_overdue": 29
+   },
+   {
+    "condition_id": "C-015",
+    "use_case": "UC-010",
+    "function": "Tax",
+    "days_overdue": 15
+   }
+  ],
+  "risks": [
+   {
+    "risk_id": "R-001",
+    "use_case": "UC-004",
+    "function": "Legal",
+    "score": 15
+   },
+   {
+    "risk_id": "R-003",
+    "use_case": "UC-001",
+    "function": "Audit",
+    "score": 12
+   },
+   {
+    "risk_id": "R-002",
+    "use_case": "UC-010",
+    "function": "Tax",
+    "score": 10
+   }
+  ],
+  "events": [
+   {
+    "event_id": "EV-0028",
+    "type": "vendor_notice",
+    "use_case": "UC-012"
+   }
+  ],
+  "not_available": []
+ },
+ "eligible": [
+  {
+   "menu_id": "M1",
+   "slots": {
+    "function": "Finance"
+   },
+   "question": "What sits behind the adoption status of Finance?"
+  },
+  {
+   "menu_id": "M1",
+   "slots": {
+    "function": "Legal"
+   },
+   "question": "What sits behind the adoption status of Legal?"
+  },
+  {
+   "menu_id": "M2",
+   "slots": {
+    "function": "Finance",
+    "measure": "feel_safe"
+   },
+   "question": "What sits behind the shift in feel_safe in Finance?"
+  },
+  {
+   "menu_id": "M2",
+   "slots": {
+    "function": "Finance",
+    "measure": "worry"
+   },
+   "question": "What sits behind the shift in worry in Finance?"
+  },
+  {
+   "menu_id": "M2",
+   "slots": {
+    "function": "Finance",
+    "measure": "see_value"
+   },
+   "question": "What sits behind the shift in see_value in Finance?"
+  },
+  {
+   "menu_id": "M3",
+   "slots": {
+    "function": "Finance"
+   },
+   "question": "Is a capability gap holding Finance back?"
+  },
+  {
+   "menu_id": "M4",
+   "slots": {
+    "use_case": "UC-004"
+   },
+   "question": "Is the benefit claim for UC-004 supported?"
+  },
+  {
+   "menu_id": "M4",
+   "slots": {
+    "use_case": "UC-001"
+   },
+   "question": "Is the benefit claim for UC-001 supported?"
+  },
+  {
+   "menu_id": "M4",
+   "slots": {
+    "use_case": "UC-002"
+   },
+   "question": "Is the benefit claim for UC-002 supported?"
+  },
+  {
+   "menu_id": "M4",
+   "slots": {
+    "use_case": "UC-003"
+   },
+   "question": "Is the benefit claim for UC-003 supported?"
+  },
+  {
+   "menu_id": "M4",
+   "slots": {
+    "use_case": "UC-005"
+   },
+   "question": "Is the benefit claim for UC-005 supported?"
+  },
+  {
+   "menu_id": "M4",
+   "slots": {
+    "use_case": "UC-006"
+   },
+   "question": "Is the benefit claim for UC-006 supported?"
+  },
+  {
+   "menu_id": "M4",
+   "slots": {
+    "use_case": "UC-007"
+   },
+   "question": "Is the benefit claim for UC-007 supported?"
+  },
+  {
+   "menu_id": "M4",
+   "slots": {
+    "use_case": "UC-008"
+   },
+   "question": "Is the benefit claim for UC-008 supported?"
+  },
+  {
+   "menu_id": "M4",
+   "slots": {
+    "use_case": "UC-009"
+   },
+   "question": "Is the benefit claim for UC-009 supported?"
+  },
+  {
+   "menu_id": "M4",
+   "slots": {
+    "use_case": "UC-010"
+   },
+   "question": "Is the benefit claim for UC-010 supported?"
+  },
+  {
+   "menu_id": "M4",
+   "slots": {
+    "use_case": "UC-011"
+   },
+   "question": "Is the benefit claim for UC-011 supported?"
+  },
+  {
+   "menu_id": "M4",
+   "slots": {
+    "use_case": "UC-012"
+   },
+   "question": "Is the benefit claim for UC-012 supported?"
+  },
+  {
+   "menu_id": "M5",
+   "slots": {
+    "use_case": "UC-004"
+   },
+   "question": "What is the exposure from the conditions, risks or events linked to UC-004?"
+  },
+  {
+   "menu_id": "M5",
+   "slots": {
+    "use_case": "UC-010"
+   },
+   "question": "What is the exposure from the conditions, risks or events linked to UC-010?"
+  },
+  {
+   "menu_id": "M5",
+   "slots": {
+    "use_case": "UC-001"
+   },
+   "question": "What is the exposure from the conditions, risks or events linked to UC-001?"
+  },
+  {
+   "menu_id": "M5",
+   "slots": {
+    "use_case": "UC-012"
+   },
+   "question": "What is the exposure from the conditions, risks or events linked to UC-012?"
+  },
+  {
+   "menu_id": "M5",
+   "slots": {
+    "function": "Legal"
+   },
+   "question": "What is the exposure from the conditions, risks or events linked to Legal?"
+  },
+  {
+   "menu_id": "M5",
+   "slots": {
+    "function": "Tax"
+   },
+   "question": "What is the exposure from the conditions, risks or events linked to Tax?"
+  },
+  {
+   "menu_id": "M5",
+   "slots": {
+    "function": "Audit"
+   },
+   "question": "What is the exposure from the conditions, risks or events linked to Audit?"
+  },
+  {
+   "menu_id": "M6",
+   "slots": {
+    "function": "Tax"
+   },
+   "question": "What is different in Tax, where adoption is leading, that could be tested elsewhere?"
+  }
+ ],
+ "plan": {
+  "runs": [
+   {
+    "menu_id": "M1",
+    "slots": {
+     "function": "Finance"
+    },
+    "question": "What sits behind the adoption status of Finance?",
+    "slot": 1,
+    "chosen_by": "rule",
+    "reason": "top issue by rule"
+   },
+   {
+    "menu_id": "M3",
+    "slots": {
+     "function": "Finance"
+    },
+    "question": "Is a capability gap holding Finance back?",
+    "chosen_by": "model",
+    "reason": "Finance is the stalling function and shows a capability gap against the rest, so this tests whether skills explain it.",
+    "slot": 2
+   },
+   {
+    "menu_id": "M4",
+    "slots": {
+     "use_case": "UC-004"
+    },
+    "question": "Is the benefit claim for UC-004 supported?",
+    "chosen_by": "model",
+    "reason": "The hours claimed for this use case in Legal are unverified, so the steering group needs to know if the benefit claim holds.",
+    "slot": 3
+   },
+   {
+    "menu_id": "M5",
+    "slots": {
+     "use_case": "UC-004"
+    },
+    "question": "What is the exposure from the conditions, risks or events linked to UC-004?",
+    "chosen_by": "model",
+    "reason": "This use case has the highest-scoring risk and an overdue condition in Legal, so the exposure should be understood.",
+    "slot": 4
+   }
+  ],
+  "dropped": [],
+  "model_status": "complete",
+  "run_id": "RUN-7da845be152d",
+  "problem": ""
+ },
+ "outcomes": [
+  {
+   "slot": 1,
+   "menu_id": "M1",
+   "slots": {
+    "function": "Finance"
+   },
+   "question": "What sits behind the adoption status of Finance?",
+   "chosen_by": "rule",
+   "reason": "top issue by rule",
+   "status": "complete",
+   "usable": true,
+   "run_id": "RUN-ab0a17eb3770",
+   "attempts": [
+    {
+     "role": "investigator_1",
+     "run_id": "RUN-ab0a17eb3770",
+     "status": "complete",
+     "stop_reason": "end_turn",
+     "error_type": "",
+     "steps": 8,
+     "tokens_in": 36822,
+     "tokens_out": 1068,
+     "seconds": 4.741,
+     "retry": false,
+     "trace": "run:RUN-ab0a17eb3770 trace:60a93307740a"
+    }
+   ],
+   "retry_skipped": "",
+   "problems": [],
+   "report": {
+    "status": "complete",
+    "hypotheses": [
+     {
+      "factor": "policy or permission unclear",
+      "about": "Finance",
+      "support": "supported",
+      "statement": "Unclear policy may be holding Finance back: it is the top-ranked comment theme in the latest month ({F68}), in a function whose weekly active rate is {F11} against a target of {F1}, with a gap to the rest of the firm of {F13} and a stall since week {F14}. Policy tickets could not be read (counts too small, {F46}), so this rests on comments alone.",
+      "evidence_for": [
+       "F68",
+       "F11",
+       "F13",
+       "F14",
+       "F1"
+      ],
+      "evidence_against": [
+       "F46"
+      ],
+      "would_settle": "A review by the policy owner of whether Finance guidance on permitted AI use is current, plus ticket counts at a size that can be reported."
+     },
+     {
+      "factor": "worry or job security",
+      "about": "Finance",
+      "support": "supported",
+      "statement": "Job worry may be suppressing use in Finance: worry about AI and jobs moved by {F36} and feeling safe to say AI is not working moved by {F35} over the period, and job worry is the second-ranked comment theme ({F69}). The direction fits a group that is holding back, though timing relative to the stall ({F14}) is not established.",
+      "evidence_for": [
+       "F36",
+       "F35",
+       "F69"
+      ],
+      "evidence_against": [
+       "F14"
+      ],
+      "would_settle": "Pulse scores by role level for Finance across the months since the stall began, and a people-led check on how safe staff feel to report problems."
+     },
+     {
+      "factor": "seeing value",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Weaker perceived value may be part of the picture: the see-the-value score moved by {F37}, and output quality and trust is the third-ranked comment theme ({F70}). However no Finance benefit claim has a figure in the value summary, so the link to real benefit is untested.",
+      "evidence_for": [
+       "F37",
+       "F70"
+      ],
+      "evidence_against": [
+       "F52"
+      ],
+      "would_settle": "Verified time-saving evidence for the Finance use case (UC-005) and a look at the output-quality comments in context."
+     },
+     {
+      "factor": "champion coverage",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Low champion coverage may play a part: Finance has {F30}, against {F33} in the leading function. But Advisory ({F27}) and Audit ({F28}) have similar coverage and higher weekly active rates ({F2}, {F5}), so coverage alone may not explain the gap.",
+      "evidence_for": [
+       "F30",
+       "F33"
+      ],
+      "evidence_against": [
+       "F27",
+       "F28",
+       "F2",
+       "F5"
+      ],
+      "would_settle": "Champion log entries and activity for Finance, and whether the leading function's champions use methods Finance could adopt."
+     }
+    ],
+    "no_finding_reason": "",
+    "not_checked": [
+     "Weekly active rate by role level: only the Associate rate is shown, other levels suppressed for small counts ({F38}, {F40}, {F42}, {F44}).",
+     "Helpdesk ticket categories for Finance: all counts too small to report ({F46}, {F47}, {F48}, {F49}, {F50}, {F51}).",
+     "Tested capability for Finance (capability_cut), so capability or confidence is neither supported nor ruled out.",
+     "Location pattern, champion status split, and earlier week blocks for Finance.",
+     "Tool or access friction, workload or time, and vendor or contract: no direct evidence gathered.",
+     "Finance benefit claims, risk R-010 and condition C-009 were listed but not looked up; the linked event shows the condition closed ({F66}, {F67})."
+    ],
+    "flags_for_people": [
+     "One or more comment items in the Finance theme data are flagged as instruction-like; they were treated as data and not followed. The programme office may wish to review them.",
+     "A named owner could confirm whether Finance has clear, current guidance on permitted AI use, as unclear policy is the leading theme.",
+     "The Finance lead may wish to verify whether the stall point ({F14}) lines up with a policy, tooling or communication change."
+    ],
+    "question": {
+     "menu_id": "M1",
+     "slots": {
+      "function": "Finance"
+     },
+     "question": "What sits behind the adoption status of Finance?"
+    },
+    "usage": {
+     "steps": 8,
+     "tokens_in": 36822,
+     "tokens_out": 1068,
+     "seconds": 4.741,
+     "stop_reason": "end_turn"
+    }
+   },
+   "facts": [
+    {
+     "id": "F1",
+     "measure": "adoption target",
+     "group": "Firm",
+     "period": "weeks 23 to 26",
+     "value": 50,
+     "unit": "%",
+     "source": "data/config.json",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F2",
+     "measure": "weekly active rate",
+     "group": "Advisory",
+     "period": "weeks 23 to 26",
+     "value": 49.4,
+     "unit": "%",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F3",
+     "measure": "change in weekly active rate on the previous 4 weeks",
+     "group": "Advisory",
+     "period": "weeks 23 to 26",
+     "value": -2.6,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F4",
+     "measure": "gap to the rest of the firm",
+     "group": "Advisory",
+     "period": "weeks 23 to 26",
+     "value": -0.6,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F5",
+     "measure": "weekly active rate",
+     "group": "Audit",
+     "period": "weeks 23 to 26",
+     "value": 46.8,
+     "unit": "%",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F6",
+     "measure": "change in weekly active rate on the previous 4 weeks",
+     "group": "Audit",
+     "period": "weeks 23 to 26",
+     "value": -1.1,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F7",
+     "measure": "gap to the rest of the firm",
+     "group": "Audit",
+     "period": "weeks 23 to 26",
+     "value": -4.1,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F8",
+     "measure": "weekly active rate",
+     "group": "Business Development and Marketing",
+     "period": "weeks 23 to 26",
+     "value": 56.8,
+     "unit": "%",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F9",
+     "measure": "change in weekly active rate on the previous 4 weeks",
+     "group": "Business Development and Marketing",
+     "period": "weeks 23 to 26",
+     "value": 2.3,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F10",
+     "measure": "gap to the rest of the firm",
+     "group": "Business Development and Marketing",
+     "period": "weeks 23 to 26",
+     "value": 7.6,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F11",
+     "measure": "weekly active rate",
+     "group": "Finance",
+     "period": "weeks 23 to 26",
+     "value": 34.0,
+     "unit": "%",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F12",
+     "measure": "change in weekly active rate on the previous 4 weeks",
+     "group": "Finance",
+     "period": "weeks 23 to 26",
+     "value": -5.4,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F13",
+     "measure": "gap to the rest of the firm",
+     "group": "Finance",
+     "period": "weeks 23 to 26",
+     "value": -17.3,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F14",
+     "measure": "stalling since week",
+     "group": "Finance",
+     "period": "weeks 23 to 26",
+     "value": 15,
+     "unit": "week number",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F15",
+     "measure": "weekly active rate",
+     "group": "Legal",
+     "period": "weeks 23 to 26",
+     "value": 42.5,
+     "unit": "%",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F16",
+     "measure": "change in weekly active rate on the previous 4 weeks",
+     "group": "Legal",
+     "period": "weeks 23 to 26",
+     "value": -1.6,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F17",
+     "measure": "gap to the rest of the firm",
+     "group": "Legal",
+     "period": "weeks 23 to 26",
+     "value": -8.2,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F18",
+     "measure": "weekly active rate",
+     "group": "People",
+     "period": "weeks 23 to 26",
+     "value": 46.9,
+     "unit": "%",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F19",
+     "measure": "change in weekly active rate on the previous 4 weeks",
+     "group": "People",
+     "period": "weeks 23 to 26",
+     "value": -0.9,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F20",
+     "measure": "gap to the rest of the firm",
+     "group": "People",
+     "period": "weeks 23 to 26",
+     "value": -3.2,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F21",
+     "measure": "weekly active rate",
+     "group": "Tax",
+     "period": "weeks 23 to 26",
+     "value": 61.5,
+     "unit": "%",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F22",
+     "measure": "change in weekly active rate on the previous 4 weeks",
+     "group": "Tax",
+     "period": "weeks 23 to 26",
+     "value": -1.9,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F23",
+     "measure": "gap to the rest of the firm",
+     "group": "Tax",
+     "period": "weeks 23 to 26",
+     "value": 13.8,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F24",
+     "measure": "weekly active rate",
+     "group": "Technology",
+     "period": "weeks 23 to 26",
+     "value": 54.8,
+     "unit": "%",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F25",
+     "measure": "change in weekly active rate on the previous 4 weeks",
+     "group": "Technology",
+     "period": "weeks 23 to 26",
+     "value": -1.5,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F26",
+     "measure": "gap to the rest of the firm",
+     "group": "Technology",
+     "period": "weeks 23 to 26",
+     "value": 5.4,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F27",
+     "measure": "champion coverage (champions / headcount)",
+     "group": "Advisory",
+     "period": "weeks 23 to 26",
+     "value": 3.1,
+     "unit": "%",
+     "source": "data/staff.csv",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F28",
+     "measure": "champion coverage (champions / headcount)",
+     "group": "Audit",
+     "period": "weeks 23 to 26",
+     "value": 3.1,
+     "unit": "%",
+     "source": "data/staff.csv",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F29",
+     "measure": "champion coverage (champions / headcount)",
+     "group": "Business Development and Marketing",
+     "period": "weeks 23 to 26",
+     "value": 4.3,
+     "unit": "%",
+     "source": "data/staff.csv",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F30",
+     "measure": "champion coverage (champions / headcount)",
+     "group": "Finance",
+     "period": "weeks 23 to 26",
+     "value": 3.3,
+     "unit": "%",
+     "source": "data/staff.csv",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F31",
+     "measure": "champion coverage (champions / headcount)",
+     "group": "Legal",
+     "period": "weeks 23 to 26",
+     "value": 2.9,
+     "unit": "%",
+     "source": "data/staff.csv",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F32",
+     "measure": "champion coverage (champions / headcount)",
+     "group": "People",
+     "period": "weeks 23 to 26",
+     "value": 4.4,
+     "unit": "%",
+     "source": "data/staff.csv",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F33",
+     "measure": "champion coverage (champions / headcount)",
+     "group": "Tax",
+     "period": "weeks 23 to 26",
+     "value": 10.0,
+     "unit": "%",
+     "source": "data/staff.csv",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F34",
+     "measure": "champion coverage (champions / headcount)",
+     "group": "Technology",
+     "period": "weeks 23 to 26",
+     "value": 4.0,
+     "unit": "%",
+     "source": "data/staff.csv",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F35",
+     "measure": "pulse score change: Feel safe to say AI is not working",
+     "group": "Finance",
+     "period": "2026-08 to 2026-11",
+     "value": -0.58,
+     "unit": "points on a 1 to 5 scale",
+     "source": "data/pulse_monthly.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F36",
+     "measure": "pulse score change: Worry about AI and my job",
+     "group": "Finance",
+     "period": "2026-08 to 2026-11",
+     "value": 0.61,
+     "unit": "points on a 1 to 5 scale",
+     "source": "data/pulse_monthly.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F37",
+     "measure": "pulse score change: See the value of AI",
+     "group": "Finance",
+     "period": "2026-08 to 2026-11",
+     "value": -0.4,
+     "unit": "points on a 1 to 5 scale",
+     "source": "data/pulse_monthly.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F38",
+     "measure": "weekly active rate",
+     "group": "Finance / role_level: Associate",
+     "period": "weeks 23 to 26",
+     "value": 36,
+     "unit": "%",
+     "source": "data_v2/copilot_usage_export.csv, data/staff.csv",
+     "call": "usage_cut#2"
+    },
+    {
+     "id": "F39",
+     "measure": "headcount",
+     "group": "Finance / role_level: Associate",
+     "period": "weeks 23 to 26",
+     "value": 55,
+     "unit": "people (rounded to 5)",
+     "source": "data/staff.csv",
+     "call": "usage_cut#2"
+    },
+    {
+     "id": "F40",
+     "measure": "weekly active rate",
+     "group": "Finance / role_level: Manager",
+     "period": "weeks 23 to 26",
+     "value": "rate not shown: small count",
+     "unit": "band",
+     "source": "data_v2/copilot_usage_export.csv, data/staff.csv",
+     "call": "usage_cut#2"
+    },
+    {
+     "id": "F41",
+     "measure": "headcount",
+     "group": "Finance / role_level: Manager",
+     "period": "weeks 23 to 26",
+     "value": 20,
+     "unit": "people (rounded to 5)",
+     "source": "data/staff.csv",
+     "call": "usage_cut#2"
+    },
+    {
+     "id": "F42",
+     "measure": "weekly active rate",
+     "group": "Finance / role_level: Senior",
+     "period": "weeks 23 to 26",
+     "value": "rate not shown: small count",
+     "unit": "band",
+     "source": "data_v2/copilot_usage_export.csv, data/staff.csv",
+     "call": "usage_cut#2"
+    },
+    {
+     "id": "F43",
+     "measure": "headcount",
+     "group": "Finance / role_level: Senior",
+     "period": "weeks 23 to 26",
+     "value": 30,
+     "unit": "people (rounded to 5)",
+     "source": "data/staff.csv",
+     "call": "usage_cut#2"
+    },
+    {
+     "id": "F44",
+     "measure": "weekly active rate",
+     "group": "Finance / role_level: Other (small groups merged)",
+     "period": "weeks 23 to 26",
+     "value": "rate not shown: small count",
+     "unit": "band",
+     "source": "data_v2/copilot_usage_export.csv, data/staff.csv",
+     "call": "usage_cut#2"
+    },
+    {
+     "id": "F45",
+     "measure": "headcount",
+     "group": "Finance / role_level: Other (small groups merged)",
+     "period": "weeks 23 to 26",
+     "value": 20,
+     "unit": "people (rounded to 5)",
+     "source": "data/staff.csv",
+     "call": "usage_cut#2"
+    },
+    {
+     "id": "F46",
+     "measure": "tickets by category: Policy question",
+     "group": "Finance",
+     "period": "weeks 23 to 26",
+     "value": "under 10",
+     "unit": "items (rounded to 5)",
+     "source": "data_v2/helpdesk_tickets.csv",
+     "call": "structured_counts#3"
+    },
+    {
+     "id": "F47",
+     "measure": "tickets by category: Access or licence",
+     "group": "Finance",
+     "period": "weeks 23 to 26",
+     "value": "under 10",
+     "unit": "items (rounded to 5)",
+     "source": "data_v2/helpdesk_tickets.csv",
+     "call": "structured_counts#3"
+    },
+    {
+     "id": "F48",
+     "measure": "tickets by category: Fault",
+     "group": "Finance",
+     "period": "weeks 23 to 26",
+     "value": "under 10",
+     "unit": "items (rounded to 5)",
+     "source": "data_v2/helpdesk_tickets.csv",
+     "call": "structured_counts#3"
+    },
+    {
+     "id": "F49",
+     "measure": "tickets by category: How do I",
+     "group": "Finance",
+     "period": "weeks 23 to 26",
+     "value": "under 10",
+     "unit": "items (rounded to 5)",
+     "source": "data_v2/helpdesk_tickets.csv",
+     "call": "structured_counts#3"
+    },
+    {
+     "id": "F50",
+     "measure": "tickets by category: Other",
+     "group": "Finance",
+     "period": "weeks 23 to 26",
+     "value": "under 10",
+     "unit": "items (rounded to 5)",
+     "source": "data_v2/helpdesk_tickets.csv",
+     "call": "structured_counts#3"
+    },
+    {
+     "id": "F51",
+     "measure": "tickets by category: Output problem",
+     "group": "Finance",
+     "period": "weeks 23 to 26",
+     "value": "under 10",
+     "unit": "items (rounded to 5)",
+     "source": "data_v2/helpdesk_tickets.csv",
+     "call": "structured_counts#3"
+    },
+    {
+     "id": "F52",
+     "measure": "verified net hours (capacity, not cash)",
+     "group": "Firm",
+     "period": "as of 2026-11-29",
+     "value": 3903,
+     "unit": "hours",
+     "source": "data/benefits_log.csv",
+     "call": "value_risk_summary#4"
+    },
+    {
+     "id": "F53",
+     "measure": "cautious scenario",
+     "group": "Firm",
+     "period": "as of 2026-11-29",
+     "value": 1951,
+     "unit": "hours",
+     "source": "data/config.json",
+     "call": "value_risk_summary#4"
+    },
+    {
+     "id": "F54",
+     "measure": "downside scenario",
+     "group": "Firm",
+     "period": "as of 2026-11-29",
+     "value": 975,
+     "unit": "hours",
+     "source": "data/config.json",
+     "call": "value_risk_summary#4"
+    },
+    {
+     "id": "F55",
+     "measure": "unverified claimed hours (not counted)",
+     "group": "UC-004",
+     "period": "as of 2026-11-29",
+     "value": 412,
+     "unit": "hours",
+     "source": "data/benefits_log.csv",
+     "call": "value_risk_summary#4"
+    },
+    {
+     "id": "F56",
+     "measure": "days overdue",
+     "group": "C-007",
+     "period": "as of 2026-11-29",
+     "value": 29,
+     "unit": "days",
+     "source": "data/conditions.csv",
+     "call": "value_risk_summary#4"
+    },
+    {
+     "id": "F57",
+     "measure": "days overdue",
+     "group": "C-015",
+     "period": "as of 2026-11-29",
+     "value": 15,
+     "unit": "days",
+     "source": "data/conditions.csv",
+     "call": "value_risk_summary#4"
+    },
+    {
+     "id": "F58",
+     "measure": "risk score (likelihood x impact)",
+     "group": "R-001",
+     "period": "as of 2026-11-29",
+     "value": 15,
+     "unit": "score",
+     "source": "data/risks.csv",
+     "call": "value_risk_summary#4"
+    },
+    {
+     "id": "F59",
+     "measure": "risk impact",
+     "group": "R-001",
+     "period": "as of 2026-11-29",
+     "value": 5,
+     "unit": "impact on a 1 to 5 scale",
+     "source": "data/risks.csv",
+     "call": "value_risk_summary#4"
+    },
+    {
+     "id": "F60",
+     "measure": "risk score (likelihood x impact)",
+     "group": "R-003",
+     "period": "as of 2026-11-29",
+     "value": 12,
+     "unit": "score",
+     "source": "data/risks.csv",
+     "call": "value_risk_summary#4"
+    },
+    {
+     "id": "F61",
+     "measure": "risk impact",
+     "group": "R-003",
+     "period": "as of 2026-11-29",
+     "value": 4,
+     "unit": "impact on a 1 to 5 scale",
+     "source": "data/risks.csv",
+     "call": "value_risk_summary#4"
+    },
+    {
+     "id": "F62",
+     "measure": "risk score (likelihood x impact)",
+     "group": "R-002",
+     "period": "as of 2026-11-29",
+     "value": 10,
+     "unit": "score",
+     "source": "data/risks.csv",
+     "call": "value_risk_summary#4"
+    },
+    {
+     "id": "F63",
+     "measure": "risk impact",
+     "group": "R-002",
+     "period": "as of 2026-11-29",
+     "value": 5,
+     "unit": "impact on a 1 to 5 scale",
+     "source": "data/risks.csv",
+     "call": "value_risk_summary#4"
+    },
+    {
+     "id": "F64",
+     "measure": "risk threshold",
+     "group": "Firm",
+     "period": "as of 2026-11-29",
+     "value": 12,
+     "unit": "score",
+     "source": "data/config.json",
+     "call": "value_risk_summary#4"
+    },
+    {
+     "id": "F65",
+     "measure": "risk impact override (always listed at this impact or more)",
+     "group": "Firm",
+     "period": "as of 2026-11-29",
+     "value": 5,
+     "unit": "impact on a 1 to 5 scale",
+     "source": "data/config.json",
+     "call": "value_risk_summary#4"
+    },
+    {
+     "id": "F66",
+     "measure": "week_no",
+     "group": "EV-0011",
+     "period": "as recorded",
+     "value": 4,
+     "unit": "number",
+     "source": "data_v2/events.csv",
+     "call": "item_lookup#6"
+    },
+    {
+     "id": "F67",
+     "measure": "event_date",
+     "group": "EV-0011",
+     "period": "as recorded",
+     "value": "2026-06-22",
+     "unit": "date or text",
+     "source": "data_v2/events.csv",
+     "call": "item_lookup#6"
+    },
+    {
+     "id": "F68",
+     "measure": "theme rank: policy_unclear",
+     "group": "Finance / comments",
+     "period": "2026-11",
+     "value": 1,
+     "unit": "rank",
+     "source": "derived/labels_26.csv, data_v2/pulse_comments.csv",
+     "call": "theme_counts#7"
+    },
+    {
+     "id": "F69",
+     "measure": "theme rank: job_worry",
+     "group": "Finance / comments",
+     "period": "2026-11",
+     "value": 2,
+     "unit": "rank",
+     "source": "derived/labels_26.csv, data_v2/pulse_comments.csv",
+     "call": "theme_counts#7"
+    },
+    {
+     "id": "F70",
+     "measure": "theme rank: output_quality_trust",
+     "group": "Finance / comments",
+     "period": "2026-11",
+     "value": 3,
+     "unit": "rank",
+     "source": "derived/labels_26.csv, data_v2/pulse_comments.csv",
+     "call": "theme_counts#7"
+    }
+   ],
+   "insufficient": [],
+   "markdown": "# Investigation report\n\nSynthetic data - Fictional Services (a fictional organisation).\nQuestion (M1): What sits behind the adoption status of Finance?\nStatus: complete  |  Run: RUN-ab0a17eb3770\n\n## 1. policy or permission unclear - Finance (supported)\n\nUnclear policy may be holding Finance back: it is the top-ranked comment theme in the latest month (1 rank [F68]), in a function whose weekly active rate is 34.0% [F11] against a target of 50% [F1], with a gap to the rest of the firm of -17.3 points [F13] and a stall since week 15 week number [F14]. Policy tickets could not be read (counts too small, under 10 items (rounded to 5) [F46]), so this rests on comments alone.\n\nEvidence for: 1 rank [F68], 34.0% [F11], -17.3 points [F13], 15 week number [F14], 50% [F1]\nEvidence against: under 10 items (rounded to 5) [F46]\nWhat would settle it: A review by the policy owner of whether Finance guidance on permitted AI use is current, plus ticket counts at a size that can be reported.\n\n## 2. worry or job security - Finance (supported)\n\nJob worry may be suppressing use in Finance: worry about AI and jobs moved by 0.61 points on a 1 to 5 scale [F36] and feeling safe to say AI is not working moved by -0.58 points on a 1 to 5 scale [F35] over the period, and job worry is the second-ranked comment theme (2 rank [F69]). The direction fits a group that is holding back, though timing relative to the stall (15 week number [F14]) is not established.\n\nEvidence for: 0.61 points on a 1 to 5 scale [F36], -0.58 points on a 1 to 5 scale [F35], 2 rank [F69]\nEvidence against: 15 week number [F14]\nWhat would settle it: Pulse scores by role level for Finance across the months since the stall began, and a people-led check on how safe staff feel to report problems.\n\n## 3. seeing value - Finance (mixed)\n\nWeaker perceived value may be part of the picture: the see-the-value score moved by -0.4 points on a 1 to 5 scale [F37], and output quality and trust is the third-ranked comment theme (3 rank [F70]). However no Finance benefit claim has a figure in the value summary, so the link to real benefit is untested.\n\nEvidence for: -0.4 points on a 1 to 5 scale [F37], 3 rank [F70]\nEvidence against: 3903 hours [F52]\nWhat would settle it: Verified time-saving evidence for the Finance use case (UC-005) and a look at the output-quality comments in context.\n\n## 4. champion coverage - Finance (mixed)\n\nLow champion coverage may play a part: Finance has 3.3% [F30], against 10.0% [F33] in the leading function. But Advisory (3.1% [F27]) and Audit (3.1% [F28]) have similar coverage and higher weekly active rates (49.4% [F2], 46.8% [F5]), so coverage alone may not explain the gap.\n\nEvidence for: 3.3% [F30], 10.0% [F33]\nEvidence against: 3.1% [F27], 3.1% [F28], 49.4% [F2], 46.8% [F5]\nWhat would settle it: Champion log entries and activity for Finance, and whether the leading function's champions use methods Finance could adopt.\n\n## Not checked\n\n- Weekly active rate by role level: only the Associate rate is shown, other levels suppressed for small counts (36% [F38], rate not shown: small count [F40], rate not shown: small count [F42], rate not shown: small count [F44]).\n- Helpdesk ticket categories for Finance: all counts too small to report (under 10 items (rounded to 5) [F46], under 10 items (rounded to 5) [F47], under 10 items (rounded to 5) [F48], under 10 items (rounded to 5) [F49], under 10 items (rounded to 5) [F50], under 10 items (rounded to 5) [F51]).\n- Tested capability for Finance (capability_cut), so capability or confidence is neither supported nor ruled out.\n- Location pattern, champion status split, and earlier week blocks for Finance.\n- Tool or access friction, workload or time, and vendor or contract: no direct evidence gathered.\n- Finance benefit claims, risk R-010 and condition C-009 were listed but not looked up; the linked event shows the condition closed (4 number [F66], 2026-06-22 [F67]).\n\n## For a named person to decide\n\n- One or more comment items in the Finance theme data are flagged as instruction-like; they were treated as data and not followed. The programme office may wish to review them.\n- A named owner could confirm whether Finance has clear, current guidance on permitted AI use, as unclear policy is the leading theme.\n- The Finance lead may wish to verify whether the stall point (15 week number [F14]) lines up with a policy, tooling or communication change.\n\n## Facts cited\n\n| Fact | Measure | Group | Period | Value | Source | Tool call |\n|---|---|---|---|---|---|---|\n| F1 | adoption target | Firm | weeks 23 to 26 | 50 % | data/config.json | adoption_summary#1 |\n| F2 | weekly active rate | Advisory | weeks 23 to 26 | 49.4 % | data/usage_weekly.csv, data/staff.csv (core/adoption.py) | adoption_summary#1 |\n| F5 | weekly active rate | Audit | weeks 23 to 26 | 46.8 % | data/usage_weekly.csv, data/staff.csv (core/adoption.py) | adoption_summary#1 |\n| F11 | weekly active rate | Finance | weeks 23 to 26 | 34.0 % | data/usage_weekly.csv, data/staff.csv (core/adoption.py) | adoption_summary#1 |\n| F13 | gap to the rest of the firm | Finance | weeks 23 to 26 | -17.3 points | data/usage_weekly.csv, data/staff.csv (core/adoption.py) | adoption_summary#1 |\n| F14 | stalling since week | Finance | weeks 23 to 26 | 15 week number | data/usage_weekly.csv, data/staff.csv (core/adoption.py) | adoption_summary#1 |\n| F27 | champion coverage (champions / headcount) | Advisory | weeks 23 to 26 | 3.1 % | data/staff.csv | adoption_summary#1 |\n| F28 | champion coverage (champions / headcount) | Audit | weeks 23 to 26 | 3.1 % | data/staff.csv | adoption_summary#1 |\n| F30 | champion coverage (champions / headcount) | Finance | weeks 23 to 26 | 3.3 % | data/staff.csv | adoption_summary#1 |\n| F33 | champion coverage (champions / headcount) | Tax | weeks 23 to 26 | 10.0 % | data/staff.csv | adoption_summary#1 |\n| F35 | pulse score change: Feel safe to say AI is not working | Finance | 2026-08 to 2026-11 | -0.58 points on a 1 to 5 scale | data/pulse_monthly.csv (core/adoption.py) | adoption_summary#1 |\n| F36 | pulse score change: Worry about AI and my job | Finance | 2026-08 to 2026-11 | 0.61 points on a 1 to 5 scale | data/pulse_monthly.csv (core/adoption.py) | adoption_summary#1 |\n| F37 | pulse score change: See the value of AI | Finance | 2026-08 to 2026-11 | -0.4 points on a 1 to 5 scale | data/pulse_monthly.csv (core/adoption.py) | adoption_summary#1 |\n| F46 | tickets by category: Policy question | Finance | weeks 23 to 26 | under 10 items (rounded to 5) | data_v2/helpdesk_tickets.csv | structured_counts#3 |\n| F52 | verified net hours (capacity, not cash) | Firm | as of 2026-11-29 | 3903 hours | data/benefits_log.csv | value_risk_summary#4 |\n| F68 | theme rank: policy_unclear | Finance / comments | 2026-11 | 1 rank | derived/labels_26.csv, data_v2/pulse_comments.csv | theme_counts#7 |\n| F69 | theme rank: job_worry | Finance / comments | 2026-11 | 2 rank | derived/labels_26.csv, data_v2/pulse_comments.csv | theme_counts#7 |\n| F70 | theme rank: output_quality_trust | Finance / comments | 2026-11 | 3 rank | derived/labels_26.csv, data_v2/pulse_comments.csv | theme_counts#7 |\n\nThese are possibilities to check, not causes. Figures are groups of 10 or more; nothing here is about an individual.\n"
+  },
+  {
+   "slot": 2,
+   "menu_id": "M3",
+   "slots": {
+    "function": "Finance"
+   },
+   "question": "Is a capability gap holding Finance back?",
+   "chosen_by": "model",
+   "reason": "Finance is the stalling function and shows a capability gap against the rest, so this tests whether skills explain it.",
+   "status": "blocked",
+   "usable": false,
+   "run_id": "RUN-cdd87f0cebdb",
+   "attempts": [
+    {
+     "role": "investigator_2",
+     "run_id": "RUN-cdd87f0cebdb",
+     "status": "blocked",
+     "stop_reason": "end_turn",
+     "error_type": "",
+     "steps": 6,
+     "tokens_in": 22860,
+     "tokens_out": 830,
+     "seconds": 3.856,
+     "retry": false,
+     "trace": "run:RUN-cdd87f0cebdb trace:f5a9329fe442"
+    }
+   ],
+   "retry_skipped": "",
+   "problems": [
+    "hypothesis statement: a percentage is written outside a fact",
+    "not_checked: a percentage is written outside a fact"
+   ],
+   "report": null,
+   "facts": [
+    {
+     "id": "F1",
+     "measure": "adoption target",
+     "group": "Firm",
+     "period": "weeks 23 to 26",
+     "value": 50,
+     "unit": "%",
+     "source": "data/config.json",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F2",
+     "measure": "weekly active rate",
+     "group": "Advisory",
+     "period": "weeks 23 to 26",
+     "value": 49.4,
+     "unit": "%",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F3",
+     "measure": "change in weekly active rate on the previous 4 weeks",
+     "group": "Advisory",
+     "period": "weeks 23 to 26",
+     "value": -2.6,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F4",
+     "measure": "gap to the rest of the firm",
+     "group": "Advisory",
+     "period": "weeks 23 to 26",
+     "value": -0.6,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F5",
+     "measure": "weekly active rate",
+     "group": "Audit",
+     "period": "weeks 23 to 26",
+     "value": 46.8,
+     "unit": "%",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F6",
+     "measure": "change in weekly active rate on the previous 4 weeks",
+     "group": "Audit",
+     "period": "weeks 23 to 26",
+     "value": -1.1,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F7",
+     "measure": "gap to the rest of the firm",
+     "group": "Audit",
+     "period": "weeks 23 to 26",
+     "value": -4.1,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F8",
+     "measure": "weekly active rate",
+     "group": "Business Development and Marketing",
+     "period": "weeks 23 to 26",
+     "value": 56.8,
+     "unit": "%",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F9",
+     "measure": "change in weekly active rate on the previous 4 weeks",
+     "group": "Business Development and Marketing",
+     "period": "weeks 23 to 26",
+     "value": 2.3,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F10",
+     "measure": "gap to the rest of the firm",
+     "group": "Business Development and Marketing",
+     "period": "weeks 23 to 26",
+     "value": 7.6,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F11",
+     "measure": "weekly active rate",
+     "group": "Finance",
+     "period": "weeks 23 to 26",
+     "value": 34.0,
+     "unit": "%",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F12",
+     "measure": "change in weekly active rate on the previous 4 weeks",
+     "group": "Finance",
+     "period": "weeks 23 to 26",
+     "value": -5.4,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F13",
+     "measure": "gap to the rest of the firm",
+     "group": "Finance",
+     "period": "weeks 23 to 26",
+     "value": -17.3,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F14",
+     "measure": "stalling since week",
+     "group": "Finance",
+     "period": "weeks 23 to 26",
+     "value": 15,
+     "unit": "week number",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F15",
+     "measure": "weekly active rate",
+     "group": "Legal",
+     "period": "weeks 23 to 26",
+     "value": 42.5,
+     "unit": "%",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F16",
+     "measure": "change in weekly active rate on the previous 4 weeks",
+     "group": "Legal",
+     "period": "weeks 23 to 26",
+     "value": -1.6,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F17",
+     "measure": "gap to the rest of the firm",
+     "group": "Legal",
+     "period": "weeks 23 to 26",
+     "value": -8.2,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F18",
+     "measure": "weekly active rate",
+     "group": "People",
+     "period": "weeks 23 to 26",
+     "value": 46.9,
+     "unit": "%",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F19",
+     "measure": "change in weekly active rate on the previous 4 weeks",
+     "group": "People",
+     "period": "weeks 23 to 26",
+     "value": -0.9,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F20",
+     "measure": "gap to the rest of the firm",
+     "group": "People",
+     "period": "weeks 23 to 26",
+     "value": -3.2,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F21",
+     "measure": "weekly active rate",
+     "group": "Tax",
+     "period": "weeks 23 to 26",
+     "value": 61.5,
+     "unit": "%",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F22",
+     "measure": "change in weekly active rate on the previous 4 weeks",
+     "group": "Tax",
+     "period": "weeks 23 to 26",
+     "value": -1.9,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F23",
+     "measure": "gap to the rest of the firm",
+     "group": "Tax",
+     "period": "weeks 23 to 26",
+     "value": 13.8,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F24",
+     "measure": "weekly active rate",
+     "group": "Technology",
+     "period": "weeks 23 to 26",
+     "value": 54.8,
+     "unit": "%",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F25",
+     "measure": "change in weekly active rate on the previous 4 weeks",
+     "group": "Technology",
+     "period": "weeks 23 to 26",
+     "value": -1.5,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F26",
+     "measure": "gap to the rest of the firm",
+     "group": "Technology",
+     "period": "weeks 23 to 26",
+     "value": 5.4,
+     "unit": "points",
+     "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F27",
+     "measure": "champion coverage (champions / headcount)",
+     "group": "Advisory",
+     "period": "weeks 23 to 26",
+     "value": 3.1,
+     "unit": "%",
+     "source": "data/staff.csv",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F28",
+     "measure": "champion coverage (champions / headcount)",
+     "group": "Audit",
+     "period": "weeks 23 to 26",
+     "value": 3.1,
+     "unit": "%",
+     "source": "data/staff.csv",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F29",
+     "measure": "champion coverage (champions / headcount)",
+     "group": "Business Development and Marketing",
+     "period": "weeks 23 to 26",
+     "value": 4.3,
+     "unit": "%",
+     "source": "data/staff.csv",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F30",
+     "measure": "champion coverage (champions / headcount)",
+     "group": "Finance",
+     "period": "weeks 23 to 26",
+     "value": 3.3,
+     "unit": "%",
+     "source": "data/staff.csv",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F31",
+     "measure": "champion coverage (champions / headcount)",
+     "group": "Legal",
+     "period": "weeks 23 to 26",
+     "value": 2.9,
+     "unit": "%",
+     "source": "data/staff.csv",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F32",
+     "measure": "champion coverage (champions / headcount)",
+     "group": "People",
+     "period": "weeks 23 to 26",
+     "value": 4.4,
+     "unit": "%",
+     "source": "data/staff.csv",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F33",
+     "measure": "champion coverage (champions / headcount)",
+     "group": "Tax",
+     "period": "weeks 23 to 26",
+     "value": 10.0,
+     "unit": "%",
+     "source": "data/staff.csv",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F34",
+     "measure": "champion coverage (champions / headcount)",
+     "group": "Technology",
+     "period": "weeks 23 to 26",
+     "value": 4.0,
+     "unit": "%",
+     "source": "data/staff.csv",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F35",
+     "measure": "pulse score change: Feel safe to say AI is not working",
+     "group": "Finance",
+     "period": "2026-08 to 2026-11",
+     "value": -0.58,
+     "unit": "points on a 1 to 5 scale",
+     "source": "data/pulse_monthly.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F36",
+     "measure": "pulse score change: Worry about AI and my job",
+     "group": "Finance",
+     "period": "2026-08 to 2026-11",
+     "value": 0.61,
+     "unit": "points on a 1 to 5 scale",
+     "source": "data/pulse_monthly.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F37",
+     "measure": "pulse score change: See the value of AI",
+     "group": "Finance",
+     "period": "2026-08 to 2026-11",
+     "value": -0.4,
+     "unit": "points on a 1 to 5 scale",
+     "source": "data/pulse_monthly.csv (core/adoption.py)",
+     "call": "adoption_summary#1"
+    },
+    {
+     "id": "F38",
+     "measure": "capability pass rate",
+     "group": "Finance",
+     "period": "Month6",
+     "value": 33,
+     "unit": "%",
+     "source": "data/capability_results.csv",
+     "call": "capability_cut#2"
+    },
+    {
+     "id": "F39",
+     "measure": "people tested",
+     "group": "Finance",
+     "period": "Month6",
+     "value": 100,
+     "unit": "people (rounded to 5)",
+     "source": "data/capability_results.csv",
+     "call": "capability_cut#2"
+    },
+    {
+     "id": "F40",
+     "measure": "capability pass rate",
+     "group": "Finance",
+     "period": "Baseline",
+     "value": 26,
+     "unit": "%",
+     "source": "data/capability_results.csv",
+     "call": "capability_cut#3"
+    },
+    {
+     "id": "F41",
+     "measure": "people tested",
+     "group": "Finance",
+     "period": "Baseline",
+     "value": 120,
+     "unit": "people (rounded to 5)",
+     "source": "data/capability_results.csv",
+     "call": "capability_cut#3"
+    },
+    {
+     "id": "F42",
+     "measure": "capability pass rate",
+     "group": "Finance / role_level: Associate",
+     "period": "Month6",
+     "value": 36,
+     "unit": "%",
+     "source": "data/capability_results.csv",
+     "call": "capability_cut#4"
+    },
+    {
+     "id": "F43",
+     "measure": "people tested",
+     "group": "Finance / role_level: Associate",
+     "period": "Month6",
+     "value": 45,
+     "unit": "people (rounded to 5)",
+     "source": "data/capability_results.csv",
+     "call": "capability_cut#4"
+    },
+    {
+     "id": "F44",
+     "measure": "capability pass rate",
+     "group": "Finance / role_level: Manager",
+     "period": "Month6",
+     "value": "rate not shown: small count",
+     "unit": "band",
+     "source": "data/capability_results.csv",
+     "call": "capability_cut#4"
+    },
+    {
+     "id": "F45",
+     "measure": "people tested",
+     "group": "Finance / role_level: Manager",
+     "period": "Month6",
+     "value": 20,
+     "unit": "people (rounded to 5)",
+     "source": "data/capability_results.csv",
+     "call": "capability_cut#4"
+    },
+    {
+     "id": "F46",
+     "measure": "capability pass rate",
+     "group": "Finance / role_level: Senior",
+     "period": "Month6",
+     "value": "rate not shown: small count",
+     "unit": "band",
+     "source": "data/capability_results.csv",
+     "call": "capability_cut#4"
+    },
+    {
+     "id": "F47",
+     "measure": "people tested",
+     "group": "Finance / role_level: Senior",
+     "period": "Month6",
+     "value": 20,
+     "unit": "people (rounded to 5)",
+     "source": "data/capability_results.csv",
+     "call": "capability_cut#4"
+    },
+    {
+     "id": "F48",
+     "measure": "capability pass rate",
+     "group": "Finance / role_level: Other (small groups merged)",
+     "period": "Month6",
+     "value": "rate not shown: small count",
+     "unit": "band",
+     "source": "data/capability_results.csv",
+     "call": "capability_cut#4"
+    },
+    {
+     "id": "F49",
+     "measure": "people tested",
+     "group": "Finance / role_level: Other (small groups merged)",
+     "period": "Month6",
+     "value": 15,
+     "unit": "people (rounded to 5)",
+     "source": "data/capability_results.csv",
+     "call": "capability_cut#4"
+    },
+    {
+     "id": "F50",
+     "measure": "difference of F38 and F40",
+     "group": "Finance vs Finance",
+     "period": "Month6 vs Baseline",
+     "value": 7,
+     "unit": "points",
+     "source": "compare (Python arithmetic)",
+     "call": "compare#5"
+    }
+   ],
+   "insufficient": [],
+   "markdown": ""
+  },
+  {
+   "slot": 3,
+   "menu_id": "M4",
+   "slots": {
+    "use_case": "UC-004"
+   },
+   "question": "Is the benefit claim for UC-004 supported?",
+   "chosen_by": "model",
+   "reason": "The hours claimed for this use case in Legal are unverified, so the steering group needs to know if the benefit claim holds.",
+   "status": "complete",
+   "usable": true,
+   "run_id": "RUN-ef8ca5d17e94",
+   "attempts": [
+    {
+     "role": "investigator_3",
+     "run_id": "RUN-ef8ca5d17e94",
+     "status": "complete",
+     "stop_reason": "end_turn",
+     "error_type": "",
+     "steps": 4,
+     "tokens_in": 11183,
+     "tokens_out": 505,
+     "seconds": 2.039,
+     "retry": false,
+     "trace": "run:RUN-ef8ca5d17e94 trace:85b221e0721c"
+    }
+   ],
+   "retry_skipped": "",
+   "problems": [],
+   "report": {
+    "status": "complete",
+    "hypotheses": [
+     {
+      "factor": "benefit evidence",
+      "about": "UC-004",
+      "support": "supported",
+      "statement": "The benefit claim for UC-004 may lack a baseline: the claimed hours of {F4} are unverified and not counted in the verified total of {F1}, and the one claim row examined (B-016, claimed hours {F16}) records no baseline method, a self-report diary as its claim method, and a validation status of awaiting baseline. The claim may therefore not be supported as it stands.",
+      "evidence_for": [
+       "F4",
+       "F1",
+       "F16"
+      ],
+      "evidence_against": [],
+      "would_settle": "A verified baseline for the Legal function, agreed by the Legal lead, and a validation of the logged claims against it."
+     },
+     {
+      "factor": "overdue condition or control",
+      "about": "C-007",
+      "support": "mixed",
+      "statement": "An overdue condition attached to UC-004 (C-007, owned by the Legal lead, overdue by {F5} days) may mean that a control the benefit depends on is not yet in place, which could weaken confidence in the claim. Its content was not examined, so the link to the benefit claim is unconfirmed.",
+      "evidence_for": [
+       "F5"
+      ],
+      "evidence_against": [],
+      "would_settle": "The condition row and its status, to see whether it relates to how the benefit is measured or to a separate control."
+     }
+    ],
+    "no_finding_reason": "",
+    "not_checked": [
+     "Benefit claims B-017, B-018, B-019 and B-020 for UC-004 were not looked up",
+     "Conditions C-006 and C-008 and the linked events were not looked up",
+     "Risk R-001 row was not looked up"
+    ],
+    "flags_for_people": [
+     "Legal lead to verify or set a baseline for UC-004 and confirm whether the logged claims can be validated",
+     "Legal lead to review the overdue condition C-007",
+     "Risk R-001 is listed for UC-004 at or above the threshold ({F7} against {F13}) and may need owner review"
+    ],
+    "question": {
+     "menu_id": "M4",
+     "slots": {
+      "use_case": "UC-004"
+     },
+     "question": "Is the benefit claim for UC-004 supported?"
+    },
+    "usage": {
+     "steps": 4,
+     "tokens_in": 11183,
+     "tokens_out": 505,
+     "seconds": 2.039,
+     "stop_reason": "end_turn"
+    }
+   },
+   "facts": [
+    {
+     "id": "F1",
+     "measure": "verified net hours (capacity, not cash)",
+     "group": "Firm",
+     "period": "as of 2026-11-29",
+     "value": 3903,
+     "unit": "hours",
+     "source": "data/benefits_log.csv",
+     "call": "value_risk_summary#1"
+    },
+    {
+     "id": "F2",
+     "measure": "cautious scenario",
+     "group": "Firm",
+     "period": "as of 2026-11-29",
+     "value": 1951,
+     "unit": "hours",
+     "source": "data/config.json",
+     "call": "value_risk_summary#1"
+    },
+    {
+     "id": "F3",
+     "measure": "downside scenario",
+     "group": "Firm",
+     "period": "as of 2026-11-29",
+     "value": 975,
+     "unit": "hours",
+     "source": "data/config.json",
+     "call": "value_risk_summary#1"
+    },
+    {
+     "id": "F4",
+     "measure": "unverified claimed hours (not counted)",
+     "group": "UC-004",
+     "period": "as of 2026-11-29",
+     "value": 412,
+     "unit": "hours",
+     "source": "data/benefits_log.csv",
+     "call": "value_risk_summary#1"
+    },
+    {
+     "id": "F5",
+     "measure": "days overdue",
+     "group": "C-007",
+     "period": "as of 2026-11-29",
+     "value": 29,
+     "unit": "days",
+     "source": "data/conditions.csv",
+     "call": "value_risk_summary#1"
+    },
+    {
+     "id": "F6",
+     "measure": "days overdue",
+     "group": "C-015",
+     "period": "as of 2026-11-29",
+     "value": 15,
+     "unit": "days",
+     "source": "data/conditions.csv",
+     "call": "value_risk_summary#1"
+    },
+    {
+     "id": "F7",
+     "measure": "risk score (likelihood x impact)",
+     "group": "R-001",
+     "period": "as of 2026-11-29",
+     "value": 15,
+     "unit": "score",
+     "source": "data/risks.csv",
+     "call": "value_risk_summary#1"
+    },
+    {
+     "id": "F8",
+     "measure": "risk impact",
+     "group": "R-001",
+     "period": "as of 2026-11-29",
+     "value": 5,
+     "unit": "impact on a 1 to 5 scale",
+     "source": "data/risks.csv",
+     "call": "value_risk_summary#1"
+    },
+    {
+     "id": "F9",
+     "measure": "risk score (likelihood x impact)",
+     "group": "R-003",
+     "period": "as of 2026-11-29",
+     "value": 12,
+     "unit": "score",
+     "source": "data/risks.csv",
+     "call": "value_risk_summary#1"
+    },
+    {
+     "id": "F10",
+     "measure": "risk impact",
+     "group": "R-003",
+     "period": "as of 2026-11-29",
+     "value": 4,
+     "unit": "impact on a 1 to 5 scale",
+     "source": "data/risks.csv",
+     "call": "value_risk_summary#1"
+    },
+    {
+     "id": "F11",
+     "measure": "risk score (likelihood x impact)",
+     "group": "R-002",
+     "period": "as of 2026-11-29",
+     "value": 10,
+     "unit": "score",
+     "source": "data/risks.csv",
+     "call": "value_risk_summary#1"
+    },
+    {
+     "id": "F12",
+     "measure": "risk impact",
+     "group": "R-002",
+     "period": "as of 2026-11-29",
+     "value": 5,
+     "unit": "impact on a 1 to 5 scale",
+     "source": "data/risks.csv",
+     "call": "value_risk_summary#1"
+    },
+    {
+     "id": "F13",
+     "measure": "risk threshold",
+     "group": "Firm",
+     "period": "as of 2026-11-29",
+     "value": 12,
+     "unit": "score",
+     "source": "data/config.json",
+     "call": "value_risk_summary#1"
+    },
+    {
+     "id": "F14",
+     "measure": "risk impact override (always listed at this impact or more)",
+     "group": "Firm",
+     "period": "as of 2026-11-29",
+     "value": 5,
+     "unit": "impact on a 1 to 5 scale",
+     "source": "data/config.json",
+     "call": "value_risk_summary#1"
+    },
+    {
+     "id": "F15",
+     "measure": "period",
+     "group": "B-016",
+     "period": "as recorded",
+     "value": "2026-07",
+     "unit": "date or text",
+     "source": "data_v2/benefit_claims.csv",
+     "call": "item_lookup#3"
+    },
+    {
+     "id": "F16",
+     "measure": "claimed_hours",
+     "group": "B-016",
+     "period": "as recorded",
+     "value": 43,
+     "unit": "number",
+     "source": "data_v2/benefit_claims.csv",
+     "call": "item_lookup#3"
+    },
+    {
+     "id": "F17",
+     "measure": "claim_sample",
+     "group": "B-016",
+     "period": "as recorded",
+     "value": 14,
+     "unit": "number",
+     "source": "data_v2/benefit_claims.csv",
+     "call": "item_lookup#3"
+    },
+    {
+     "id": "F18",
+     "measure": "submitted_week",
+     "group": "B-016",
+     "period": "as recorded",
+     "value": 9,
+     "unit": "number",
+     "source": "data_v2/benefit_claims.csv",
+     "call": "item_lookup#3"
+    }
+   ],
+   "insufficient": [],
+   "markdown": "# Investigation report\n\nSynthetic data - Fictional Services (a fictional organisation).\nQuestion (M4): Is the benefit claim for UC-004 supported?\nStatus: complete  |  Run: RUN-ef8ca5d17e94\n\n## 1. benefit evidence - UC-004 (supported)\n\nThe benefit claim for UC-004 may lack a baseline: the claimed hours of 412 hours [F4] are unverified and not counted in the verified total of 3903 hours [F1], and the one claim row examined (B-016, claimed hours 43 number [F16]) records no baseline method, a self-report diary as its claim method, and a validation status of awaiting baseline. The claim may therefore not be supported as it stands.\n\nEvidence for: 412 hours [F4], 3903 hours [F1], 43 number [F16]\nEvidence against: none\nWhat would settle it: A verified baseline for the Legal function, agreed by the Legal lead, and a validation of the logged claims against it.\n\n## 2. overdue condition or control - C-007 (mixed)\n\nAn overdue condition attached to UC-004 (C-007, owned by the Legal lead, overdue by 29 days [F5] days) may mean that a control the benefit depends on is not yet in place, which could weaken confidence in the claim. Its content was not examined, so the link to the benefit claim is unconfirmed.\n\nEvidence for: 29 days [F5]\nEvidence against: none\nWhat would settle it: The condition row and its status, to see whether it relates to how the benefit is measured or to a separate control.\n\n## Not checked\n\n- Benefit claims B-017, B-018, B-019 and B-020 for UC-004 were not looked up\n- Conditions C-006 and C-008 and the linked events were not looked up\n- Risk R-001 row was not looked up\n\n## For a named person to decide\n\n- Legal lead to verify or set a baseline for UC-004 and confirm whether the logged claims can be validated\n- Legal lead to review the overdue condition C-007\n- Risk R-001 is listed for UC-004 at or above the threshold (15 score [F7] against 12 score [F13]) and may need owner review\n\n## Facts cited\n\n| Fact | Measure | Group | Period | Value | Source | Tool call |\n|---|---|---|---|---|---|---|\n| F1 | verified net hours (capacity, not cash) | Firm | as of 2026-11-29 | 3903 hours | data/benefits_log.csv | value_risk_summary#1 |\n| F4 | unverified claimed hours (not counted) | UC-004 | as of 2026-11-29 | 412 hours | data/benefits_log.csv | value_risk_summary#1 |\n| F5 | days overdue | C-007 | as of 2026-11-29 | 29 days | data/conditions.csv | value_risk_summary#1 |\n| F16 | claimed_hours | B-016 | as recorded | 43 number | data_v2/benefit_claims.csv | item_lookup#3 |\n\nThese are possibilities to check, not causes. Figures are groups of 10 or more; nothing here is about an individual.\n"
+  },
+  {
+   "slot": 4,
+   "menu_id": "M5",
+   "slots": {
+    "use_case": "UC-004"
+   },
+   "question": "What is the exposure from the conditions, risks or events linked to UC-004?",
+   "chosen_by": "model",
+   "reason": "This use case has the highest-scoring risk and an overdue condition in Legal, so the exposure should be understood.",
+   "status": "complete",
+   "usable": true,
+   "run_id": "RUN-71e68ef2d98d",
+   "attempts": [
+    {
+     "role": "investigator_4",
+     "run_id": "RUN-71e68ef2d98d",
+     "status": "complete",
+     "stop_reason": "end_turn",
+     "error_type": "",
+     "steps": 5,
+     "tokens_in": 13895,
+     "tokens_out": 676,
+     "seconds": 2.541,
+     "retry": false,
+     "trace": "run:RUN-71e68ef2d98d trace:9237fe1b943b"
+    }
+   ],
+   "retry_skipped": "",
+   "problems": [],
+   "report": {
+    "status": "complete",
+    "hypotheses": [
+     {
+      "factor": "overdue condition or control",
+      "about": "C-007",
+      "support": "supported",
+      "statement": "The data protection impact assessment condition for UC-004 is still open and is {F5} days past its recorded due date of {F15}. The use case may be running without a required control, which could leave the firm exposed on data protection.",
+      "evidence_for": [
+       "F5",
+       "F15"
+      ],
+      "evidence_against": [],
+      "would_settle": "The Legal lead confirming whether the assessment is in progress, and whether UC-004 use should continue until it is complete."
+     },
+     {
+      "factor": "other",
+      "about": "R-001",
+      "support": "supported",
+      "statement": "The risk that summaries miss a non-standard clause and a lawyer relies on them may be the largest listed exposure linked to UC-004. It is open with a score of {F7} (likelihood {F16}, impact {F17}). The score is at or above the firm threshold of {F13}, and the impact sits at the override level of {F14}. A review is recorded for {F18}.",
+      "evidence_for": [
+       "F7",
+       "F8",
+       "F13",
+       "F14",
+       "F16",
+       "F17",
+       "F18"
+      ],
+      "evidence_against": [],
+      "would_settle": "The Legal lead confirming whether the current controls reduce likelihood, and whether the review on the recorded date will re-score the risk."
+     },
+     {
+      "factor": "benefit evidence",
+      "about": "UC-004",
+      "support": "supported",
+      "statement": "The claimed hours for UC-004 are {F4} and may lack a baseline, so they are not counted in the verified net hours of {F1}. Benefit claims for this use case may therefore be unsupported, and the exposure on the value side may be that the claimed benefit cannot be relied on.",
+      "evidence_for": [
+       "F4",
+       "F1"
+      ],
+      "evidence_against": [],
+      "would_settle": "A baseline for the Legal function being verified by the Legal lead, so the claim can be tested."
+     }
+    ],
+    "no_finding_reason": "",
+    "not_checked": [
+     "Conditions C-006 and C-008 linked to UC-004 were not looked up.",
+     "Benefit claims B-016 to B-020 were not looked up individually.",
+     "Events EV-0005, EV-0006, EV-0019, EV-0020 and EV-0026 linked to UC-004 were not looked up.",
+     "Adoption and usage for the Legal function were not checked."
+    ],
+    "flags_for_people": [
+     "Legal lead: decide whether UC-004 should continue while the data protection impact assessment is overdue.",
+     "Legal lead: verify or set a baseline for the UC-004 benefit claim.",
+     "Legal lead: confirm the review of R-001 goes ahead on the recorded date."
+    ],
+    "question": {
+     "menu_id": "M5",
+     "slots": {
+      "use_case": "UC-004"
+     },
+     "question": "What is the exposure from the conditions, risks or events linked to UC-004?"
+    },
+    "usage": {
+     "steps": 5,
+     "tokens_in": 13895,
+     "tokens_out": 676,
+     "seconds": 2.541,
+     "stop_reason": "end_turn"
+    }
+   },
+   "facts": [
+    {
+     "id": "F1",
+     "measure": "verified net hours (capacity, not cash)",
+     "group": "Firm",
+     "period": "as of 2026-11-29",
+     "value": 3903,
+     "unit": "hours",
+     "source": "data/benefits_log.csv",
+     "call": "value_risk_summary#2"
+    },
+    {
+     "id": "F2",
+     "measure": "cautious scenario",
+     "group": "Firm",
+     "period": "as of 2026-11-29",
+     "value": 1951,
+     "unit": "hours",
+     "source": "data/config.json",
+     "call": "value_risk_summary#2"
+    },
+    {
+     "id": "F3",
+     "measure": "downside scenario",
+     "group": "Firm",
+     "period": "as of 2026-11-29",
+     "value": 975,
+     "unit": "hours",
+     "source": "data/config.json",
+     "call": "value_risk_summary#2"
+    },
+    {
+     "id": "F4",
+     "measure": "unverified claimed hours (not counted)",
+     "group": "UC-004",
+     "period": "as of 2026-11-29",
+     "value": 412,
+     "unit": "hours",
+     "source": "data/benefits_log.csv",
+     "call": "value_risk_summary#2"
+    },
+    {
+     "id": "F5",
+     "measure": "days overdue",
+     "group": "C-007",
+     "period": "as of 2026-11-29",
+     "value": 29,
+     "unit": "days",
+     "source": "data/conditions.csv",
+     "call": "value_risk_summary#2"
+    },
+    {
+     "id": "F6",
+     "measure": "days overdue",
+     "group": "C-015",
+     "period": "as of 2026-11-29",
+     "value": 15,
+     "unit": "days",
+     "source": "data/conditions.csv",
+     "call": "value_risk_summary#2"
+    },
+    {
+     "id": "F7",
+     "measure": "risk score (likelihood x impact)",
+     "group": "R-001",
+     "period": "as of 2026-11-29",
+     "value": 15,
+     "unit": "score",
+     "source": "data/risks.csv",
+     "call": "value_risk_summary#2"
+    },
+    {
+     "id": "F8",
+     "measure": "risk impact",
+     "group": "R-001",
+     "period": "as of 2026-11-29",
+     "value": 5,
+     "unit": "impact on a 1 to 5 scale",
+     "source": "data/risks.csv",
+     "call": "value_risk_summary#2"
+    },
+    {
+     "id": "F9",
+     "measure": "risk score (likelihood x impact)",
+     "group": "R-003",
+     "period": "as of 2026-11-29",
+     "value": 12,
+     "unit": "score",
+     "source": "data/risks.csv",
+     "call": "value_risk_summary#2"
+    },
+    {
+     "id": "F10",
+     "measure": "risk impact",
+     "group": "R-003",
+     "period": "as of 2026-11-29",
+     "value": 4,
+     "unit": "impact on a 1 to 5 scale",
+     "source": "data/risks.csv",
+     "call": "value_risk_summary#2"
+    },
+    {
+     "id": "F11",
+     "measure": "risk score (likelihood x impact)",
+     "group": "R-002",
+     "period": "as of 2026-11-29",
+     "value": 10,
+     "unit": "score",
+     "source": "data/risks.csv",
+     "call": "value_risk_summary#2"
+    },
+    {
+     "id": "F12",
+     "measure": "risk impact",
+     "group": "R-002",
+     "period": "as of 2026-11-29",
+     "value": 5,
+     "unit": "impact on a 1 to 5 scale",
+     "source": "data/risks.csv",
+     "call": "value_risk_summary#2"
+    },
+    {
+     "id": "F13",
+     "measure": "risk threshold",
+     "group": "Firm",
+     "period": "as of 2026-11-29",
+     "value": 12,
+     "unit": "score",
+     "source": "data/config.json",
+     "call": "value_risk_summary#2"
+    },
+    {
+     "id": "F14",
+     "measure": "risk impact override (always listed at this impact or more)",
+     "group": "Firm",
+     "period": "as of 2026-11-29",
+     "value": 5,
+     "unit": "impact on a 1 to 5 scale",
+     "source": "data/config.json",
+     "call": "value_risk_summary#2"
+    },
+    {
+     "id": "F15",
+     "measure": "due_date",
+     "group": "C-007",
+     "period": "as recorded",
+     "value": "2026-10-31",
+     "unit": "date or text",
+     "source": "data/conditions.csv",
+     "call": "item_lookup#3"
+    },
+    {
+     "id": "F16",
+     "measure": "likelihood",
+     "group": "R-001",
+     "period": "as recorded",
+     "value": 3,
+     "unit": "number",
+     "source": "data/risks.csv",
+     "call": "item_lookup#4"
+    },
+    {
+     "id": "F17",
+     "measure": "impact",
+     "group": "R-001",
+     "period": "as recorded",
+     "value": 5,
+     "unit": "number",
+     "source": "data/risks.csv",
+     "call": "item_lookup#4"
+    },
+    {
+     "id": "F18",
+     "measure": "review_date",
+     "group": "R-001",
+     "period": "as recorded",
+     "value": "2026-12-15",
+     "unit": "date or text",
+     "source": "data/risks.csv",
+     "call": "item_lookup#4"
+    }
+   ],
+   "insufficient": [],
+   "markdown": "# Investigation report\n\nSynthetic data - Fictional Services (a fictional organisation).\nQuestion (M5): What is the exposure from the conditions, risks or events linked to UC-004?\nStatus: complete  |  Run: RUN-71e68ef2d98d\n\n## 1. overdue condition or control - C-007 (supported)\n\nThe data protection impact assessment condition for UC-004 is still open and is 29 days [F5] days past its recorded due date of 2026-10-31 [F15]. The use case may be running without a required control, which could leave the firm exposed on data protection.\n\nEvidence for: 29 days [F5], 2026-10-31 [F15]\nEvidence against: none\nWhat would settle it: The Legal lead confirming whether the assessment is in progress, and whether UC-004 use should continue until it is complete.\n\n## 2. other - R-001 (supported)\n\nThe risk that summaries miss a non-standard clause and a lawyer relies on them may be the largest listed exposure linked to UC-004. It is open with a score of 15 score [F7] (likelihood 3 number [F16], impact 5 number [F17]). The score is at or above the firm threshold of 12 score [F13], and the impact sits at the override level of 5 impact on a 1 to 5 scale [F14]. A review is recorded for 2026-12-15 [F18].\n\nEvidence for: 15 score [F7], 5 impact on a 1 to 5 scale [F8], 12 score [F13], 5 impact on a 1 to 5 scale [F14], 3 number [F16], 5 number [F17], 2026-12-15 [F18]\nEvidence against: none\nWhat would settle it: The Legal lead confirming whether the current controls reduce likelihood, and whether the review on the recorded date will re-score the risk.\n\n## 3. benefit evidence - UC-004 (supported)\n\nThe claimed hours for UC-004 are 412 hours [F4] and may lack a baseline, so they are not counted in the verified net hours of 3903 hours [F1]. Benefit claims for this use case may therefore be unsupported, and the exposure on the value side may be that the claimed benefit cannot be relied on.\n\nEvidence for: 412 hours [F4], 3903 hours [F1]\nEvidence against: none\nWhat would settle it: A baseline for the Legal function being verified by the Legal lead, so the claim can be tested.\n\n## Not checked\n\n- Conditions C-006 and C-008 linked to UC-004 were not looked up.\n- Benefit claims B-016 to B-020 were not looked up individually.\n- Events EV-0005, EV-0006, EV-0019, EV-0020 and EV-0026 linked to UC-004 were not looked up.\n- Adoption and usage for the Legal function were not checked.\n\n## For a named person to decide\n\n- Legal lead: decide whether UC-004 should continue while the data protection impact assessment is overdue.\n- Legal lead: verify or set a baseline for the UC-004 benefit claim.\n- Legal lead: confirm the review of R-001 goes ahead on the recorded date.\n\n## Facts cited\n\n| Fact | Measure | Group | Period | Value | Source | Tool call |\n|---|---|---|---|---|---|---|\n| F1 | verified net hours (capacity, not cash) | Firm | as of 2026-11-29 | 3903 hours | data/benefits_log.csv | value_risk_summary#2 |\n| F4 | unverified claimed hours (not counted) | UC-004 | as of 2026-11-29 | 412 hours | data/benefits_log.csv | value_risk_summary#2 |\n| F5 | days overdue | C-007 | as of 2026-11-29 | 29 days | data/conditions.csv | value_risk_summary#2 |\n| F7 | risk score (likelihood x impact) | R-001 | as of 2026-11-29 | 15 score | data/risks.csv | value_risk_summary#2 |\n| F8 | risk impact | R-001 | as of 2026-11-29 | 5 impact on a 1 to 5 scale | data/risks.csv | value_risk_summary#2 |\n| F13 | risk threshold | Firm | as of 2026-11-29 | 12 score | data/config.json | value_risk_summary#2 |\n| F14 | risk impact override (always listed at this impact or more) | Firm | as of 2026-11-29 | 5 impact on a 1 to 5 scale | data/config.json | value_risk_summary#2 |\n| F15 | due_date | C-007 | as recorded | 2026-10-31  | data/conditions.csv | item_lookup#3 |\n| F16 | likelihood | R-001 | as recorded | 3 number | data/risks.csv | item_lookup#4 |\n| F17 | impact | R-001 | as recorded | 5 number | data/risks.csv | item_lookup#4 |\n| F18 | review_date | R-001 | as recorded | 2026-12-15  | data/risks.csv | item_lookup#4 |\n\nThese are possibilities to check, not causes. Figures are groups of 10 or more; nothing here is about an individual.\n"
+  }
+ ],
+ "join": {
+  "usable": [
+   1,
+   3,
+   4
+  ],
+  "not_available": [
+   {
+    "slot": 2,
+    "menu_id": "M3",
+    "slots": {
+     "function": "Finance"
+    },
+    "question": "Is a capability gap holding Finance back?",
+    "status": "blocked",
+    "why": "blocked: hypothesis statement: a percentage is written outside a fact"
+   }
+  ],
+  "figure_conflicts": [],
+  "interpretation_conflicts": [],
+  "top_finding": {
+   "slot": 1,
+   "run_id": "RUN-ab0a17eb3770",
+   "status": "complete",
+   "factor": "policy or permission unclear",
+   "about": "Finance",
+   "support": "supported",
+   "statement": "Unclear policy may be holding Finance back: it is the top-ranked comment theme in the latest month (1 rank [F68]), in a function whose weekly active rate is 34.0% [F11] against a target of 50% [F1], with a gap to the rest of the firm of -17.3 points [F13] and a stall since week 15 week number [F14]. Policy tickets could not be read (counts too small, under 10 items (rounded to 5) [F46]), so this rests on comments alone.",
+   "evidence_for": {
+    "id": "F68",
+    "measure": "theme rank: policy_unclear",
+    "group": "Finance / comments",
+    "period": "2026-11",
+    "value": 1,
+    "unit": "rank",
+    "source": "derived/labels_26.csv, data_v2/pulse_comments.csv",
+    "call": "theme_counts#7"
+   },
+   "evidence_against": {
+    "id": "F46",
+    "measure": "tickets by category: Policy question",
+    "group": "Finance",
+    "period": "weeks 23 to 26",
+    "value": "under 10",
+    "unit": "items (rounded to 5)",
+    "source": "data_v2/helpdesk_tickets.csv",
+    "call": "structured_counts#3"
+   },
+   "would_settle": "A review by the policy owner of whether Finance guidance on permitted AI use is current, plus ticket counts at a size that can be reported.",
+   "fact_ids": [
+    "F68",
+    "F11",
+    "F13",
+    "F14",
+    "F1",
+    "F46"
+   ]
+  },
+  "hold": false
+ },
+ "follow_ups": [],
+ "plan_result": {
+  "status": "passed",
+  "plan_id": "PLAN-0001",
+  "approval_id": "APR-0001",
+  "reason": ""
+ },
+ "plan_stage": {
+  "record_path": "outputs/reviews/PLAN-0001.json",
+  "tokens": 72627,
+  "stopped": false,
+  "roles": {
+   "plan_change_enablement_1": "RUN-2fd2e79ad837",
+   "plan_change_enablement_2": "RUN-1ddbfffdea0c",
+   "plan_reviewer_1": "RUN-d82ff77bb6f4"
+  }
+ },
+ "decisions": {
+  "needed": [
+   {
+    "decision": "Approve or reject the Finance intervention plan PLAN-0001 (APR-0001, A3)",
+    "who": "Programme Lead (Programme lead)",
+    "options": "Approve (A4 then goes to the Finance lead for the messages); or reject with reasons",
+    "if_not_decided": "no Finance intervention starts before the first check (4-week block 2026-11-30 to 2026-12-27)",
+    "tier": 2
+   },
+   {
+    "decision": "Complete or escalate C-007 for UC-004 (Contract summariser): Data protection impact assessment completed, 29 days overdue",
+    "who": "Imran Haddad (Legal lead)",
+    "options": "Owner completes it, then a person raises A7 to close it; or the programme lead pauses UC-004 until it is done",
+    "if_not_decided": "UC-004 keeps running without this condition met",
+    "tier": 3
+   },
+   {
+    "decision": "Complete or escalate C-015 for UC-010 (Client email first drafts): Quarterly sample check of outputs by the owner, 15 days overdue",
+    "who": "Daniel Osei (Tax lead)",
+    "options": "Owner completes it, then a person raises A7 to close it; or the programme lead pauses UC-010 until it is done",
+    "if_not_decided": "UC-010 keeps running without this condition met",
+    "tier": 3
+   }
+  ],
+  "also_pending_by_tier": {
+   "1": [],
+   "2": [],
+   "3": [
+    {
+     "decision": "Verify a baseline for UC-004 (Contract summariser) or leave its 412 claimed hours uncounted",
+     "who": "Imran Haddad (Legal lead) and Programme Lead (Programme lead), A6",
+     "options": "Measure a baseline, then a person raises A6; or keep it out of the verified total",
+     "if_not_decided": "412 claimed hours stay out of the verified total",
+     "tier": 3
+    }
+   ]
+  },
+  "plan": {
+   "approval_id": "APR-0001",
+   "created": "2026-12-06T17:20:42Z",
+   "approval_type": "A3",
+   "item_ref": "PLAN-0001",
+   "item_file": "outputs/plans/PLAN-0001.md",
+   "requested_by": "Change and Enablement",
+   "approver_role": "Programme lead",
+   "approver_name": "Programme Lead",
+   "status": "Pending",
+   "item_status": "Draft",
+   "decided_at": "",
+   "reason": ""
+  }
+ },
+ "licence": {
+  "quarter": "2026-Q4",
+  "label": "synthetic",
+  "rows": [
+   {
+    "function": "Audit",
+    "licences": 360,
+    "quarter_cost_gbp": "24948.00",
+    "verified_net_hours": 1145,
+    "capacity_redeployed_to": "Client file review backlog"
+   },
+   {
+    "function": "Tax",
+    "licences": 240,
+    "quarter_cost_gbp": "16632.00",
+    "verified_net_hours": 717,
+    "capacity_redeployed_to": "Advisory work for existing clients"
+   },
+   {
+    "function": "Advisory",
+    "licences": 260,
+    "quarter_cost_gbp": "18018.00",
+    "verified_net_hours": 984,
+    "capacity_redeployed_to": "Proposal and bid work"
+   },
+   {
+    "function": "Legal",
+    "licences": 140,
+    "quarter_cost_gbp": "9702.00",
+    "verified_net_hours": 0,
+    "capacity_redeployed_to": "Not yet stated"
+   },
+   {
+    "function": "Finance",
+    "licences": 120,
+    "quarter_cost_gbp": "8316.00",
+    "verified_net_hours": 203,
+    "capacity_redeployed_to": "Not yet stated"
+   },
+   {
+    "function": "People",
+    "licences": 90,
+    "quarter_cost_gbp": "6237.00",
+    "verified_net_hours": 193,
+    "capacity_redeployed_to": "Recruitment campaigns"
+   },
+   {
+    "function": "Technology",
+    "licences": 150,
+    "quarter_cost_gbp": "10395.00",
+    "verified_net_hours": 471,
+    "capacity_redeployed_to": "Service desk backlog"
+   },
+   {
+    "function": "Business Development and Marketing",
+    "licences": 140,
+    "quarter_cost_gbp": "9702.00",
+    "verified_net_hours": 190,
+    "capacity_redeployed_to": "Campaign content"
+   }
+  ],
+  "firm_total_net_hours": 3903
+ },
+ "steer": "Start with the Finance intervention plan decision, and check whether policy and permission rules are clear to the Stalling Finance team.",
+ "steer_history": [
+  {
+   "role": "pack_chief_of_staff_steer_1",
+   "run_id": "RUN-fb4a158ef263",
+   "status": "complete",
+   "steer": "Start with the Finance intervention plan decision, and check whether policy and permission rules are clear to the Stalling Finance team.",
+   "dropped_because": ""
+  }
+ ],
+ "review": {
+  "status": "passed",
+  "findings": [],
+  "check_problems": [],
+  "rounds": 1,
+  "drafts": 1,
+  "verdicts": [
+   "pass"
+  ],
+  "reviewer_runs": [
+   {
+    "role": "pack_reviewer_1",
+    "run_id": "RUN-4ff7cc98c7ac",
+    "verdict": "pass",
+    "findings": [],
+    "error": ""
+   }
+  ],
+  "error": ""
+ },
+ "pack_text": "# Steering pack (DRAFT) - week to 2026-11-29\n\nSynthetic data - Fictional Services (fictional organisation) | Pack run RUN-c07dc1c98d07 | Base run RUN-9ef0ba4a509f | Versions: config 0.5; rules 1.1; routing 3040a1f7b153; instructions 363e88737ffd | v2: config_v2 2.0-t37; routing_v2 c9c890fabbc8; v2 instructions e5ff18fff432\nStatus: Draft for approval A5 (programme lead). Not shared with anyone.\n\n**The ask:** approve this pack for sharing with the steering group (A5), and take the decisions below. Decisions are capped at 3; anything else is listed as also pending.\n\n## Headline\nFinance is Stalling since week 15 at 34.0% weekly active against a 50% target; Tax is Leading at 61.5%; 3,903 verified net hours, with 412 claimed hours not counted. Start with the Finance intervention plan decision, and check whether policy and permission rules are clear to the Stalling Finance team.\n\n## Decisions needed this week\n\n| # | Decision | Tier | Who decides | Options | If not decided |\n|---|---|---|---|---|---|\n| 1 | Approve or reject the Finance intervention plan PLAN-0001 (APR-0001, A3) | Tier 2 | Programme Lead (Programme lead) | Approve (A4 then goes to the Finance lead for the messages); or reject with reasons | no Finance intervention starts before the first check (4-week block 2026-11-30 to 2026-12-27) |\n| 2 | Complete or escalate C-007 for UC-004 (Contract summariser): Data protection impact assessment completed, 29 days overdue | Tier 3 | Imran Haddad (Legal lead) | Owner completes it, then a person raises A7 to close it; or the programme lead pauses UC-004 until it is done | UC-004 keeps running without this condition met |\n| 3 | Complete or escalate C-015 for UC-010 (Client email first drafts): Quarterly sample check of outputs by the owner, 15 days overdue | Tier 3 | Daniel Osei (Tax lead) | Owner completes it, then a person raises A7 to close it; or the programme lead pauses UC-010 until it is done | UC-010 keeps running without this condition met |\n\nAlso pending, by tier:\n- Tier 3 - Confirms a record or a report: Verify a baseline for UC-004 (Contract summariser) or leave its 412 claimed hours uncounted\n\n## Top finding\nFactor: policy or permission unclear; about: Finance; support: supported. Run RUN-ab0a17eb3770.\nPossible explanation (not a cause): Unclear policy may be holding Finance back: it is the top-ranked comment theme in the latest month (1 rank), in a function whose weekly active rate is 34.0% against a target of 50%, with a gap to the rest of the firm of -17.3 points and a stall since week 15. Policy tickets could not be read (counts too small, under 10 items (rounded to 5)), so this rests on comments alone.\nStrongest evidence for: theme rank: policy_unclear, Finance / comments, 2026-11 = 1 rank\nStrongest evidence against: tickets by category: Policy question, Finance, weeks 23 to 26 = under 10 items (rounded to 5)\nWhat would settle it: A review by the policy owner of whether Finance guidance on permitted AI use is current, plus ticket counts at a size that can be reported.\n\n## Adoption\nWeekly active rate, weeks 23 to 26 (2026-11-02 to 2026-11-29), against a target of 50%.\n\n| Function | Weekly active % | Change (points) | Status |\n|---|---|---|---|\n| Advisory | 49.4 | -2.6 | Below target |\n| Audit | 46.8 | -1.1 | Below target |\n| Business Development and Marketing | 56.8 | +2.3 | On target |\n| Finance | 34.0 | -5.4 | Stalling since week 15 |\n| Legal | 42.5 | -1.6 | Watch |\n| People | 46.9 | -0.9 | Below target |\n| Tax | 61.5 | -1.9 | Leading |\n| Technology | 54.8 | -1.5 | On target |\n\nPulse shifts of concern, Finance (2026-08 to 2026-11): Feel safe to say AI is not working 3.36 to 2.78; Worry about AI and my job 3.34 to 3.95; See the value of AI 3.6 to 3.2.\n\n## Value\nVerified net hours: 3,903 (claimed 5,002, less 811 checking and 288 rework). Cautious 1,951; downside 975. Hours are capacity released, not cash saved.\nNot counted: UC-004 Contract summariser, 412 claimed hours (no baseline).\n\nLicence cost for 2026-Q4 (synthetic) beside verified net hours:\n\n| Function | Licence cost this quarter, GBP (synthetic) | Verified net hours | Capacity redeployed to (synthetic) |\n|---|---|---|---|\n| Audit | 24,948.00 | 1,145 | Client file review backlog |\n| Tax | 16,632.00 | 717 | Advisory work for existing clients |\n| Advisory | 18,018.00 | 984 | Proposal and bid work |\n| Legal | 9,702.00 | 0 | Not yet stated |\n| Finance | 8,316.00 | 203 | Not yet stated |\n| People | 6,237.00 | 193 | Recruitment campaigns |\n| Technology | 10,395.00 | 471 | Service desk backlog |\n| Business Development and Marketing | 9,702.00 | 190 | Campaign content |\n\nLicence cost and hours are shown side by side and are never netted into a cash figure.\n\n## Risks and overdue conditions\n- R-001 (UC-004, Legal lead): Summaries miss a non-standard clause and a lawyer relies on them; score 15; listed because score 15 >= 12.\n- R-003 (UC-001, Audit lead): Reviewers stop reading full working papers; score 12; listed because score 12 >= 12.\n- R-002 (UC-010, Tax lead): A client email draft includes another client's details; score 10; listed because impact 5 (always listed at impact 5 or more).\n- C-007 (UC-004, Legal lead): Data protection impact assessment completed; due 2026-10-31, 29 days overdue.\n- C-015 (UC-010, Tax lead): Quarterly sample check of outputs by the owner; due 2026-11-14, 15 days overdue.\n\n## Proposed intervention\nTop issue by rule: Finance (Stalling, 16.0 points below target). Starting hypothesis Desire (a hypothesis to test); pathway Bronze. Evidence pack PACK-d67e8e7e4b9c.\nPlan: PLAN-0001 submitted for A3 (APR-0001); status Pending. Messages stay Draft until A4.\n\n## Investigators disagree, and Not available this week\n\n**Not available this week**\n\n- M3 Finance: Not available this week (blocked)\n\n## How sure are we\n- Finance stall: High - all four stall checks met; 3 falling 4-week blocks in a row\n- Tax leading: Moderate - 61.5% in weeks 23 to 26, above target; shows use, not good use or its cause\n- Finance pulse shifts (Feel safe to say AI is not working, Worry about AI and my job, See the value of AI): Moderate - one comparison of 2026-08 with 2026-11; each change at least 2 standard errors\n- Verified net hours: High for what is counted - benefits with a verified baseline only; the cautious and downside figures are fixed factors, not forecasts\n\n## Sources\nusage_weekly.csv and staff.csv, weeks 19 to 22 and 23 to 26; pulse_monthly.csv 2026-08 and 2026-11; data fingerprint 80a655c7b9ab; benefits_log.csv, use_case_register.csv, conditions.csv and risks.csv as of 2026-11-29; Change and Enablement evidence pack PACK-d67e8e7e4b9c; approvals.csv when submitted; run RUN-9ef0ba4a509f.\nInvestigator runs: RUN-ab0a17eb3770, RUN-cdd87f0cebdb, RUN-ef8ca5d17e94, RUN-71e68ef2d98d. Pack run RUN-c07dc1c98d07.\nSynthetic data - Fictional Services.\nText themes use planted development stand-in labels, not a model labelling run.\n",
+ "pack_sha256": "c7ec8f0ee5b7cee1080ef68405a3f24f92f17e3c245475c5818b7f54d1a94fbd",
+ "words": 1017,
+ "figures_checked": 68,
+ "problems": [],
+ "evidence_estimate_tokens": 8666,
+ "evidence_trimmed": false,
+ "evidence_too_large": false,
+ "sp_id": "SP-0001",
+ "approval_id": "APR-0002",
+ "role_runs": {
+  "planning": "RUN-7da845be152d",
+  "investigator_1": "RUN-ab0a17eb3770",
+  "investigator_2": "RUN-cdd87f0cebdb",
+  "investigator_3": "RUN-ef8ca5d17e94",
+  "investigator_4": "RUN-71e68ef2d98d",
+  "plan_change_enablement_1": "RUN-2fd2e79ad837",
+  "plan_change_enablement_2": "RUN-1ddbfffdea0c",
+  "plan_reviewer_1": "RUN-d82ff77bb6f4",
+  "pack_chief_of_staff_steer_1": "RUN-fb4a158ef263",
+  "pack_reviewer_1": "RUN-4ff7cc98c7ac"
+ },
+ "labels_origin": "planted",
+ "versions": "config_v2 2.0-t37; routing_v2 c9c890fabbc8; v2 instructions e5ff18fff432",
+ "routing_v2_fingerprint": "c9c890fabbc8",
+ "limits": {
+  "agents": {
+   "demo": {
+    "max_steps": 5,
+    "max_seconds": 3600,
+    "max_tokens": 60000,
+    "max_output_tokens": 4000
+   },
+   "ping": {
+    "max_steps": 1,
+    "max_seconds": 3600,
+    "max_tokens": 5000,
+    "max_output_tokens": 1000
+   },
+   "investigator": {
+    "max_steps": 10,
+    "max_seconds": 3600,
+    "max_tokens": 150000,
+    "max_output_tokens": 4000
+   },
+   "change_enablement": {
+    "max_steps": 5,
+    "max_seconds": 3600,
+    "max_tokens": 150000,
+    "max_output_tokens": 4000
+   },
+   "reviewer": {
+    "max_steps": 1,
+    "max_seconds": 3600,
+    "max_tokens": 60000,
+    "max_output_tokens": 4000
+   },
+   "chief_of_staff": {
+    "max_steps": 1,
+    "max_seconds": 3600,
+    "max_tokens": 20000,
+    "max_output_tokens": 1000
+   },
+   "chief_of_staff_steer": {
+    "max_steps": 1,
+    "max_seconds": 3600,
+    "max_tokens": 20000,
+    "max_output_tokens": 500
+   }
+  },
+  "budget": {
+   "investigator_runs_per_pack": 4,
+   "model_chosen_runs": 3,
+   "tokens_per_pack": 800000,
+   "retries_per_failed_run": 1
+  },
+  "parallel": {
+   "max_runs_at_once": 3,
+   "stagger_seconds": 2
+  }
+ },
+ "cost": {
+  "mode": "agent-session",
+  "rows": [
+   {
+    "role": "planning",
+    "run_id": "RUN-7da845be152d",
+    "status": "complete",
+    "steps": 1,
+    "tokens_in": 2143,
+    "tokens_out": 142,
+    "seconds": 0.506,
+    "max_seconds": 3600.0,
+    "model": "agent-session (estimated tokens)"
+   },
+   {
+    "role": "investigator_1",
+    "run_id": "RUN-ab0a17eb3770",
+    "status": "complete",
+    "steps": 8,
+    "tokens_in": 36822,
+    "tokens_out": 1068,
+    "seconds": 4.741,
+    "max_seconds": 3600,
+    "model": "agent-session (estimated tokens)"
+   },
+   {
+    "role": "investigator_2",
+    "run_id": "RUN-cdd87f0cebdb",
+    "status": "blocked",
+    "steps": 6,
+    "tokens_in": 22860,
+    "tokens_out": 830,
+    "seconds": 3.856,
+    "max_seconds": 3600,
+    "model": "agent-session (estimated tokens)"
+   },
+   {
+    "role": "investigator_3",
+    "run_id": "RUN-ef8ca5d17e94",
+    "status": "complete",
+    "steps": 4,
+    "tokens_in": 11183,
+    "tokens_out": 505,
+    "seconds": 2.039,
+    "max_seconds": 3600,
+    "model": "agent-session (estimated tokens)"
+   },
+   {
+    "role": "investigator_4",
+    "run_id": "RUN-71e68ef2d98d",
+    "status": "complete",
+    "steps": 5,
+    "tokens_in": 13895,
+    "tokens_out": 676,
+    "seconds": 2.541,
+    "max_seconds": 3600,
+    "model": "agent-session (estimated tokens)"
+   },
+   {
+    "role": "plan_change_enablement_1",
+    "run_id": "RUN-2fd2e79ad837",
+    "status": "complete",
+    "steps": 4,
+    "tokens_in": 30933,
+    "tokens_out": 1298,
+    "seconds": 2.549,
+    "max_seconds": 3600.0,
+    "model": "agent-session (estimated tokens)"
+   },
+   {
+    "role": "plan_change_enablement_2",
+    "run_id": "RUN-1ddbfffdea0c",
+    "status": "complete",
+    "steps": 4,
+    "tokens_in": 31278,
+    "tokens_out": 1253,
+    "seconds": 2.532,
+    "max_seconds": 3600.0,
+    "model": "agent-session (estimated tokens)"
+   },
+   {
+    "role": "plan_reviewer_1",
+    "run_id": "RUN-d82ff77bb6f4",
+    "status": "complete",
+    "steps": 1,
+    "tokens_in": 7724,
+    "tokens_out": 141,
+    "seconds": 0.511,
+    "max_seconds": 3600.0,
+    "model": "agent-session (estimated tokens)"
+   },
+   {
+    "role": "pack_chief_of_staff_steer_1",
+    "run_id": "RUN-fb4a158ef263",
+    "status": "complete",
+    "steps": 1,
+    "tokens_in": 619,
+    "tokens_out": 34,
+    "seconds": 0.503,
+    "max_seconds": 3600.0,
+    "model": "agent-session (estimated tokens)"
+   },
+   {
+    "role": "pack_reviewer_1",
+    "run_id": "RUN-4ff7cc98c7ac",
+    "status": "complete",
+    "steps": 1,
+    "tokens_in": 12774,
+    "tokens_out": 23,
+    "seconds": 0.513,
+    "max_seconds": 3600.0,
+    "model": "agent-session (estimated tokens)"
+   }
+  ],
+  "totals": {
+   "tokens_in": 170231,
+   "tokens_out": 5970,
+   "tokens": 176201,
+   "run_seconds": 20.291,
+   "wall_seconds": 20.579,
+   "tokens_per_pack": 800000,
+   "share_used_percent": 22.0,
+   "runs_launched": 10,
+   "retries": 0,
+   "max_at_once_observed": 3
+  },
+  "agent_session": true
+ },
+ "approver": "Programme Lead",
+ "frozen_fingerprint": "2e83c51f80608d878b44abf8e2c8a85755cfb0c123a2753ac477665333203aa3",
+ "frozen_file": "outputs/steering/SP-0001.md"
+}

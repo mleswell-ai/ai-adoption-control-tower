@@ -1,0 +1,29 @@
+AGENT-SESSION CHECK - not a live run; token counts are estimates
+PACK-V2 RUN RUN-703e843e7a92 - agent-session - synthetic data
+Status: submitted
+Planning call: complete; runs planned 4, choices dropped 0
+  Investigator slot 1 M1 Finance: complete
+  Investigator slot 2 M3 Finance: complete
+  Investigator slot 3 M4 UC-004: complete
+  Investigator slot 4 M5 UC-004: complete
+Plan stage (Change and Enablement): check_failed
+Steer call pack_chief_of_staff_steer_1: complete; kept
+Pack review: pass (passed)
+Pack built: yes; 1045 words; provenance 68 figures checked, 0 unmatched
+Submitted SP-0001 as A5 APR-0001 to Programme Lead (Programme lead). Nothing has been shared or approved.
+See it: python tower.py show APR-0001
+
+Estimated tokens (characters / 4) and sub-agent answer times - an agent-session check, not API usage or model latency
+role                               run              status         steps        in      out     secs   max s
+planning                           RUN-4278c75e3364 complete           1     2,143      137   22.515  3600.0
+investigator_1                     RUN-c30fca7827c2 complete           6    22,354      721  192.187    3600
+investigator_2                     RUN-e75884443d57 complete           5    18,060      477  159.313    3600
+investigator_3                     RUN-54f06179e886 complete           5    14,838      445  158.828    3600
+investigator_4                     RUN-e7dfe765f4fb complete           3     8,055      491   49.641    3600
+plan_change_enablement_1           RUN-700c27b16766 complete           4    30,984    1,301    88.75  3600.0
+plan_change_enablement_2           RUN-1cc6db91a20f complete           4    31,757    1,315   92.797  3600.0
+pack_chief_of_staff_steer_1        RUN-6085405247f6 complete           1       600       33   32.563  3600.0
+pack_reviewer_1                    RUN-8fcb72fac596 complete           1    12,558       23   56.562  3600.0
+Total tokens 146,292 (in 141,349, out 4,943); limit per pack 800,000, 18.3% used
+Run seconds 853.156; wall clock 511.907; runs launched 9; retries 0; most at once 3
+Money: not shown: no confirmed price in data/config_v2.json

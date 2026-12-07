@@ -1,0 +1,19 @@
+{
+  "org": "org_106",
+  "menu_id": "M1",
+  "function": "Finance",
+  "mode": "agent-session check (Haiku sub-agent), not a live run",
+  "status": "blocked",
+  "problems": [
+    "hypothesis 3: factor 'capability or confidence or ability' is not on the fixed list",
+    "hypothesis 4: the statement states a cause as fact ('because')"
+  ],
+  "run_id": "RUN-da977e79ff0b",
+  "steps": 5,
+  "tokens_in": 18644,
+  "tokens_out": 787,
+  "stop": "end_turn",
+  "error": "",
+  "facts": 47,
+  "hypotheses": null
+}

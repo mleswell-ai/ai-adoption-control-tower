@@ -1,0 +1,80 @@
+{
+  "org": "org_114",
+  "week": 26,
+  "mode": "agent-session check (Haiku sub-agents), not a live run",
+  "load": "28 of 28 files PASS",
+  "route": "ROUTE: Route R1 steering_pack: Chief of Staff > Chief of Staff > Investigator > Chief of Staff > Change and Enablement > Reviewer > Chief of Staff",
+  "pack_exit": 0,
+  "pack_console": "AGENT-SESSION CHECK - not a live run; token counts are estimates\nPACK-V2 RUN RUN-32b03c54e626 - agent-session - synthetic data\nStatus: submitted\nPlanning call: complete; runs planned 4, choices dropped 0\n  Investigator slot 1 M1 Finance: complete\n  Investigator slot 2 M3 Finance: blocked\n  Investigator slot 3 M4 UC-004: complete\n  Investigator slot 4 M5 UC-004: complete\nPlan stage (Change and Enablement): passed\nSteer call pack_chief_of_staff_steer_1: complete; kept\nPack review: pass (passed)\nPack built: yes; 1035 words; provenance 74 figures checked, 0 unmatched\nSubmitted SP-0001 as A5 APR-0002 to Programme Lead (Programme lead). Nothing has been shared or approved.\nSee it: python tower.py show APR-0002\n\nEstimated tokens (characters / 4) and sub-agent answer times - an agent-session check, not API usage or model latency\nrole                               run              status         steps        in      out     secs   max s\nplanning                           RUN-3f6a5a20f43a complete           1     2,227      141   22.532  3600.0\ninvestigator_1                     RUN-f07869e42cbf complete           8    33,807      843  265.125    3600\ninvestigator_2                     RUN-37acfa4c8672 blocked            7    27,689      529  206.594    3600\ninvestigator_3                     RUN-54d4410337d4 complete           2     4,986      351  109.204    3600\ninvestigator_4                     RUN-4ae5b3b2c732 complete           6    18,389      452  109.297    3600\nplan_change_enablement_1           RUN-807c2dd45157 complete           4    30,972    1,300   80.937  3600.0\nplan_reviewer_1                    RUN-1919b96445c6 complete           1     7,797       23   44.579  3600.0\npack_chief_of_staff_steer_1        RUN-c3e0ee4b949f complete           1       617       27   22.546  3600.0\npack_reviewer_1                    RUN-4edc4fe5a725 complete           1    11,133      229   54.625  3600.0\nTotal tokens 141,512 (in 137,617, out 3,895); limit per pack 800,000, 17.7% used\nRun seconds 915.439; wall clock 501.781; runs launched 9; retries 0; most at once 3\nMoney: not shown: no confirmed price in data/config_v2.json\n",
+  "run_id": "RUN-32b03c54e626",
+  "checker_exit": 1,
+  "checker": "13 of 14 checks pass",
+  "checker_fails": [
+    "  FAIL  V12 fixed files unchanged (changed: ['data/staff.csv', 'data/usage_weekly.csv', 'data/pulse_monthly.csv', 'data/capability_results.csv', 'data/use_case_backlog.csv', 'data/use_case_register.csv', 'data/conditions.csv', 'data/benefits_log.csv'])",
+    "RESULT: FAIL"
+  ],
+  "cost": "Estimated tokens (characters / 4) and sub-agent answer times - an agent-session check, not API usage or model latency\nrole                               run              status         steps        in      out     secs   max s\nplanning                           RUN-3f6a5a20f43a complete           1     2,227      141   22.532  3600.0\ninvestigator_1                     RUN-f07869e42cbf complete           8    33,807      843  265.125    3600\ninvestigator_2                     RUN-37acfa4c8672 blocked            7    27,689      529  206.594    3600\ninvestigator_3                     RUN-54d4410337d4 complete           2     4,986      351  109.204    3600\ninvestigator_4                     RUN-4ae5b3b2c732 complete           6    18,389      452  109.297    3600\nplan_change_enablement_1           RUN-807c2dd45157 complete           4    30,972    1,300   80.937  3600.0\nplan_reviewer_1                    RUN-1919b96445c6 complete           1     7,797       23   44.579  3600.0\npack_chief_of_staff_steer_1        RUN-c3e0ee4b949f complete           1       617       27   22.546  3600.0\npack_reviewer_1                    RUN-4edc4fe5a725 complete           1    11,133      229   54.625  3600.0\nTotal tokens 141,512 (in 137,617, out 3,895); limit per pack 800,000, 17.7% used\nRun seconds 915.439; wall clock 501.781; runs launched 9; retries 0; most at once 3\nMoney: not shown: no confirmed price in data/config_v2.json\n",
+  "pack_status": "submitted",
+  "outcomes": [
+    {
+      "menu_id": "M1",
+      "slots": {
+        "function": "Finance"
+      },
+      "status": "complete",
+      "usable": true
+    },
+    {
+      "menu_id": "M3",
+      "slots": {
+        "function": "Finance"
+      },
+      "status": "blocked",
+      "usable": false
+    },
+    {
+      "menu_id": "M4",
+      "slots": {
+        "use_case": "UC-004"
+      },
+      "status": "complete",
+      "usable": true
+    },
+    {
+      "menu_id": "M5",
+      "slots": {
+        "use_case": "UC-004"
+      },
+      "status": "complete",
+      "usable": true
+    }
+  ],
+  "review": {
+    "status": "passed",
+    "verdicts": [
+      "pass"
+    ],
+    "rounds": 1
+  },
+  "plan_status": "passed",
+  "plan_verdicts": [
+    "pass"
+  ],
+  "figures_checked": 74,
+  "pack_problems": [],
+  "role_runs": 9,
+  "steps": 31,
+  "est_tokens": 141512,
+  "run_statuses": {
+    "planning": "complete",
+    "investigator_1": "complete",
+    "investigator_2": "blocked",
+    "investigator_3": "complete",
+    "investigator_4": "complete",
+    "plan_change_enablement_1": "complete",
+    "plan_reviewer_1": "complete",
+    "pack_chief_of_staff_steer_1": "complete",
+    "pack_reviewer_1": "complete"
+  },
+  "decisions_raised": 3
+}

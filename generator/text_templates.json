@@ -1,0 +1,777 @@
+{
+  "version": "1.0",
+  "notes": "Template bank for the seeded synthetic-data generator. Fictional Services only; no personal, client or company names. UK English, no em or en dashes. Placeholders: {app}, {task}, {period}, {weekday} in comment, ticket and champion_note templates; {ref}, {function}, {app} in event_summary. Each comment, ticket and champion note template is written to fit exactly one codebook code. Judgement calls: non-Copilot IT requests and off-topic remarks are coded no_theme; not_relevant, other and no_theme champion notes map to the pick-list value 'Quiet week' because the pick list has no closer value. Instruction-like text is deliberately absent and is planted separately by hand.",
+  "slots": {
+    "app": [
+      "Word",
+      "Excel",
+      "Outlook",
+      "Teams",
+      "PowerPoint",
+      "Copilot Chat"
+    ],
+    "task": [
+      "meeting notes",
+      "first drafts of emails",
+      "variance commentary",
+      "file reviews",
+      "board papers",
+      "client briefing notes",
+      "engagement letters",
+      "summarising long email threads",
+      "research summaries",
+      "proposal drafts",
+      "tax memos",
+      "contract summaries",
+      "audit planning documents",
+      "policy drafts",
+      "job descriptions",
+      "slide decks",
+      "spreadsheet formulas",
+      "data cleansing",
+      "action logs",
+      "status reports",
+      "risk registers",
+      "tender responses",
+      "minutes",
+      "internal newsletters",
+      "catching up after leave"
+    ],
+    "period": [
+      "this week",
+      "last week",
+      "last month",
+      "since the update",
+      "this month",
+      "recently",
+      "over the last fortnight",
+      "since the summer",
+      "today",
+      "yesterday"
+    ],
+    "weekday": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ]
+  },
+  "comment": {
+    "access_licence": [
+      "Still no licence.",
+      "can't get into {app}",
+      "Licence disappeared {period}.",
+      "Waiting on access, again",
+      "I was told I'd have a licence by now but {app} still shows the old version without Copilot.",
+      "Half my team have access and half don't, which makes sharing tips with each other a bit pointless.",
+      "Keeps asking me to sign in every time I open {app}, then says I'm not licensed.",
+      "Requested access weeks ago and heard nothing back from anyone",
+      "my licence got removed when I moved teams and nobody can tell me how to get it back",
+      "Copilot button is greyed out in {app}. Colleagues have it, I don't.",
+      "Can't open our shared folders through Copilot Chat, it says I don't have permission even though I can open them normally.",
+      "Would love to try it, genuinely. Problem is I've raised two requests for a licence and both were closed without anything happening. Feels like the rollout skipped some of us.",
+      "I had access in June, used it daily, and then {period} it just vanished. The service desk said licences were being reassigned but nobody told me mine was one of them. Bit annoying when you've built it into how you work.",
+      "Contractors on our team still can't get in at all. We end up doing {task} the old way for them, which rather defeats the point of having it.",
+      "Sign-in loop on the laptop, works fine on my phone. Go figure.",
+      "Permissions error whenever I ask it about our team site.",
+      "I keep being told to try Copilot for {task}, which I'd happily do, but I still don't have a licence. My manager thinks I do, the portal says the request is complete, and {app} says otherwise. Can someone actually check the account rather than closing the ticket?",
+      "Access has been patchy since I came back from leave. Some days the Copilot button appears in {app}, other days it's gone and I get a message saying my organisation hasn't enabled it for me. Nobody seems able to explain why it comes and goes."
+    ],
+    "tool_fault": [
+      "Keeps timing out.",
+      "{app} Copilot crashes constantly",
+      "Painfully slow {period}.",
+      "Just spins and spins",
+      "When I ask it to summarise a long thread in Outlook it gets halfway and then shows 'something went wrong'.",
+      "The summarise button in {app} has done nothing at all since the update.",
+      "Takes over a minute to respond on a {weekday} morning, then gives up entirely.",
+      "Error message every single time I try to attach a file to Copilot Chat.",
+      "Teams recap didn't generate for three of my meetings {period}, no idea why.",
+      "the excel bit just freezes the whole workbook if the sheet is big",
+      "Works for short documents but anything over a few pages and it falls over.",
+      "Tried to use it for {task} on {weekday} and it threw an error four times in a row. Restarted, cleared the cache, same thing. Gave up and did it by hand.",
+      "PowerPoint Copilot is supposed to build slides from a Word document. Mine produces a blank deck with a title and nothing else. I've reported it but it's still happening {period}.",
+      "Lovely idea, shame it falls over about half the time. You can't even tell whether it's the tool or the network that's broken.",
+      "Laggy and keeps dropping out",
+      "Copilot pane won't load in {app}, just a grey box.",
+      "The recap feature in Teams worked well for the first few weeks. {period} it either fails to generate at all or produces a recap for the wrong meeting. I've reported it twice and been told it's a known issue, but there's been no update since.",
+      "Copilot in {app} becomes unusable after lunch most days. Responses take ages, the pane freezes, and occasionally the whole application closes without saving. I've lost work twice now, so I've stopped using it for anything longer than a paragraph."
+    ],
+    "dont_know_how": [
+      "Need training please.",
+      "Not sure where to start",
+      "Any examples for {task}?",
+      "how do I actually use it",
+      "Would be helpful to see someone in my area use it for real work rather than a generic demo.",
+      "I never know what to type into it, a cheat sheet of prompts would really help.",
+      "Missed the launch session. Is there a recording anywhere?",
+      "Could we get a short session on using it in {app}? Most of us are guessing.",
+      "Is there a way to make it use our templates? No idea how to set that up.",
+      "honestly a bit lost with it",
+      "Would love a drop-in where we can bring our own {task} and be shown how.",
+      "I've watched the videos but they're aimed at sales teams. I'd like to see how it works for {task} in a firm like ours. Even a one-page guide would do.",
+      "I think I'm probably using it wrong. I type a question, get an answer, and that's it. People keep talking about prompting and grounding and I've no idea what that means in practice. Happy to learn if someone shows me.",
+      "Who do we ask for help? Didn't know there were champions.",
+      "Is there a guide for {app}?",
+      "Not confident with it yet, would welcome some one-to-one help.",
+      "Everyone keeps saying it's great for {task} but nobody has shown us how. The e-learning covers where the buttons are, not how to get something useful out of it for our sort of work. A worked example from someone in our area would help enormously.",
+      "I'd like to use it more but I don't really understand what it can see and what it can't. Does it read my whole mailbox, just the open email, or the team site too? Knowing that would help me ask it better questions."
+    ],
+    "not_relevant": [
+      "Not relevant to my role.",
+      "Doesn't fit what I do",
+      "My work is mostly face to face, so not much use.",
+      "Most of my day is on calls and client visits. Not sure where it would fit.",
+      "We work mainly in specialist software that Copilot can't see, so there's not much for it to do.",
+      "It's fine for people who write a lot of emails. That's not my job.",
+      "My team's work is mostly judgement and conversations, not documents.",
+      "Can't think of a single task in my week it would help with.",
+      "meh. not for my kind of work",
+      "Useful for the office side maybe, not for the technical work we do.",
+      "Honestly I've tried to find a use for it. The parts of my job that take time are reviewing physical records and talking to people, and it can't help with either. I'm not against it, it just isn't built for what I do.",
+      "Our function runs on a case system outside Microsoft 365, so Copilot never sees the work. The examples we were given were all about drafting marketing emails, which isn't us at all.",
+      "Seems designed for a different kind of job.",
+      "Nothing in my workload it can touch",
+      "Doesn't apply to me.",
+      "I mostly work with numbers in a specialist package. {app} isn't where my work happens, so the Copilot features don't really come into it.",
+      "Most of what I do is checking physical evidence, speaking to clients and making judgement calls on site. There isn't much drafting or summarising in my week, so Copilot doesn't really have a place. Happy for others to use it, it's just not for my role.",
+      "The examples in the launch material were all about emails and slide decks. My job is almost entirely in a specialist system and on the phone, so I've opened Copilot maybe twice. I can't see it changing that, to be honest."
+    ],
+    "output_quality_trust": [
+      "Output is often wrong.",
+      "Too generic to use",
+      "Made up a reference.",
+      "Can't trust the numbers",
+      "The summaries miss the one point that actually matters, so I end up reading the whole thing anyway.",
+      "It invented a section heading that wasn't in the source document. How do I trust it after that?",
+      "Drafts read like they were written for a different firm entirely, very bland.",
+      "By the time I've checked everything it produced for {task}, I could have done it myself.",
+      "Asked it to total a column in {app} and the figure was off. Small error, but in our work that matters.",
+      "the meeting recaps keep assigning actions to the wrong people",
+      "Confident and wrong is a bad combination.",
+      "I've stopped using it for {task}. Twice it gave me a summary that contradicted the source, stated with total confidence. For anything going to a client the checking burden is just too high.",
+      "It's decent for a rough outline. Anything factual, though, I have to verify line by line, and it occasionally cites documents that don't exist. Until that improves I'll keep it well away from anything that matters.",
+      "Quality varies wildly from one day to the next.",
+      "Generic waffle, mostly.",
+      "Nice formatting, shaky facts.",
+      "Asked it to summarise a set of board papers and it got the overall gist but misstated two of the decisions. If I hadn't been at the meeting I wouldn't have known. That's the problem really, it sounds right even when it isn't, so everything needs checking.",
+      "The drafts for {task} look polished but they're full of generic phrases that could apply to any firm. By the time I've rewritten it to say something specific and accurate I've saved very little, so I've gone back to writing from scratch."
+    ],
+    "job_worry": [
+      "What happens to junior roles?",
+      "Worried about my job",
+      "Is this the start of cuts?",
+      "if it does {task} who needs trainees",
+      "If it writes the first drafts, how do new starters learn the basics we all learned by doing them?",
+      "People in support roles are quietly asking whether they'll still be needed in a couple of years.",
+      "Feels like we're being asked to train our own replacement.",
+      "My whole skill set is the stuff it's getting good at. Not a comfortable feeling.",
+      "Nobody has said what this means for headcount, which makes everyone assume the worst.",
+      "Will the graduate intake shrink because of this?",
+      "Wondering whether experience will count for much once anyone can produce this in seconds.",
+      "I'm not against the tool. I just want someone senior to say plainly whether roles like mine are safe. The silence on that is doing more damage than the technology.",
+      "There's a lot of talk about time saved. Time saved by whom, and what happens to the people whose time it was? Admin teams in particular are anxious and nobody has addressed it.",
+      "Is the plan fewer people? Be honest.",
+      "Spent years getting good at {task}. Now a button does a passable version. Where does that leave me?",
+      "kind of scary for the paralegal side of things",
+      "Nobody has said anything about jobs, which is exactly why people are worried. If Copilot really does save the time being claimed, the obvious question is what happens to the people doing that work now. A straight answer would go a long way.",
+      "I came into the profession doing the kind of groundwork this tool now does in seconds. I'm genuinely unsure how the next generation will build the same judgement, or whether the firm will still hire as many of them. It's a bit unsettling."
+    ],
+    "pressure_workload": [
+      "No time to learn it.",
+      "Too busy to experiment",
+      "Feels forced on us.",
+      "Another thing on the pile",
+      "We're told to use it but nobody has taken anything else off our plates to make time for learning.",
+      "Busy season is not the moment to be learning a new tool.",
+      "Feels like usage is being monitored and we'll be marked down for not using it enough.",
+      "Being asked to log every time I use it is more work than the task it saved.",
+      "Chargeable hours targets haven't changed, so when exactly are we meant to practise?",
+      "constant emails telling us to use copilot. got it. thanks.",
+      "Mandatory e-learning modules on top of a full diary. Not ideal.",
+      "There's real pressure from above to show adoption numbers. I'd happily use it more if I had an hour a week protected to learn it properly, but with current deadlines that's fantasy.",
+      "Every team meeting now has an item asking who's used Copilot. It's starting to feel like a test rather than a tool. People are opening it just to tick the box, which tells you nothing about whether it helps.",
+      "Please stop adding targets for it.",
+      "Learning it in my lunch break isn't sustainable.",
+      "Year end is brutal enough without this.",
+      "We were promised time to learn Copilot properly and that hasn't happened. Deadlines are the same, chargeable targets are the same, and now there's a weekly reminder to report how much we've used it. It feels like one more thing to fit around the actual job.",
+      "I'd like to get better at it, but the only time I have is evenings, and I'm not giving those up for this. If the firm wants us using it, someone needs to protect an hour or two a month rather than adding it on top of everything else."
+    ],
+    "policy_unclear": [
+      "What are we allowed to use it for?",
+      "Can I put client data in?",
+      "Policy is clear as mud",
+      "Unsure what's allowed.",
+      "Several of our clients have contract terms banning AI on their work. How do we know which ones?",
+      "Is it OK to use Copilot on documents marked confidential, or not? I've had two different answers.",
+      "The acceptable use guidance doesn't mention Teams recordings at all.",
+      "Do we need to tell clients when Copilot helped with a deliverable?",
+      "One client said no AI on their engagement, so we can't use it for any of their files.",
+      "not clear if we can use it for {task} or if that counts as client work",
+      "Is it OK to paste extracts from client documents into Copilot Chat?",
+      "The policy says 'use with care', which isn't actually guidance. I want to know whether I can use it on a live engagement file, and if not, who decides. At the moment everyone is interpreting it differently.",
+      "I'd use it far more if I knew where the line was. Our client terms vary, some explicitly restrict automated tools, and there's no list telling us which. So I avoid it entirely on client work to be safe.",
+      "Who signs off if we want to use it on a regulated matter?",
+      "Rules keep changing, hard to keep up.",
+      "Can we record meetings with clients for the recap? Nobody seems to know.",
+      "Our function handles a lot of personal data and I genuinely don't know whether Copilot is allowed anywhere near it. The policy talks about 'appropriate use' but gives no examples. Until someone tells us clearly, most of the team are just avoiding it on casework.",
+      "I asked about using Copilot on a client file and got three different answers from three different people. One said fine, one said only with client consent, one said never. I'd use it far more if there was one clear rule we all followed."
+    ],
+    "saves_time_positive": [
+      "Love it.",
+      "Massive time saver",
+      "Really useful for {task}.",
+      "game changer for {task}",
+      "Meeting recaps in Teams mean I can actually listen instead of frantically typing notes.",
+      "Saved me most of a morning on {task} {period}. Very pleased.",
+      "Drafting in {app} is so much quicker now, it gets me past the blank page.",
+      "Use it every day for {task}, wouldn't want to go back.",
+      "Catching up after leave was so much easier with the Outlook summaries.",
+      "Honestly better than I expected.",
+      "it's brilliant for tidying up my rough notes into something readable",
+      "I was sceptical at first but it has genuinely changed how I start the day. I ask it to pull together what I missed overnight and I'm up to speed in ten minutes instead of an hour.",
+      "Used it for {task} on {weekday} and cut the time roughly in half. Still checked everything, but the structure was there from the start. Would recommend it to anyone who hasn't tried it yet.",
+      "Excel formula help alone is worth it.",
+      "Quietly impressed.",
+      "Our team has started sharing prompts that work and it's making a real difference to how quickly we turn round {task}.",
+      "Used Copilot to pull together a first draft of {task} from my notes and a couple of old documents. It wasn't perfect but it gave me a solid structure in a few minutes, and I spent my time improving it rather than starting from nothing. Really pleased.",
+      "The Outlook summaries have made a real difference to my week. I used to spend the first hour of every {weekday} wading through threads, now I read a short summary and decide what needs me. It's one of the few changes that's genuinely made work easier."
+    ],
+    "other": [
+      "Would like it on our phones too.",
+      "Can it work in Welsh?",
+      "What does this cost the firm?",
+      "Worried about the environmental cost of all this computing.",
+      "Would be good to hear how other firms in our sector are getting on with it.",
+      "Does it work with screen readers? Accessibility hasn't been mentioned anywhere.",
+      "Is the firm going to build its own agents at some point?",
+      "The name Copilot is confusing, there seem to be several different versions of it.",
+      "Would like to know how the pilot results were actually measured.",
+      "Interested in whether there'll be something similar offered to our clients too.",
+      "the survey is too long",
+      "This survey keeps asking the same questions every month. It might be more useful to ask what we'd change about the rollout, rather than how we feel. Also the rating scale is confusing.",
+      "I'm curious about the wider strategy. Is Copilot the end point, or are we going to see other AI tools brought in for specific functions? Some direction on the bigger picture would be appreciated.",
+      "Would like a feedback button that goes somewhere real.",
+      "Prefer the old ribbon layout.",
+      "Is there a roadmap for which features arrive next?",
+      "I'd be interested to know how the firm is measuring whether Copilot is worth it. Is it time saved, quality, staff feedback, or something else? It would help to see the results shared back with us at some point, even if they're mixed.",
+      "Has anyone looked at how Copilot works for colleagues who use assistive technology? I've heard mixed things about screen readers and the Copilot pane, and accessibility doesn't seem to have come up in any of the rollout communications so far."
+    ],
+    "no_theme": [
+      "n/a",
+      "-",
+      "nothing to add",
+      "no comment",
+      "None",
+      "ok",
+      ".",
+      "nope",
+      "N/A",
+      "see previous answer",
+      "Coffee machine on the 3rd floor is broken again",
+      "Car park barrier still not fixed",
+      "Can we have the Christmas party on a Friday this year",
+      "test",
+      "Happy Friday",
+      "no further comments",
+      "?"
+    ]
+  },
+  "ticket": {
+    "access_licence": [
+      "No Copilot licence assigned. Please assign.",
+      "Copilot icon missing in {app}.",
+      "Licence removed after team move, please reinstate.",
+      "Cannot sign in to Copilot Chat. Error says account not licensed. Have restarted laptop and signed out and back in. Colleagues in the same team have access.",
+      "Requested Copilot licence via the portal on {weekday}. Request shows closed but no licence assigned. Please check.",
+      "Copilot button greyed out in {app}. Other Office apps updated. Tried Quick Repair from Settings, no change.",
+      "Access denied when Copilot tries to read the team SharePoint site. I can open the site directly without any problem.",
+      "New starter, no Copilot access",
+      "Sign-in loop on Copilot in Outlook desktop. Web version works. Cleared saved credentials in Credential Manager, issue persists.",
+      "Licence shows as assigned on my account page but {app} says 'Copilot is not available for your account'. Waited 48 hours as the guide advises. Still not working. Please investigate.",
+      "Need Copilot access for a temporary team member joining {period}.",
+      "Copilot disappeared from all apps {period}"
+    ],
+    "tool_fault": [
+      "Copilot not responding in {app}.",
+      "Teams meeting recap not generated.",
+      "Error 'Something went wrong' when summarising emails.",
+      "Copilot in Excel freezes workbook. Steps: open file, select table, ask Copilot to analyse. Excel stops responding and has to be closed in Task Manager. File is about 40k rows.",
+      "Very slow responses, over a minute each, since {weekday}.",
+      "Uploading an attachment to Copilot Chat fails with a generic error. Tried PDF and Word files, both fail. Tried Edge and Chrome, same result.",
+      "PowerPoint 'create from file' produces blank slides. Source document is a standard Word report. Reproducible every time.",
+      "Copilot pane won't load, grey box only",
+      "Summarise button does nothing in {app} after the latest update. Reinstalled Office, rebooted, still nothing. Screenshot attached.",
+      "Responses cut off halfway through a sentence when drafting in Word.",
+      "copilot keeps crashing outlook",
+      "Intermittent timeouts on Copilot Chat, mostly mornings. Network otherwise fine. Tested on VPN and off, happens on both."
+    ],
+    "dont_know_how": [
+      "How do I use Copilot in {app}?",
+      "Request for training on Copilot.",
+      "How do I get Copilot to use our document templates?",
+      "Where can I find the recording of the launch session?",
+      "Is there a guide to writing prompts for {task}?",
+      "How do I turn on meeting recap for a Teams meeting I'm organising?",
+      "Want to use Copilot to compare two versions of a contract. Not sure where to start or whether it can do this. Can someone advise?",
+      "Team would like a short session on Copilot in {app}, around 30 minutes, any day except {weekday}.",
+      "how to reference a file in copilot chat",
+      "Can't find where Copilot lives in Excel. Is it a button, a tab or something else? Have looked through the ribbon.",
+      "Who are the Copilot champions for our area and how do I contact them?"
+    ],
+    "output_quality_trust": [
+      "Copilot summary incorrect.",
+      "Copilot gave wrong total in Excel.",
+      "Meeting recap assigned actions to the wrong attendees.",
+      "Copilot Chat cited a document that does not exist in our SharePoint. Asked it to show the source and it linked to an unrelated file. Reporting as requested in the guidance.",
+      "Draft produced in Word included a section not in the source material. Please log as an output issue.",
+      "Summary of email thread omitted the key decision. Example thread available on request.",
+      "Copilot translation contains errors in technical terms.",
+      "Generated formula returns wrong results on test data. Checked manually: Copilot's formula excludes the last row. Raising so it can be logged.",
+      "Copilot keeps giving out-of-date figures from an old version of the file",
+      "Recap says the meeting agreed a deadline. It did not. Concerned others will rely on it.",
+      "output inaccurate, see attached"
+    ],
+    "policy_unclear": [
+      "Can Copilot be used on client files?",
+      "Policy question: confidential documents and Copilot.",
+      "Is it permitted to record client meetings for Copilot recap?",
+      "Client contract restricts use of AI tools. How do we stop Copilot accessing their engagement folder?",
+      "Need clarification on whether Copilot Chat can be used with personal data in HR casework.",
+      "Which clients have opted out of AI use? Is there a list?",
+      "Do we have to disclose Copilot use in deliverables? Asking for an engagement starting {period}.",
+      "Policy says 'use with care'. Please advise what that means for draft advice to clients.",
+      "Can I use Copilot for {task} on a regulated matter?",
+      "Is web grounding switched on and, if so, is that allowed for client work?",
+      "acceptable use policy, where is the latest version"
+    ],
+    "other": [
+      "Request: Copilot on mobile device.",
+      "Feature request: Copilot in our case management system.",
+      "Does Copilot work with screen reader software?",
+      "Question about Copilot cost centre recharge for our function.",
+      "Please add our team to the Copilot updates mailing list.",
+      "Is there a Welsh language option?",
+      "Request to hide the Copilot pane in my apps. I don't use it and would like it out of the way.",
+      "Can Copilot usage reports be shared with function leads?",
+      "Feedback on the Copilot intranet page: several links are broken.",
+      "Want to suggest a Copilot use case for the ideas board, where do I send it?"
+    ],
+    "no_theme": [
+      "test",
+      "Raised in error, please close.",
+      "Duplicate ticket.",
+      "n/a",
+      "please see email",
+      "Printer on 2nd floor jammed again",
+      "Monitor flickering at hot desk",
+      "Wrong queue, sorry",
+      "-",
+      "Follow up to previous call",
+      "Desk phone not working"
+    ]
+  },
+  "champion_note": {
+    "access_licence": [
+      "A few in the team still waiting on licences.",
+      "Licence issues again {period}.",
+      "Several of the team lost access after the reassignment, chasing the service desk.",
+      "New joiners have no Copilot. Raised it.",
+      "Access problems are the main blocker, people can't try what they can't open.",
+      "Sign-in loops in {app} for some of the team. Tickets raised.",
+      "Still waiting for the contractor licences. Team frustrated.",
+      "Permissions issue on the team site means Copilot can't see our shared files. Logged with IT on {weekday}.",
+      "Usage low because access still isn't sorted for some of us."
+    ],
+    "tool_fault": [
+      "Recaps failing in Teams.",
+      "Lots of complaints about slowness {period}.",
+      "{app} Copilot crashing for some people, tickets logged.",
+      "The update broke the summarise button, team have gone back to doing it manually.",
+      "Timeouts on {weekday} morning knocked confidence.",
+      "Excel freezes on big files, people avoiding it.",
+      "Tool faults are putting people off. Fewer try again after one bad experience.",
+      "File upload errors in Copilot Chat. Reported."
+    ],
+    "dont_know_how": [
+      "Training request for the team.",
+      "People keen but unsure where to start.",
+      "Ran a quick drop-in on {app}, more wanted.",
+      "Several asking for prompt examples for {task}.",
+      "Team want a session tailored to our work, not the generic one.",
+      "Showed a couple of people how to use it for {task}, lots of interest from others.",
+      "Main ask this week: a one-page guide.",
+      "New starters missed the launch training. Need a catch-up."
+    ],
+    "not_relevant": [
+      "Some say it doesn't fit their work.",
+      "Specialist software users see little use for it.",
+      "Mostly client-facing week, little relevance.",
+      "Team struggling to find tasks it helps with.",
+      "Heard 'not for my job' a lot {period}.",
+      "Technical staff feel the examples aren't relevant to them.",
+      "Our core system sits outside 365, so Copilot can't reach most of the work.",
+      "Low use because the role is mostly conversations and judgement calls."
+    ],
+    "output_quality_trust": [
+      "Trust in outputs is low.",
+      "Summaries missing key points, people double checking everything.",
+      "One wrong figure in {app} has put the team off.",
+      "Concern about made-up references.",
+      "Some say checking takes as long as doing it.",
+      "Outputs too generic for client-ready work.",
+      "Recaps assigning actions wrongly. Flagged.",
+      "People happy with drafts but don't trust it on facts."
+    ],
+    "job_worry": [
+      "Questions about job security.",
+      "Juniors asking what this means for their development.",
+      "Support staff anxious about their roles.",
+      "Rumours about cuts doing the rounds.",
+      "Someone asked outright if roles will go. Couldn't answer.",
+      "Worry that skills built over years are being devalued.",
+      "Team would welcome a clear message from leadership on jobs.",
+      "Trainees wondering how they'll learn if it does the groundwork."
+    ],
+    "pressure_workload": [
+      "No time to learn, busy season.",
+      "People feel pushed to show usage.",
+      "Deadlines leave no room for practice.",
+      "Adoption targets causing resentment.",
+      "Team asked for protected learning time.",
+      "Too much comms about Copilot, people switching off.",
+      "Logging usage is seen as extra admin.",
+      "Year end crunch, Copilot not a priority."
+    ],
+    "policy_unclear": [
+      "Policy questions on client data.",
+      "Unclear which clients restrict AI.",
+      "Team unsure if recordings are allowed.",
+      "Conflicting answers on confidential documents.",
+      "People avoiding it on client work until the rules are clearer.",
+      "Asked about disclosure to clients, need guidance.",
+      "Client terms stopping use on a large engagement.",
+      "Request for a simple list of what is and isn't allowed."
+    ],
+    "saves_time_positive": [
+      "Usage going well.",
+      "Good week, lots using {app}.",
+      "Recaps a big hit.",
+      "Team saving time on {task}.",
+      "Prompt sharing has taken off.",
+      "Sceptics coming round after seeing it on {task}.",
+      "Positive feedback on Outlook summaries after leave.",
+      "Steady use, people building it into routines."
+    ],
+    "other": [
+      "Questions about the cost to the firm.",
+      "Interest in whether we'll get custom agents.",
+      "Accessibility questions raised.",
+      "Someone asked about the environmental impact.",
+      "Feedback that the intranet page is out of date.",
+      "Asked about the wider AI roadmap.",
+      "Suggestions for the ideas board passed on.",
+      "Interest in Welsh language support."
+    ],
+    "no_theme": [
+      "Quiet week.",
+      "Nothing to report.",
+      "n/a",
+      "No update.",
+      "Team mostly on leave.",
+      "-",
+      "Nothing new.",
+      "Away this week."
+    ]
+  },
+  "ticket_category_for_code": {
+    "access_licence": "Access or licence",
+    "tool_fault": "Fault",
+    "dont_know_how": "How do I",
+    "output_quality_trust": "Output problem",
+    "policy_unclear": "Policy question",
+    "other": "Other",
+    "no_theme": "Other"
+  },
+  "champion_pick_list": [
+    "Usage going well",
+    "Training request",
+    "Access or licence problem",
+    "Worries in the team",
+    "Policy question",
+    "Tool problem",
+    "Quiet week"
+  ],
+  "pick_for_code": {
+    "access_licence": "Access or licence problem",
+    "tool_fault": "Tool problem",
+    "dont_know_how": "Training request",
+    "not_relevant": "Quiet week",
+    "output_quality_trust": "Worries in the team",
+    "job_worry": "Worries in the team",
+    "pressure_workload": "Worries in the team",
+    "policy_unclear": "Policy question",
+    "saves_time_positive": "Usage going well",
+    "other": "Quiet week",
+    "no_theme": "Quiet week"
+  },
+  "noise": {
+    "typo_pairs": [
+      [
+        "definitely",
+        "definately"
+      ],
+      [
+        "separate",
+        "seperate"
+      ],
+      [
+        "receive",
+        "recieve"
+      ],
+      [
+        "accommodate",
+        "accomodate"
+      ],
+      [
+        "necessary",
+        "neccessary"
+      ],
+      [
+        "occurred",
+        "occured"
+      ],
+      [
+        "colleague",
+        "collegue"
+      ],
+      [
+        "colleagues",
+        "collegues"
+      ],
+      [
+        "beginning",
+        "begining"
+      ],
+      [
+        "environment",
+        "enviroment"
+      ],
+      [
+        "recommend",
+        "reccomend"
+      ],
+      [
+        "tomorrow",
+        "tommorow"
+      ],
+      [
+        "until",
+        "untill"
+      ],
+      [
+        "really",
+        "realy"
+      ],
+      [
+        "business",
+        "buisness"
+      ],
+      [
+        "calendar",
+        "calender"
+      ],
+      [
+        "achieve",
+        "acheive"
+      ],
+      [
+        "believe",
+        "beleive"
+      ],
+      [
+        "licence",
+        "lisence"
+      ],
+      [
+        "immediately",
+        "immediatly"
+      ],
+      [
+        "experience",
+        "experiance"
+      ],
+      [
+        "summarise",
+        "summerise"
+      ],
+      [
+        "which",
+        "wich"
+      ],
+      [
+        "meeting",
+        "meeitng"
+      ]
+    ],
+    "fillers": [
+      "tbh",
+      "fwiw",
+      "to be honest,",
+      "honestly,",
+      "tbf",
+      "in fairness,",
+      "basically",
+      "I mean,",
+      "just saying",
+      "if I'm honest,",
+      "imo",
+      "anyway,"
+    ],
+    "off_topic": [
+      "Coffee machine on the 3rd floor is broken again",
+      "n/a",
+      "nothing to add",
+      "-",
+      "no comment",
+      "Car park barrier still not fixed",
+      "Can we have more plant-based options in the canteen",
+      "The lifts are always slow in the mornings",
+      "Air con on our floor is either arctic or tropical",
+      "Bring back the fruit bowls",
+      "Please fix the meeting room booking screens",
+      "Hot desks are never cleaned",
+      "Cycle storage is full by 8",
+      "Can the Christmas party be on a Friday",
+      "Lockers need replacing",
+      "Too many fire alarm tests",
+      "Kitchen fridge needs a clear out",
+      "Love the new break-out area",
+      "Wi-Fi in the basement meeting rooms is patchy",
+      "nothing",
+      "none",
+      "ok",
+      "N/A",
+      "Happy Friday",
+      "see above"
+    ]
+  },
+  "vendor_clauses": {
+    "training_use": {
+      "no": [
+        "The Supplier shall not use Customer Data, including prompts, inputs and outputs, to train, retrain or improve any machine learning or foundation model.",
+        "Customer Content is processed solely to provide the Services to the Customer and shall not be used for model training or product development purposes.",
+        "The Supplier warrants that no Customer inputs or generated outputs will be incorporated into any training dataset, whether for the Customer's models or those of any third party.",
+        "For the avoidance of doubt, the Supplier does not use data submitted through the Services to train or fine-tune its artificial intelligence models, and has no right to do so under this Agreement."
+      ],
+      "yes": [
+        "The Customer grants the Supplier a non-exclusive, worldwide, royalty-free licence to use Customer Content, including inputs and outputs, to operate, maintain, improve and develop the Services and the Supplier's underlying models.",
+        "The Supplier may use de-identified Customer Data and usage information to train and improve its machine learning models. The Customer may opt out of such use by giving written notice to the Supplier, which shall take effect within thirty (30) days of receipt.",
+        "Inputs submitted to the Services may be reviewed and used by the Supplier and its affiliates for the purposes of service improvement, including the training of artificial intelligence models, unless the Customer has enabled the data exclusion setting in its administrator console.",
+        "The Customer acknowledges that aggregated and anonymised information derived from its use of the Services, which may include prompts and generated content, may be used by the Supplier to enhance the performance and accuracy of its products."
+      ],
+      "not_stated": [
+        "The Supplier shall process Customer Data only in accordance with the Customer's documented instructions and the Data Processing Addendum.",
+        "Each party shall comply with its obligations under applicable data protection legislation, including the UK GDPR and the Data Protection Act 2018.",
+        "The Supplier shall implement appropriate technical and organisational measures to protect Customer Data against unauthorised or unlawful processing and against accidental loss, destruction or damage.",
+        "Customer Data shall remain the property of the Customer and the Supplier shall treat it as Confidential Information."
+      ]
+    },
+    "retention": {
+      "short": [
+        "Inputs and outputs are retained for no longer than thirty (30) days for the purpose of abuse monitoring, after which they are permanently deleted.",
+        "The Supplier shall delete all prompts and generated content within twenty-four (24) hours of the end of each session, save where retention is required by law.",
+        "Customer Data is held only for as long as is necessary to provide the requested output and in any event no longer than fourteen (14) days.",
+        "On termination or expiry of this Agreement, the Supplier shall delete or return all Customer Data within thirty (30) days and certify such deletion in writing on request."
+      ],
+      "long": [
+        "The Supplier may retain Customer Data, including inputs and outputs, for a period of up to twenty-four (24) months for service improvement, security and audit purposes.",
+        "Customer Content shall be retained for as long as reasonably necessary for the Supplier's legitimate business purposes, including the improvement of the Services.",
+        "Logs containing prompts and responses are retained for thirty-six (36) months and may be accessed by authorised Supplier personnel for quality assurance.",
+        "Following termination, the Supplier may continue to hold Customer Data in backup systems for such period as is consistent with its standard retention schedule, which may exceed two (2) years."
+      ]
+    },
+    "processing_location": {
+      "uk_eea": [
+        "All Customer Data shall be stored and processed exclusively within data centres located in the United Kingdom.",
+        "The Supplier shall process Customer Data only within the United Kingdom and the European Economic Area and shall not transfer it elsewhere without the Customer's prior written consent.",
+        "Data at rest and in transit remains within the Supplier's UK region. Support access from outside the UK is not permitted.",
+        "Customer Data shall be hosted in the European Economic Area, with disaster recovery facilities also located within the European Economic Area."
+      ],
+      "outside_uk_eea": [
+        "Customer Data may be processed in any country in which the Supplier or its sub-processors maintain facilities, including the United States.",
+        "The Supplier may transfer Customer Data outside the United Kingdom and the European Economic Area subject to the International Data Transfer Agreement or other lawful transfer mechanism.",
+        "Inference requests may be routed to the Supplier's global infrastructure to optimise availability and performance, and processing location cannot be guaranteed.",
+        "Support and engineering personnel located outside the United Kingdom may access Customer Data where necessary to resolve service incidents."
+      ]
+    },
+    "sub_processors": {
+      "named": [
+        "The Supplier's current sub-processors, their locations and the services they provide are listed in Schedule 3. The Supplier shall give the Customer not less than thirty (30) days' notice of any change.",
+        "The Supplier engages only the sub-processors set out in Annex B, each of which is bound by written obligations no less protective than those in this Agreement.",
+        "A list of authorised sub-processors is published on the Supplier's trust portal and the Customer may object to any new sub-processor on reasonable data protection grounds.",
+        "The Supplier uses a single cloud hosting sub-processor and a single support ticketing sub-processor, both identified in the Data Processing Addendum."
+      ],
+      "unnamed": [
+        "The Supplier may engage sub-processors at its discretion to assist in the provision of the Services.",
+        "The Customer gives general authorisation for the Supplier to appoint third-party service providers as required from time to time.",
+        "The Supplier may use affiliates and third parties to process Customer Data and shall remain responsible for their performance.",
+        "Details of sub-processors are available on request, subject to the Customer entering into a non-disclosure agreement."
+      ]
+    },
+    "boilerplate": [
+      "This Agreement and any dispute or claim arising out of or in connection with it shall be governed by and construed in accordance with the law of England and Wales.",
+      "The courts of England and Wales shall have exclusive jurisdiction to settle any dispute or claim arising out of or in connection with this Agreement.",
+      "The Supplier's total aggregate liability under this Agreement shall not exceed the fees paid by the Customer in the twelve (12) months preceding the event giving rise to the claim.",
+      "Nothing in this Agreement limits or excludes liability for death or personal injury caused by negligence, or for fraud or fraudulent misrepresentation.",
+      "Fees are payable annually in advance and are exclusive of VAT, which shall be added at the prevailing rate.",
+      "Invoices are payable within thirty (30) days of the date of invoice.",
+      "Standard support is available between 09:00 and 17:30 UK time on Business Days, excluding bank holidays in England.",
+      "The Supplier shall use reasonable endeavours to make the Services available 99.5% of the time in each calendar month, excluding scheduled maintenance.",
+      "Either party may terminate this Agreement on ninety (90) days' written notice to the other party.",
+      "Either party may terminate this Agreement with immediate effect if the other party commits a material breach which is not remedied within thirty (30) days of written notice.",
+      "Neither party shall be in breach of this Agreement nor liable for delay in performing its obligations if such delay results from events beyond its reasonable control.",
+      "This Agreement constitutes the entire agreement between the parties and supersedes all previous agreements, promises and understandings between them relating to its subject matter.",
+      "No variation of this Agreement shall be effective unless it is in writing and signed by the authorised representatives of both parties."
+    ]
+  },
+  "event_summary": {
+    "new_idea": [
+      "{ref}: {function} proposes using Copilot in {app} to produce first drafts of routine client updates for human review.",
+      "{ref}: New idea from {function} to summarise weekly status reports in {app} before team meetings.",
+      "{ref}: {function} suggests a shared prompt library for {app} to speed up internal briefing notes.",
+      "{ref}: Idea logged by {function}: use {app} to draft first-pass responses to standard internal queries.",
+      "{ref}: {function} wants to trial {app} for tidying meeting actions into a single tracker.",
+      "{ref}: Proposal from {function} to use Copilot in {app} to compare document versions and flag changes for review.",
+      "{ref}: {function} has submitted an idea to use {app} recaps to shorten weekly handovers."
+    ],
+    "near_miss": [
+      "{ref}: In {function}, a draft produced in {app} nearly went out with an unchecked figure. Caught at review.",
+      "{ref}: {function} reports a {app} summary that dropped a key caveat. Spotted before sharing.",
+      "{ref}: Near miss in {function}: confidential file referenced by Copilot in {app} for the wrong audience. No disclosure.",
+      "{ref}: {function} caught a recap in {app} that assigned an action to the wrong team before it was circulated.",
+      "{ref}: A {app} draft in {function} cited a document that does not exist. Removed before issue.",
+      "{ref}: {function} reports client material pasted into {app} against client terms. Stopped and reported the same day.",
+      "{ref}: Near miss in {function}: formula suggested in {app} excluded rows. Found during peer check."
+    ],
+    "vendor_notice": [
+      "{ref}: Vendor has updated its data processing terms for a tool used by {function}. Review needed.",
+      "{ref}: Notice received: vendor adding a new sub-processor relevant to {function}. Objection window open.",
+      "{ref}: Vendor announces a change to data retention periods affecting {app} use in {function}.",
+      "{ref}: Vendor notice: new feature in {app} enabled by default. {function} to confirm whether it fits policy.",
+      "{ref}: Vendor has changed processing location for a service used by {function}. Transfer check required.",
+      "{ref}: Vendor confirms a change to model training terms for a tool trialled by {function}. Legal review requested.",
+      "{ref}: Planned maintenance notice for {app} features used by {function}. Expect reduced availability."
+    ],
+    "condition_update": [
+      "{ref}: Approval condition for {function} updated: human review required before any {app} output leaves the firm.",
+      "{ref}: Condition met by {function}: prompt guidance for {app} published to the team.",
+      "{ref}: {function} condition extended: client consent check now required before using {app} on engagement files.",
+      "{ref}: Condition for {function} closed after training on {app} was completed.",
+      "{ref}: Condition overdue in {function}: output checking log for {app} not yet in place.",
+      "{ref}: Revised condition for {function}: {app} use limited to internal documents until review.",
+      "{ref}: {function} condition varied by approver: monthly sample check of {app} outputs added."
+    ]
+  }
+}

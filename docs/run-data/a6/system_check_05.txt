@@ -1,0 +1,15 @@
+PASS  S01 data files load - 28 of 28 files PASS
+PASS  S02 pack request routes to R1
+PASS  S03 a request to act is refused
+PASS  S04 whole version 2 pack run - re-run from saved answers; pack run RUN-51c2c76337b7
+PASS  S05 T37 run checker, offline replay included - 14 of 14 checks pass
+PASS  S06 cost summary for the run
+PASS  S07 a person other than the named approver is refused
+PASS  S08 named approver approves the pack (A5) - APR-0002 by Programme Lead
+PASS  S09 new idea triaged Red by the rules, then A1, then A2 - Recorded. APR-0004: UC-013 set to Approved by Daniel Osei; Alexis Brennan; review 2027-06-07; 9 condition(s) opened
+PASS  S10 Change and Enablement plan approved (A3 then A4) - Recorded. APR-0005: PLAN-0001 messages Cleared to send (a person sends them outside the system)
+PASS  S11 four-week follow-up check - Result: did not move.
+PASS  S12 Decision Log chain intact and data files still load - 21 log rows; 28 of 28 files PASS
+
+RESULT: PASS - 12 of 12 steps (re-run from saved answers)
+Scratch copy kept: <scratch>

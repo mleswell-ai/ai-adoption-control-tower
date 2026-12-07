@@ -1,0 +1,18 @@
+{
+ "run_id": "RUN-fb4a158ef263",
+ "parent_run_id": "RUN-c07dc1c98d07",
+ "agent": "chief_of_staff_steer",
+ "task": "{\"decisions\": [\"Approve or reject the Finance intervention plan PLAN-0001 (APR-0001, A3)\", \"Complete or escalate C-007 for UC-004 (Contract summariser): Data protection impact assessment completed, 29 days overdue\", \"Complete or escalate C-015 for UC-010 (Client email first drafts): Quarterly sample check of outputs by the owner, 15 days overdue\"], \"feedback\": null, \"headline_facts\": \"Finance is Stalling since week 15 at 34.0% weekly active against a 50% target; Tax is Leading at 61.5%; 3,903 verified net hours, with 412 claimed hours not counted.\", \"not_available\": [{\"menu_id\": \"M3\", \"slots\": {\"function\": \"Finance\"}, \"status\": \"blocked\"}], \"top_finding\": {\"about\": \"Finance\", \"factor\": \"policy or permission unclear\", \"support\": \"supported\"}}",
+ "mode": "live",
+ "model": "claude-sonnet-5-5",
+ "tools": [],
+ "prompt_hash": "818bcfdb7803",
+ "config_version": "2.0-t37",
+ "started_at": "2026-12-06T17:20:42.290175Z",
+ "limits": {
+  "max_steps": 1,
+  "max_seconds": 3600.0,
+  "max_tokens": 20000,
+  "max_output_tokens": 500
+ }
+}

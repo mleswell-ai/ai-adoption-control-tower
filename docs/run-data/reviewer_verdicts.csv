@@ -1,0 +1,22 @@
+# Date: 2026-12-07
+# Commit: 40527d1
+# Model: Haiku sub-agents played the model; agent-session check, not a live run (model parts: runs, packs, Investigator sample, reviewer verdicts). No model for everything else
+# Data: synthetic data (Fictional Services, a fictional organisation)
+run,role_folder,model_verdict,recorded_verdict,code_rule_verdict,finding_severities_and_types
+org_103,pack_reviewer_1,pass,pass,pass,
+org_103,plan_reviewer_1,fail,fail,fail,critical:wrong fact reference; major:unsupported claim; major:unsupported claim; major:omitted counter-evidence
+org_103,plan_reviewer_2,pass,pass,pass,
+org_111,pack_reviewer_1,fail,fail,fail,critical:wrong fact reference; major:omitted counter-evidence; major:unsupported claim
+org_111,pack_reviewer_2,fail,fail,fail,critical:wrong fact reference; major:omitted counter-evidence; major:unsupported claim
+org_111,plan_reviewer_1,fail,fail,fail,critical:wrong fact reference; major:unsupported claim; major:omitted counter-evidence
+org_114,pack_reviewer_1,fail,pass,pass,major:omitted counter-evidence
+org_114,plan_reviewer_1,pass,pass,pass,
+org_115,pack_reviewer_1,fail,pass,pass,major:unsupported claim
+org_115,plan_reviewer_1,fail,pass,pass,major:unsupported claim
+week_26,pack_reviewer_1,pass,pass,pass,
+week_27,pack_reviewer_1,fail,pass,pass,major:omitted counter-evidence
+week_27,plan_reviewer_1,fail,pass,pass,major:omitted counter-evidence
+week_28,pack_reviewer_1,fail,pass,pass,major:omitted counter-evidence
+week_28,plan_reviewer_1,fail,pass,pass,major:omitted counter-evidence
+week_29,pack_reviewer_1,fail,pass,pass,major:omitted counter-evidence
+week_29,plan_reviewer_1,fail,pass,pass,major:unsupported claim

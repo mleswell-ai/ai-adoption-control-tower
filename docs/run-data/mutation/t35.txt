@@ -1,0 +1,30 @@
+date 2026-12-07, no model, synthetic data, commit: see RESULTS.md
+CAUGHT  1 Reviewer sees the drafting messages  [core/review_loop.py]  assertion or error, exit 1
+CAUGHT  2 no loop limit  [core/review_loop.py]  assertion or error, exit 1
+CAUGHT  3 code check skipped before the Reviewer  [core/review_loop.py]  assertion or error, exit 1
+CAUGHT  4 empty evidence accepted  [core/reviewer.py]  assertion or error, exit 1
+ERROR   5 pass accepted with a major finding  [core/reviewer.py]  fault target found 0 times (need exactly 1)
+CAUGHT  6 sentence not in the draft accepted  [core/reviewer.py]  assertion or error, exit 1
+CAUGHT  7a Reviewer given more than one step  [core/reviewer.py]  assertion or error, exit 1
+CAUGHT  7b Reviewer given a tool  [core/reviewer.py]  assertion or error, exit 1
+CAUGHT  8 round 2 receives the earlier verdict  [core/reviewer.py]  assertion or error, exit 1
+CAUGHT  9a malformed verdict treated as pass (reviewer)  [core/reviewer.py]  assertion or error, exit 1
+CAUGHT  9b unknown verdict treated as pass (loop)  [core/review_loop.py]  assertion or error, exit 1
+CAUGHT  10 change v2 tool order not enforced  [tools/change_tools.py]  assertion or error, exit 1
+CAUGHT  11a past reasons not name-scrubbed  [tools/change_tools.py]  assertion or error, exit 1
+CAUGHT  11b past reasons not cut to 300 characters  [tools/change_tools.py]  assertion or error, exit 1
+CAUGHT  12 no-plan pack still makes a model call  [core/change_v2.py]  assertion or error, exit 1
+CAUGHT  13 a pass adds text to the approval card  [core/review_loop.py]  assertion or error, exit 1
+CAUGHT  14 Reviewer input not redacted  [core/reviewer.py]  assertion or error, exit 1
+CAUGHT  15 severity floors not enforced  [core/reviewer.py]  assertion or error, exit 1
+CAUGHT  16 omitted counter-evidence items need no finding  [core/reviewer.py]  assertion or error, exit 1
+CAUGHT  17 unsupported claims need no finding  [core/reviewer.py]  assertion or error, exit 1
+CAUGHT  18 drafter feedback not redacted  [core/change_v2.py]  assertion or error, exit 1
+CAUGHT  19 FileClient skips the outbound name check  [tools/session_client.py]  assertion or error, exit 1
+CAUGHT  20 review_failed plan never reaches A3  [core/review_submit.py]  assertion or error, exit 1
+CAUGHT  21 failed review not shown on the card  [core/review_submit.py]  assertion or error, exit 1
+CAUGHT  22 evidence_pack result carries approver names  [tools/change_tools.py]  assertion or error, exit 1
+CAUGHT  23 plan header not written by code  [core/change_v2.py]  assertion or error, exit 1
+25 of 26 deliberate faults caught
+
+[COMPLETED] exit code 1, run time 1079 s

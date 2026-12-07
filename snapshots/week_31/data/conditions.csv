@@ -1,0 +1,21 @@
+condition_id,use_case_id,condition,owner_role,due_date,status,closed_by,closed_date
+C-001,UC-001,Client data stays within the firm's Microsoft 365 tenant,Audit lead,2026-06-13,Done,Helen Marsh,2026-06-10
+C-002,UC-001,Quarterly sample check of outputs by the owner,Audit lead,2027-01-19,Open,,
+C-003,UC-001,Usage guidance published on the intranet,Audit lead,2027-01-09,Open,,
+C-004,UC-002,Quarterly sample check of outputs by the owner,Tax lead,2026-06-11,Done,Daniel Osei,2026-06-02
+C-005,UC-003,Usage guidance published on the intranet,Advisory lead,2026-06-16,Done,Ruth Calloway,2026-06-09
+C-006,UC-004,Staff complete the AI basics module before use,Legal lead,2026-06-14,Done,Imran Haddad,2026-06-13
+C-007,UC-004,Data protection impact assessment completed,Legal lead,2026-10-31,Open,,
+C-008,UC-004,Outputs checked by a qualified reviewer before use,Legal lead,2026-06-14,Done,Imran Haddad,2026-06-11
+C-009,UC-005,Staff complete the AI basics module before use,Finance lead,2026-06-25,Done,Priya Shah,2026-06-23
+C-010,UC-006,Outputs checked by a qualified reviewer before use,People lead,2026-07-01,Done,Gareth Lloyd,2026-06-21
+C-011,UC-007,Client data stays within the firm's Microsoft 365 tenant,Technology lead,2026-06-25,Done,Mei Lin Chow,2026-06-18
+C-012,UC-008,Quarterly sample check of outputs by the owner,Business Development and Marketing lead,2026-06-23,Done,Tom Ashworth,2026-06-22
+C-013,UC-009,Usage guidance published on the intranet,Audit lead,2026-07-09,Done,Helen Marsh,2026-07-01
+C-014,UC-010,Data protection impact assessment completed,Tax lead,2026-06-16,Done,Daniel Osei,2026-06-06
+C-015,UC-010,Quarterly sample check of outputs by the owner,Tax lead,2026-11-14,Open,,
+C-016,UC-010,Outputs checked by a qualified reviewer before use,Tax lead,2026-06-16,Done,Daniel Osei,2026-06-13
+C-017,UC-011,Staff complete the AI basics module before use,Advisory lead,2026-06-17,Done,Ruth Calloway,2026-06-11
+C-018,UC-011,Outputs checked by a qualified reviewer before use,Advisory lead,2027-01-06,Open,,
+C-019,UC-011,Client data stays within the firm's Microsoft 365 tenant,Advisory lead,2027-01-14,Open,,
+C-020,UC-012,Outputs checked by a qualified reviewer before use,Technology lead,2026-07-01,Done,Mei Lin Chow,2026-06-30

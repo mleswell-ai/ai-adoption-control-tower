@@ -1,0 +1,67 @@
+{
+  "org": "org_117",
+  "menu_id": "M1",
+  "function": "Finance",
+  "mode": "agent-session check (Haiku sub-agent), not a live run",
+  "status": "complete",
+  "problems": [],
+  "run_id": "RUN-4aad12e0d3c6",
+  "steps": 7,
+  "tokens_in": 26699,
+  "tokens_out": 816,
+  "stop": "end_turn",
+  "error": "",
+  "facts": 41,
+  "hypotheses": [
+    {
+      "factor": "worry or job security",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Worry about AI and jobs may be part of the Finance picture, with feeling safe to say AI is not working falling over the same months.",
+      "evidence_for": [
+        "F37",
+        "F36"
+      ],
+      "evidence_against": [],
+      "would_settle": "Pulse scores for Finance split by role level over the same months, to see whether the shifts are spread across the function or sit in one group."
+    },
+    {
+      "factor": "confidence or ability",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Confidence in using AI may be lower in Finance, and the tested capability pass rate is {F40}, although no baseline comparison has been pulled.",
+      "evidence_for": [
+        "F35",
+        "F40"
+      ],
+      "evidence_against": [],
+      "would_settle": "A Finance capability baseline and a firm-wide capability figure for the same test wave, to compare against."
+    },
+    {
+      "factor": "champion coverage",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Champion coverage may be part of the picture: Finance sits at {F30}, Tax, which is on target, sits at {F33}, and Technology, which is leading, sits at {F34}.",
+      "evidence_for": [
+        "F30",
+        "F33"
+      ],
+      "evidence_against": [
+        "F34"
+      ],
+      "would_settle": "Champion coverage and weekly active rate for each function over the same block, to see whether the pattern holds across all functions."
+    },
+    {
+      "factor": "overdue condition or control",
+      "about": "Finance",
+      "support": "not_supported",
+      "statement": "Overdue controls may not be a main explanation for Finance, as the one Finance condition on record shows as Done with a closed date and a due date recorded.",
+      "evidence_for": [],
+      "evidence_against": [
+        "F38",
+        "F39"
+      ],
+      "would_settle": "A full list of Finance conditions and their status, to check whether any other condition is overdue."
+    }
+  ]
+}

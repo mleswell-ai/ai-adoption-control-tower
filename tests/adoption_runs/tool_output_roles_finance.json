@@ -1,0 +1,159 @@
+{
+  "card": "Adoption by role level: Finance",
+  "synthetic_data": true,
+  "as_of_date": "2026-11-29",
+  "function": "Finance",
+  "config_version": "0.3",
+  "data_fingerprint": "80a655c7b9ab",
+  "min_group_size": 10,
+  "usage": {
+    "latest_block": {
+      "weeks": "23 to 26",
+      "from": "2026-11-02",
+      "to": "2026-11-29"
+    },
+    "previous_block": {
+      "weeks": "19 to 22",
+      "from": "2026-10-05",
+      "to": "2026-11-01"
+    },
+    "weeks_available": "1 to 26",
+    "groups": [
+      {
+        "group": "Associate",
+        "headcount": 53,
+        "latest_rate_pct": 36.3,
+        "previous_rate_pct": 41.0,
+        "change_points": -4.7
+      },
+      {
+        "group": "Director",
+        "status": "too small to report (hidden so a smaller group cannot be worked out by subtraction)"
+      },
+      {
+        "group": "Manager",
+        "headcount": 19,
+        "latest_rate_pct": 30.3,
+        "previous_rate_pct": 39.5,
+        "change_points": -9.2
+      },
+      {
+        "group": "Partner",
+        "status": "too small to report"
+      },
+      {
+        "group": "Senior",
+        "headcount": 29,
+        "latest_rate_pct": 33.6,
+        "previous_rate_pct": 42.2,
+        "change_points": -8.6
+      }
+    ],
+    "usage_rows_for_unknown_staff": 0
+  },
+  "sentiment": {
+    "latest_month": "2026-11",
+    "earlier_month": "2026-08",
+    "months_available": "2026-06 to 2026-11",
+    "invalid_rows_ignored": 0,
+    "groups": [
+      {
+        "group": "Associate",
+        "responses_latest": 18,
+        "responses_earlier": 28,
+        "measures": {
+          "confidence": {
+            "label": "Confidence using AI",
+            "latest": 3.06,
+            "earlier": 2.96,
+            "change": 0.1,
+            "standard_error": 0.25
+          },
+          "feel_safe": {
+            "label": "Feel safe to say AI is not working",
+            "latest": 3.11,
+            "earlier": 3.29,
+            "change": -0.18,
+            "standard_error": 0.31
+          },
+          "worry": {
+            "label": "Worry about AI and my job",
+            "latest": 4.17,
+            "earlier": 3.21,
+            "change": 0.96,
+            "standard_error": 0.26
+          },
+          "pressure": {
+            "label": "Pressure to use AI",
+            "latest": 3.33,
+            "earlier": 2.93,
+            "change": 0.4,
+            "standard_error": 0.25
+          },
+          "see_value": {
+            "label": "See the value of AI",
+            "latest": 3.17,
+            "earlier": 3.5,
+            "change": -0.33,
+            "standard_error": 0.22
+          }
+        }
+      },
+      {
+        "group": "Director",
+        "status": "too small to report"
+      },
+      {
+        "group": "Manager",
+        "status": "too small to report"
+      },
+      {
+        "group": "Partner",
+        "status": "too small to report"
+      },
+      {
+        "group": "Senior",
+        "responses_latest": 10,
+        "responses_earlier": 13,
+        "measures": {
+          "confidence": {
+            "label": "Confidence using AI",
+            "latest": 2.2,
+            "earlier": 2.85,
+            "change": -0.65,
+            "standard_error": 0.38
+          },
+          "feel_safe": {
+            "label": "Feel safe to say AI is not working",
+            "latest": 2.4,
+            "earlier": 3.23,
+            "change": -0.83,
+            "standard_error": 0.25
+          },
+          "worry": {
+            "label": "Worry about AI and my job",
+            "latest": 3.5,
+            "earlier": 3.46,
+            "change": 0.04,
+            "standard_error": 0.27
+          },
+          "pressure": {
+            "label": "Pressure to use AI",
+            "latest": 3.1,
+            "earlier": 2.92,
+            "change": 0.18,
+            "standard_error": 0.38
+          },
+          "see_value": {
+            "label": "See the value of AI",
+            "latest": 2.8,
+            "earlier": 3.31,
+            "change": -0.51,
+            "standard_error": 0.42
+          }
+        }
+      }
+    ]
+  },
+  "note": "Role-level figures are for the programme lead and the function lead only. Never present them beside the function total, and never use them to single anyone out."
+}

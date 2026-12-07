@@ -1,0 +1,972 @@
+{
+  "card": "Adoption summary",
+  "synthetic_data": true,
+  "organisation": "Fictional Services (fictional)",
+  "as_of_date": "2026-11-29",
+  "config_version": "0.3",
+  "data_fingerprint": "80a655c7b9ab",
+  "settings": {
+    "adoption_target": 50,
+    "stall_rule": {
+      "block_weeks": 4,
+      "min_fall_points": 3,
+      "min_falling_blocks": 2,
+      "min_gap_to_rest_points": 5
+    },
+    "sentiment_threshold": {
+      "lookback_months": 3,
+      "min_change": 0.3,
+      "min_se_multiple": 2,
+      "min_gap_to_rest": 0.3
+    },
+    "min_group_size": 10
+  },
+  "sources": [
+    "data/usage_weekly.csv",
+    "data/staff.csv",
+    "data/pulse_monthly.csv",
+    "data/config.json"
+  ],
+  "usage": {
+    "latest_block": {
+      "weeks": "23 to 26",
+      "from": "2026-11-02",
+      "to": "2026-11-29"
+    },
+    "previous_block": {
+      "weeks": "19 to 22",
+      "from": "2026-10-05",
+      "to": "2026-11-01"
+    },
+    "weeks_available": "1 to 26",
+    "groups": [
+      {
+        "group": "Advisory",
+        "headcount": 260,
+        "latest_rate_pct": 49.4,
+        "previous_rate_pct": 52.0,
+        "change_points": -2.6,
+        "rest_of_firm_latest_pct": 50.0,
+        "gap_to_rest_points": -0.6,
+        "block_rates_pct": [
+          {
+            "weeks": "3 to 6",
+            "rate_pct": 61.3
+          },
+          {
+            "weeks": "7 to 10",
+            "rate_pct": 54.1
+          },
+          {
+            "weeks": "11 to 14",
+            "rate_pct": 50.2
+          },
+          {
+            "weeks": "15 to 18",
+            "rate_pct": 52.3
+          },
+          {
+            "weeks": "19 to 22",
+            "rate_pct": 52.0
+          },
+          {
+            "weeks": "23 to 26",
+            "rate_pct": 49.4
+          }
+        ],
+        "stall_checks": {
+          "below_target": true,
+          "fell_by_at_least_min": false,
+          "fell_in_each_recent_block": true,
+          "below_rest_by_at_least_min": false
+        },
+        "falling_blocks_in_a_row": 2,
+        "status": "Below target"
+      },
+      {
+        "group": "Audit",
+        "headcount": 360,
+        "latest_rate_pct": 46.8,
+        "previous_rate_pct": 47.9,
+        "change_points": -1.1,
+        "rest_of_firm_latest_pct": 50.9,
+        "gap_to_rest_points": -4.1,
+        "block_rates_pct": [
+          {
+            "weeks": "3 to 6",
+            "rate_pct": 54.4
+          },
+          {
+            "weeks": "7 to 10",
+            "rate_pct": 50.8
+          },
+          {
+            "weeks": "11 to 14",
+            "rate_pct": 47.8
+          },
+          {
+            "weeks": "15 to 18",
+            "rate_pct": 45.8
+          },
+          {
+            "weeks": "19 to 22",
+            "rate_pct": 47.9
+          },
+          {
+            "weeks": "23 to 26",
+            "rate_pct": 46.8
+          }
+        ],
+        "stall_checks": {
+          "below_target": true,
+          "fell_by_at_least_min": false,
+          "fell_in_each_recent_block": false,
+          "below_rest_by_at_least_min": false
+        },
+        "falling_blocks_in_a_row": 1,
+        "status": "Below target"
+      },
+      {
+        "group": "Business Development and Marketing",
+        "headcount": 140,
+        "latest_rate_pct": 56.8,
+        "previous_rate_pct": 54.5,
+        "change_points": 2.3,
+        "rest_of_firm_latest_pct": 49.2,
+        "gap_to_rest_points": 7.6,
+        "block_rates_pct": [
+          {
+            "weeks": "3 to 6",
+            "rate_pct": 67.7
+          },
+          {
+            "weeks": "7 to 10",
+            "rate_pct": 58.8
+          },
+          {
+            "weeks": "11 to 14",
+            "rate_pct": 57.1
+          },
+          {
+            "weeks": "15 to 18",
+            "rate_pct": 53.8
+          },
+          {
+            "weeks": "19 to 22",
+            "rate_pct": 54.5
+          },
+          {
+            "weeks": "23 to 26",
+            "rate_pct": 56.8
+          }
+        ],
+        "stall_checks": {
+          "below_target": false,
+          "fell_by_at_least_min": false,
+          "fell_in_each_recent_block": false,
+          "below_rest_by_at_least_min": false
+        },
+        "falling_blocks_in_a_row": 0,
+        "status": "On target"
+      },
+      {
+        "group": "Finance",
+        "headcount": 120,
+        "latest_rate_pct": 34.0,
+        "previous_rate_pct": 39.4,
+        "change_points": -5.4,
+        "rest_of_firm_latest_pct": 51.3,
+        "gap_to_rest_points": -17.3,
+        "block_rates_pct": [
+          {
+            "weeks": "3 to 6",
+            "rate_pct": 54.2
+          },
+          {
+            "weeks": "7 to 10",
+            "rate_pct": 45.8
+          },
+          {
+            "weeks": "11 to 14",
+            "rate_pct": 50.0
+          },
+          {
+            "weeks": "15 to 18",
+            "rate_pct": 47.3
+          },
+          {
+            "weeks": "19 to 22",
+            "rate_pct": 39.4
+          },
+          {
+            "weeks": "23 to 26",
+            "rate_pct": 34.0
+          }
+        ],
+        "stall_checks": {
+          "below_target": true,
+          "fell_by_at_least_min": true,
+          "fell_in_each_recent_block": true,
+          "below_rest_by_at_least_min": true
+        },
+        "falling_blocks_in_a_row": 3,
+        "status": "Stalling",
+        "stalling_since_week": 15,
+        "stalling_since_date": "2026-09-07"
+      },
+      {
+        "group": "Legal",
+        "headcount": 140,
+        "latest_rate_pct": 42.5,
+        "previous_rate_pct": 44.1,
+        "change_points": -1.6,
+        "rest_of_firm_latest_pct": 50.7,
+        "gap_to_rest_points": -8.2,
+        "block_rates_pct": [
+          {
+            "weeks": "3 to 6",
+            "rate_pct": 56.1
+          },
+          {
+            "weeks": "7 to 10",
+            "rate_pct": 48.0
+          },
+          {
+            "weeks": "11 to 14",
+            "rate_pct": 44.3
+          },
+          {
+            "weeks": "15 to 18",
+            "rate_pct": 44.6
+          },
+          {
+            "weeks": "19 to 22",
+            "rate_pct": 44.1
+          },
+          {
+            "weeks": "23 to 26",
+            "rate_pct": 42.5
+          }
+        ],
+        "stall_checks": {
+          "below_target": true,
+          "fell_by_at_least_min": false,
+          "fell_in_each_recent_block": true,
+          "below_rest_by_at_least_min": true
+        },
+        "falling_blocks_in_a_row": 2,
+        "status": "Watch"
+      },
+      {
+        "group": "People",
+        "headcount": 90,
+        "latest_rate_pct": 46.9,
+        "previous_rate_pct": 47.8,
+        "change_points": -0.9,
+        "rest_of_firm_latest_pct": 50.1,
+        "gap_to_rest_points": -3.2,
+        "block_rates_pct": [
+          {
+            "weeks": "3 to 6",
+            "rate_pct": 56.7
+          },
+          {
+            "weeks": "7 to 10",
+            "rate_pct": 53.9
+          },
+          {
+            "weeks": "11 to 14",
+            "rate_pct": 48.3
+          },
+          {
+            "weeks": "15 to 18",
+            "rate_pct": 50.0
+          },
+          {
+            "weeks": "19 to 22",
+            "rate_pct": 47.8
+          },
+          {
+            "weeks": "23 to 26",
+            "rate_pct": 46.9
+          }
+        ],
+        "stall_checks": {
+          "below_target": true,
+          "fell_by_at_least_min": false,
+          "fell_in_each_recent_block": true,
+          "below_rest_by_at_least_min": false
+        },
+        "falling_blocks_in_a_row": 2,
+        "status": "Below target"
+      },
+      {
+        "group": "Tax",
+        "headcount": 240,
+        "latest_rate_pct": 61.5,
+        "previous_rate_pct": 63.4,
+        "change_points": -1.9,
+        "rest_of_firm_latest_pct": 47.7,
+        "gap_to_rest_points": 13.8,
+        "block_rates_pct": [
+          {
+            "weeks": "3 to 6",
+            "rate_pct": 72.8
+          },
+          {
+            "weeks": "7 to 10",
+            "rate_pct": 65.1
+          },
+          {
+            "weeks": "11 to 14",
+            "rate_pct": 62.5
+          },
+          {
+            "weeks": "15 to 18",
+            "rate_pct": 65.2
+          },
+          {
+            "weeks": "19 to 22",
+            "rate_pct": 63.4
+          },
+          {
+            "weeks": "23 to 26",
+            "rate_pct": 61.5
+          }
+        ],
+        "stall_checks": {
+          "below_target": false,
+          "fell_by_at_least_min": false,
+          "fell_in_each_recent_block": true,
+          "below_rest_by_at_least_min": false
+        },
+        "falling_blocks_in_a_row": 2,
+        "status": "Leading"
+      },
+      {
+        "group": "Technology",
+        "headcount": 150,
+        "latest_rate_pct": 54.8,
+        "previous_rate_pct": 56.3,
+        "change_points": -1.5,
+        "rest_of_firm_latest_pct": 49.4,
+        "gap_to_rest_points": 5.4,
+        "block_rates_pct": [
+          {
+            "weeks": "3 to 6",
+            "rate_pct": 68.2
+          },
+          {
+            "weeks": "7 to 10",
+            "rate_pct": 59.0
+          },
+          {
+            "weeks": "11 to 14",
+            "rate_pct": 57.3
+          },
+          {
+            "weeks": "15 to 18",
+            "rate_pct": 53.7
+          },
+          {
+            "weeks": "19 to 22",
+            "rate_pct": 56.3
+          },
+          {
+            "weeks": "23 to 26",
+            "rate_pct": 54.8
+          }
+        ],
+        "stall_checks": {
+          "below_target": false,
+          "fell_by_at_least_min": false,
+          "fell_in_each_recent_block": false,
+          "below_rest_by_at_least_min": false
+        },
+        "falling_blocks_in_a_row": 1,
+        "status": "On target"
+      }
+    ],
+    "usage_rows_for_unknown_staff": 0,
+    "firm": {
+      "headcount": 1500,
+      "latest_rate_pct": 49.9,
+      "previous_rate_pct": 51.5,
+      "change_points": -1.6
+    }
+  },
+  "champions": [
+    {
+      "function": "Advisory",
+      "coverage_pct": 3.1,
+      "champion_vs_others": "too small to report (fewer than 10 champions or other staff)"
+    },
+    {
+      "function": "Audit",
+      "coverage_pct": 3.1,
+      "champion_active_rate_pct": 45.5,
+      "other_staff_active_rate_pct": 46.8
+    },
+    {
+      "function": "Business Development and Marketing",
+      "coverage_pct": 4.3,
+      "champion_vs_others": "too small to report (fewer than 10 champions or other staff)"
+    },
+    {
+      "function": "Finance",
+      "coverage_pct": 3.3,
+      "champion_vs_others": "too small to report (fewer than 10 champions or other staff)"
+    },
+    {
+      "function": "Legal",
+      "coverage_pct": 2.9,
+      "champion_vs_others": "too small to report (fewer than 10 champions or other staff)"
+    },
+    {
+      "function": "People",
+      "coverage_pct": 4.4,
+      "champion_vs_others": "too small to report (fewer than 10 champions or other staff)"
+    },
+    {
+      "function": "Tax",
+      "coverage_pct": 10.0,
+      "champion_active_rate_pct": 71.9,
+      "other_staff_active_rate_pct": 60.3
+    },
+    {
+      "function": "Technology",
+      "coverage_pct": 4.0,
+      "champion_vs_others": "too small to report (fewer than 10 champions or other staff)"
+    }
+  ],
+  "sentiment": {
+    "latest_month": "2026-11",
+    "earlier_month": "2026-08",
+    "months_available": "2026-06 to 2026-11",
+    "invalid_rows_ignored": 0,
+    "groups": [
+      {
+        "group": "Advisory",
+        "responses_latest": 110,
+        "responses_earlier": 107,
+        "measures": {
+          "confidence": {
+            "label": "Confidence using AI",
+            "latest": 3.38,
+            "earlier": 2.89,
+            "change": 0.49,
+            "standard_error": 0.13,
+            "rest_of_firm_latest": 3.38,
+            "gap_to_rest": 0.0,
+            "flag": "Improved in line with the rest of the firm"
+          },
+          "feel_safe": {
+            "label": "Feel safe to say AI is not working",
+            "latest": 3.55,
+            "earlier": 3.21,
+            "change": 0.34,
+            "standard_error": 0.12,
+            "rest_of_firm_latest": 3.41,
+            "gap_to_rest": 0.14,
+            "flag": "Improved in line with the rest of the firm"
+          },
+          "worry": {
+            "label": "Worry about AI and my job",
+            "latest": 3.1,
+            "earlier": 3.21,
+            "change": -0.11,
+            "standard_error": 0.11,
+            "rest_of_firm_latest": 3.1,
+            "gap_to_rest": 0.0,
+            "flag": "No notable change"
+          },
+          "pressure": {
+            "label": "Pressure to use AI",
+            "latest": 2.89,
+            "earlier": 2.71,
+            "change": 0.18,
+            "standard_error": 0.12,
+            "rest_of_firm_latest": 2.91,
+            "gap_to_rest": -0.02,
+            "flag": "No notable change"
+          },
+          "see_value": {
+            "label": "See the value of AI",
+            "latest": 3.91,
+            "earlier": 3.56,
+            "change": 0.35,
+            "standard_error": 0.11,
+            "rest_of_firm_latest": 3.92,
+            "gap_to_rest": -0.01,
+            "flag": "Improved in line with the rest of the firm"
+          }
+        },
+        "shifts_of_concern": [],
+        "improving": []
+      },
+      {
+        "group": "Audit",
+        "responses_latest": 141,
+        "responses_earlier": 161,
+        "measures": {
+          "confidence": {
+            "label": "Confidence using AI",
+            "latest": 3.52,
+            "earlier": 3.04,
+            "change": 0.48,
+            "standard_error": 0.1,
+            "rest_of_firm_latest": 3.33,
+            "gap_to_rest": 0.19,
+            "flag": "Improved in line with the rest of the firm"
+          },
+          "feel_safe": {
+            "label": "Feel safe to say AI is not working",
+            "latest": 3.45,
+            "earlier": 3.35,
+            "change": 0.1,
+            "standard_error": 0.11,
+            "rest_of_firm_latest": 3.43,
+            "gap_to_rest": 0.02,
+            "flag": "No notable change"
+          },
+          "worry": {
+            "label": "Worry about AI and my job",
+            "latest": 3.16,
+            "earlier": 3.1,
+            "change": 0.06,
+            "standard_error": 0.1,
+            "rest_of_firm_latest": 3.08,
+            "gap_to_rest": 0.08,
+            "flag": "No notable change"
+          },
+          "pressure": {
+            "label": "Pressure to use AI",
+            "latest": 2.89,
+            "earlier": 2.71,
+            "change": 0.18,
+            "standard_error": 0.11,
+            "rest_of_firm_latest": 2.91,
+            "gap_to_rest": -0.02,
+            "flag": "No notable change"
+          },
+          "see_value": {
+            "label": "See the value of AI",
+            "latest": 3.94,
+            "earlier": 3.71,
+            "change": 0.23,
+            "standard_error": 0.09,
+            "rest_of_firm_latest": 3.91,
+            "gap_to_rest": 0.03,
+            "flag": "No notable change"
+          }
+        },
+        "shifts_of_concern": [],
+        "improving": []
+      },
+      {
+        "group": "Business Development and Marketing",
+        "responses_latest": 55,
+        "responses_earlier": 68,
+        "measures": {
+          "confidence": {
+            "label": "Confidence using AI",
+            "latest": 3.16,
+            "earlier": 2.99,
+            "change": 0.17,
+            "standard_error": 0.16,
+            "rest_of_firm_latest": 3.4,
+            "gap_to_rest": -0.24,
+            "flag": "No notable change"
+          },
+          "feel_safe": {
+            "label": "Feel safe to say AI is not working",
+            "latest": 3.31,
+            "earlier": 3.4,
+            "change": -0.09,
+            "standard_error": 0.15,
+            "rest_of_firm_latest": 3.45,
+            "gap_to_rest": -0.14,
+            "flag": "No notable change"
+          },
+          "worry": {
+            "label": "Worry about AI and my job",
+            "latest": 3.09,
+            "earlier": 3.12,
+            "change": -0.03,
+            "standard_error": 0.17,
+            "rest_of_firm_latest": 3.1,
+            "gap_to_rest": -0.01,
+            "flag": "No notable change"
+          },
+          "pressure": {
+            "label": "Pressure to use AI",
+            "latest": 3.09,
+            "earlier": 2.81,
+            "change": 0.28,
+            "standard_error": 0.15,
+            "rest_of_firm_latest": 2.88,
+            "gap_to_rest": 0.21,
+            "flag": "No notable change"
+          },
+          "see_value": {
+            "label": "See the value of AI",
+            "latest": 3.78,
+            "earlier": 3.59,
+            "change": 0.19,
+            "standard_error": 0.14,
+            "rest_of_firm_latest": 3.93,
+            "gap_to_rest": -0.15,
+            "flag": "No notable change"
+          }
+        },
+        "shifts_of_concern": [],
+        "improving": []
+      },
+      {
+        "group": "Finance",
+        "responses_latest": 41,
+        "responses_earlier": 53,
+        "measures": {
+          "confidence": {
+            "label": "Confidence using AI",
+            "latest": 2.71,
+            "earlier": 2.89,
+            "change": -0.18,
+            "standard_error": 0.18,
+            "rest_of_firm_latest": 3.43,
+            "gap_to_rest": -0.72,
+            "flag": "No notable change"
+          },
+          "feel_safe": {
+            "label": "Feel safe to say AI is not working",
+            "latest": 2.78,
+            "earlier": 3.36,
+            "change": -0.58,
+            "standard_error": 0.18,
+            "rest_of_firm_latest": 3.49,
+            "gap_to_rest": -0.71,
+            "flag": "Shift of concern"
+          },
+          "worry": {
+            "label": "Worry about AI and my job",
+            "latest": 3.95,
+            "earlier": 3.34,
+            "change": 0.61,
+            "standard_error": 0.18,
+            "rest_of_firm_latest": 3.03,
+            "gap_to_rest": 0.92,
+            "flag": "Shift of concern"
+          },
+          "pressure": {
+            "label": "Pressure to use AI",
+            "latest": 3.22,
+            "earlier": 3.0,
+            "change": 0.22,
+            "standard_error": 0.18,
+            "rest_of_firm_latest": 2.88,
+            "gap_to_rest": 0.34,
+            "flag": "No notable change"
+          },
+          "see_value": {
+            "label": "See the value of AI",
+            "latest": 3.2,
+            "earlier": 3.6,
+            "change": -0.4,
+            "standard_error": 0.17,
+            "rest_of_firm_latest": 3.98,
+            "gap_to_rest": -0.78,
+            "flag": "Shift of concern"
+          }
+        },
+        "shifts_of_concern": [
+          "feel_safe",
+          "worry",
+          "see_value"
+        ],
+        "improving": []
+      },
+      {
+        "group": "Legal",
+        "responses_latest": 57,
+        "responses_earlier": 68,
+        "measures": {
+          "confidence": {
+            "label": "Confidence using AI",
+            "latest": 3.28,
+            "earlier": 3.07,
+            "change": 0.21,
+            "standard_error": 0.16,
+            "rest_of_firm_latest": 3.39,
+            "gap_to_rest": -0.11,
+            "flag": "No notable change"
+          },
+          "feel_safe": {
+            "label": "Feel safe to say AI is not working",
+            "latest": 3.53,
+            "earlier": 3.49,
+            "change": 0.04,
+            "standard_error": 0.16,
+            "rest_of_firm_latest": 3.43,
+            "gap_to_rest": 0.1,
+            "flag": "No notable change"
+          },
+          "worry": {
+            "label": "Worry about AI and my job",
+            "latest": 2.96,
+            "earlier": 3.29,
+            "change": -0.33,
+            "standard_error": 0.16,
+            "rest_of_firm_latest": 3.11,
+            "gap_to_rest": -0.15,
+            "flag": "Improved in line with the rest of the firm"
+          },
+          "pressure": {
+            "label": "Pressure to use AI",
+            "latest": 2.81,
+            "earlier": 2.68,
+            "change": 0.13,
+            "standard_error": 0.17,
+            "rest_of_firm_latest": 2.91,
+            "gap_to_rest": -0.1,
+            "flag": "No notable change"
+          },
+          "see_value": {
+            "label": "See the value of AI",
+            "latest": 3.95,
+            "earlier": 3.59,
+            "change": 0.36,
+            "standard_error": 0.15,
+            "rest_of_firm_latest": 3.92,
+            "gap_to_rest": 0.03,
+            "flag": "Improved in line with the rest of the firm"
+          }
+        },
+        "shifts_of_concern": [],
+        "improving": []
+      },
+      {
+        "group": "People",
+        "responses_latest": 29,
+        "responses_earlier": 46,
+        "measures": {
+          "confidence": {
+            "label": "Confidence using AI",
+            "latest": 3.55,
+            "earlier": 3.09,
+            "change": 0.46,
+            "standard_error": 0.21,
+            "rest_of_firm_latest": 3.37,
+            "gap_to_rest": 0.18,
+            "flag": "Improved in line with the rest of the firm"
+          },
+          "feel_safe": {
+            "label": "Feel safe to say AI is not working",
+            "latest": 3.69,
+            "earlier": 3.33,
+            "change": 0.36,
+            "standard_error": 0.21,
+            "rest_of_firm_latest": 3.42,
+            "gap_to_rest": 0.27,
+            "flag": "No notable change"
+          },
+          "worry": {
+            "label": "Worry about AI and my job",
+            "latest": 3.21,
+            "earlier": 2.93,
+            "change": 0.28,
+            "standard_error": 0.21,
+            "rest_of_firm_latest": 3.09,
+            "gap_to_rest": 0.12,
+            "flag": "No notable change"
+          },
+          "pressure": {
+            "label": "Pressure to use AI",
+            "latest": 2.76,
+            "earlier": 2.7,
+            "change": 0.06,
+            "standard_error": 0.18,
+            "rest_of_firm_latest": 2.91,
+            "gap_to_rest": -0.15,
+            "flag": "No notable change"
+          },
+          "see_value": {
+            "label": "See the value of AI",
+            "latest": 4.03,
+            "earlier": 3.85,
+            "change": 0.18,
+            "standard_error": 0.22,
+            "rest_of_firm_latest": 3.91,
+            "gap_to_rest": 0.12,
+            "flag": "No notable change"
+          }
+        },
+        "shifts_of_concern": [],
+        "improving": []
+      },
+      {
+        "group": "Tax",
+        "responses_latest": 82,
+        "responses_earlier": 103,
+        "measures": {
+          "confidence": {
+            "label": "Confidence using AI",
+            "latest": 3.56,
+            "earlier": 3.33,
+            "change": 0.23,
+            "standard_error": 0.12,
+            "rest_of_firm_latest": 3.35,
+            "gap_to_rest": 0.21,
+            "flag": "No notable change"
+          },
+          "feel_safe": {
+            "label": "Feel safe to say AI is not working",
+            "latest": 3.6,
+            "earlier": 3.5,
+            "change": 0.1,
+            "standard_error": 0.12,
+            "rest_of_firm_latest": 3.41,
+            "gap_to_rest": 0.19,
+            "flag": "No notable change"
+          },
+          "worry": {
+            "label": "Worry about AI and my job",
+            "latest": 2.77,
+            "earlier": 2.88,
+            "change": -0.11,
+            "standard_error": 0.13,
+            "rest_of_firm_latest": 3.15,
+            "gap_to_rest": -0.38,
+            "flag": "No notable change"
+          },
+          "pressure": {
+            "label": "Pressure to use AI",
+            "latest": 2.76,
+            "earlier": 2.6,
+            "change": 0.16,
+            "standard_error": 0.12,
+            "rest_of_firm_latest": 2.93,
+            "gap_to_rest": -0.17,
+            "flag": "No notable change"
+          },
+          "see_value": {
+            "label": "See the value of AI",
+            "latest": 4.16,
+            "earlier": 3.92,
+            "change": 0.24,
+            "standard_error": 0.12,
+            "rest_of_firm_latest": 3.88,
+            "gap_to_rest": 0.28,
+            "flag": "No notable change"
+          }
+        },
+        "shifts_of_concern": [],
+        "improving": []
+      },
+      {
+        "group": "Technology",
+        "responses_latest": 63,
+        "responses_earlier": 68,
+        "measures": {
+          "confidence": {
+            "label": "Confidence using AI",
+            "latest": 3.44,
+            "earlier": 3.06,
+            "change": 0.38,
+            "standard_error": 0.15,
+            "rest_of_firm_latest": 3.37,
+            "gap_to_rest": 0.07,
+            "flag": "Improved in line with the rest of the firm"
+          },
+          "feel_safe": {
+            "label": "Feel safe to say AI is not working",
+            "latest": 3.35,
+            "earlier": 3.51,
+            "change": -0.16,
+            "standard_error": 0.15,
+            "rest_of_firm_latest": 3.45,
+            "gap_to_rest": -0.1,
+            "flag": "No notable change"
+          },
+          "worry": {
+            "label": "Worry about AI and my job",
+            "latest": 2.92,
+            "earlier": 3.09,
+            "change": -0.17,
+            "standard_error": 0.17,
+            "rest_of_firm_latest": 3.12,
+            "gap_to_rest": -0.2,
+            "flag": "No notable change"
+          },
+          "pressure": {
+            "label": "Pressure to use AI",
+            "latest": 2.92,
+            "earlier": 2.82,
+            "change": 0.1,
+            "standard_error": 0.14,
+            "rest_of_firm_latest": 2.9,
+            "gap_to_rest": 0.02,
+            "flag": "No notable change"
+          },
+          "see_value": {
+            "label": "See the value of AI",
+            "latest": 4.1,
+            "earlier": 3.76,
+            "change": 0.34,
+            "standard_error": 0.15,
+            "rest_of_firm_latest": 3.9,
+            "gap_to_rest": 0.2,
+            "flag": "Improved in line with the rest of the firm"
+          }
+        },
+        "shifts_of_concern": [],
+        "improving": []
+      }
+    ]
+  },
+  "headlines": {
+    "stalling": [
+      "Finance"
+    ],
+    "watch": [
+      "Legal"
+    ],
+    "leading": [
+      "Tax"
+    ],
+    "at_or_above_target": [
+      "Business Development and Marketing",
+      "Tax",
+      "Technology"
+    ],
+    "below_target": [
+      "Advisory",
+      "Audit",
+      "Finance",
+      "Legal",
+      "People"
+    ],
+    "largest_fall": {
+      "group": "Finance",
+      "change_points": -5.4
+    },
+    "largest_rise": {
+      "group": "Business Development and Marketing",
+      "change_points": 2.3
+    },
+    "sentiment_shifts_of_concern": {
+      "Finance": [
+        "feel_safe",
+        "worry",
+        "see_value"
+      ]
+    },
+    "sentiment_improving": {}
+  },
+  "limits": [
+    "Synthetic data for Fictional Services, a fictional organisation.",
+    "Usage shows whether people used an approved AI tool, not whether the use was good or saved time.",
+    "Pulse results are averages of anonymous responses. A change is flagged only if it is at least twice its standard error, but with 40 function-and-measure pairs about 2 could pass by chance; the gap-to-rest condition reduces this.",
+    "The stall start is dated to a 4-week block, so it is accurate to within about 3 weeks.",
+    "Thresholds were set in T10 with sight of this synthetic data; a real deployment should fix them on baseline data before looking at results."
+  ]
+}

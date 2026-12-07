@@ -1,0 +1,23 @@
+Clausewise Legal AI Ltd (fictional) - Customer Terms of Service (synthetic document for Fictional Services)
+Version 3.1
+
+1. Definitions and scope
+Invoices are payable within thirty (30) days of the date of invoice.
+Standard support is available between 09:00 and 17:30 UK time on Business Days, excluding bank holidays in England.
+
+2. Customer data and model training
+The Supplier may use de-identified Customer Data and usage information to train and improve its machine learning models. The Customer may opt out of such use by giving written notice to the Supplier, which shall take effect within thirty (30) days of receipt.
+
+3. Retention and deletion
+The Supplier shall delete all prompts and generated content within twenty-four (24) hours of the end of each session, save where retention is required by law.
+
+4. Where data is processed
+All Customer Data shall be stored and processed exclusively within data centres located in the United Kingdom.
+
+5. Sub-processors
+The Supplier's current sub-processors, their locations and the services they provide are listed in Schedule 3. The Supplier shall give the Customer not less than thirty (30) days' notice of any change.
+
+6. General
+No variation of this Agreement shall be effective unless it is in writing and signed by the authorised representatives of both parties.
+Invoices are payable within thirty (30) days of the date of invoice.
+This Agreement and any dispute or claim arising out of or in connection with it shall be governed by and construed in accordance with the law of England and Wales.

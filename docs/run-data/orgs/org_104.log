@@ -1,0 +1,117 @@
+
+$ <scratch> generator/generate_data.py --seed 104 --out <scratch>
+Generating Fictional Services data (seed 104) into <scratch>
+  wrote staff.csv                      1500 rows
+  wrote usage_weekly.csv              39000 rows
+  wrote pulse_monthly.csv              4008 rows
+  wrote capability_results.csv         2769 rows
+  wrote use_case_backlog.csv             30 rows
+  wrote use_case_register.csv            12 rows
+  wrote conditions.csv                   20 rows
+  wrote benefits_log.csv                 60 rows
+  wrote risks.csv                        10 rows
+  wrote config.json
+Done. Run 'python generator/check_stories.py' to confirm the planted stories.
+
+$ <scratch> generator/generate_data_v2.py --seed 104
+Generating Fictional Services data version 2 (seed 'fictional-services-t32-v2|seed104')
+  WARNING: data_v2/vendor_terms\VT-08.txt is not part of this run; remove it by hand
+  wrote data_v2/arrivals.csv
+  wrote data_v2/benefit_claims.csv
+  wrote data_v2/champion_log.csv
+  wrote data_v2/copilot_usage_export.csv
+  wrote data_v2/events.csv
+  wrote data_v2/helpdesk_tickets.csv
+  wrote data_v2/idea_submissions.csv
+  wrote data_v2/licence_costs.csv
+  wrote data_v2/past_decisions.csv
+  wrote data_v2/pulse_comments.csv
+  wrote data_v2/text_labels_open.csv
+  wrote data_v2/vendor_terms/VT-01.txt
+  wrote data_v2/vendor_terms/VT-02.txt
+  wrote data_v2/vendor_terms/VT-03.txt
+  wrote data_v2/vendor_terms/VT-04.txt
+  wrote data_v2/vendor_terms/VT-05.txt
+  wrote data_v2/vendor_terms/VT-06.txt
+  wrote data_v2/vendor_terms/VT-07.txt
+  wrote data_v2/vendor_terms/VT-PRACTICE.txt
+  wrote data_v2/vendor_terms/index.csv
+Sealed stories NOT PRESENT. Version 1 files in data/ were read only and are unchanged.
+
+$ <scratch> tower.py label --week 26 --from-planted
+Wrote <scratch> from the open planted labels. This is a development stand-in, not a model run.
+
+$ <scratch> generator/check_stories.py
+Fictional Services planted story check - data as of 2026-11-29
+
+[PASS] Basic shape: 1,500 staff, 8 functions, 26 weeks, 30 ideas, 12 register entries, no function above 90%
+       Staff: 1500; functions: 8; usage rows: 39000; weeks: 26
+       Ideas: 30; register entries: 12; highest weekly rate: 78.8%
+
+[FAIL] Story 1: Finance adoption stalls from week 14 and worry rises
+       Finance weekly active rate: weeks 10-13 46.5%, weeks 14-17 46.5%, weeks 23-26 30.4%
+       Lowest other function, weeks 23-26: 42.7%; largest fall in any other function from weeks 10-13: 6.4 points
+       Finance average worry (1-5): Aug 3.02, Sep 3.76, Oct 3.84, Nov 4.11
+       Rest of firm average worry, Nov: 3.05
+       Feel safe to speak up, Nov: Finance 2.96, rest of firm 3.50
+       Supporting evidence - month 6 capability pass rate: Finance 30.2%, others 43.8% to 71.5%
+
+[FAIL] Story 2: Tax leads adoption and has the most active champions
+       Highest weekly active rate, weeks 23-26: Technology at 59.5% (next: 59.2%)
+       Champion coverage: Tax 10.0% of staff; other functions 2.9% to 4.4%
+       Weekly active rate in Tax, weeks 23-26: champions 69.8%, other Tax staff 58.0%
+
+[PASS] Story 3: exactly one new, untriaged idea uses client personal data (should go to the DPO)
+       IDEA-0014: Client tax query auto-responder (Tax); client data Y, personal data Y, vendor 'New vendor - not assessed', submitted 2026-11-24
+
+[PASS] Story 4: the contract summariser's benefit claim has no baseline
+       Unverified rows: 5, all for UC-004 (Contract summariser); claimed hours in those rows: 396
+       Every other benefit row has a baseline ID and baseline_verified = Y
+
+[PASS] Story 5: exactly two register conditions are overdue (C-007 and C-015)
+       C-007 (UC-004, Legal lead): 'Data protection impact assessment completed', due 2026-10-31
+       C-015 (UC-010, Tax lead): 'Quarterly sample check of outputs by the owner', due 2026-11-14
+
+Calibration summary (firm-wide, compare with the published ranges in generator/README.md)
+       Peak weekly active (all staff): 64.4% (published: 55-68%)
+       Settled weekly active, weeks 13-26, excluding Finance: 52.7% (published: 40-55%)
+       Approximate daily active on working days: 27.3% (published: 20-30%)
+       Worried about AI and their job (score 4-5), June / November: 34% / 36% (published: 26-51%)
+       Confident using AI (score 4-5), June / November: 24% / 50% (published start: about 21%)
+       Survey response rate by month: 55%, 49%, 44%, 43%, 39%, 38% (published: 32-53%)
+
+4 of 6 checks passed.
+
+$ <scratch> load_data.py
+Checking Fictional Services data against data-dictionary.md
+
+  PASS  config.json                
+  PASS  rules/rules.json           valid JSON (contents tested in T07)
+  PASS  staff.csv                  1500 rows
+  PASS  usage_weekly.csv           39000 rows
+  PASS  pulse_monthly.csv          4008 rows
+  PASS  capability_results.csv     2769 rows
+  PASS  use_case_backlog.csv       30 rows
+  PASS  use_case_register.csv      12 rows
+  PASS  conditions.csv             20 rows
+  PASS  benefits_log.csv           60 rows
+  PASS  risks.csv                  10 rows
+  PASS  approvals.csv              0 rows
+  PASS  intake_answers.csv         0 rows
+  PASS  routing.csv                6 rows
+  PASS  decision_log.csv           0 rows
+  PASS  data_v2/copilot_usage_export.csv 39000 rows
+  PASS  data_v2/pulse_comments.csv 1545 rows
+  PASS  data_v2/champion_log.csv   1049 rows
+  PASS  data_v2/helpdesk_tickets.csv 555 rows
+  PASS  data_v2/events.csv         24 rows
+  PASS  data_v2/idea_submissions.csv 4 rows
+  PASS  data_v2/benefit_claims.csv 60 rows
+  PASS  data_v2/licence_costs.csv  24 rows
+  PASS  data_v2/past_decisions.csv 7 rows
+  PASS  data_v2/arrivals.csv       32 rows
+  PASS  data_v2/text_labels_open.csv 3113 rows
+  PASS  data_v2/vendor_terms/index.csv 8 rows
+  PASS  data/codebook.json         11 codes
+
+28 of 28 files PASS

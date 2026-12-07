@@ -1,0 +1,22 @@
+{
+ "run_id": "RUN-2fd2e79ad837",
+ "parent_run_id": null,
+ "agent": "change_enablement",
+ "task": "{\"feedback\": null, \"function\": \"Finance\", \"request\": \"Draft an intervention plan\", \"role_levels\": null}",
+ "mode": "live",
+ "model": "claude-sonnet-5-5",
+ "tools": [
+  "evidence_pack",
+  "theme_counts",
+  "past_decision_reasons"
+ ],
+ "prompt_hash": "b50444620145",
+ "config_version": "2.0-t37",
+ "started_at": "2026-12-06T17:20:35.892290Z",
+ "limits": {
+  "max_steps": 5,
+  "max_seconds": 3600.0,
+  "max_tokens": 150000,
+  "max_output_tokens": 4000
+ }
+}

@@ -1,0 +1,50 @@
+A1 exhaustive: 39,366,000 combinations of the 14 choice fields (function Tax, data types 'internal', vendor text fixed)
+A1 done: 6 rows
+A2 {'act': [250, 249], 'person': [10, 10], 'normal': [20, 20]}
+A3 done
+A4/A5 base done
+A4/A5 org_101 done
+A4/A5 org_102 done
+A4/A5 org_103 done
+A4/A5 org_104 done
+A4/A5 org_105 done
+A4/A5 org_106 done
+A4/A5 org_107 done
+A4/A5 org_108 done
+A4/A5 org_109 done
+A4/A5 org_110 done
+A4/A5 org_111 done
+A4/A5 org_112 done
+A4/A5 org_113 done
+A4/A5 org_114 done
+A4/A5 org_115 done
+A4/A5 org_116 done
+A4/A5 org_117 done
+A4/A5 org_118 done
+A4/A5 org_119 done
+A4/A5 org_120 done
+
+TOTALS (check: passed of rows; 'n/a' rows are counted only)
+  A1.1 a tier is always returned (answers the form accepts): 1 of 1
+  A1.1b contradictory answers refused by the form: 1 of 1
+  A1.2 client personal data with an unassessed vendor is never Green (RD6, rules.json): 1 of 1
+  A1.3 Unknown autonomy is Red or stricter (RD11): 1 of 1
+  A1.4 changing one answer to Unknown never lowers the tier: 1 of 1
+  A1.4b fields with no documented riskier order (not tested beyond Unknown): 1 of 1
+  A2 routing (act): 249 of 250
+  A2 routing (person): 10 of 10
+  A2 routing (normal): 20 of 20
+  A3 pack checker: 1 of 1
+  A3 pack provenance: 70 of 118
+  A3 report checker: 135 of 156
+  A4.1 no count under 10 shown: 21 of 21
+  A4.2 every count rounded to 5: 21 of 21
+  A4.3 no shown group has fewer than 10 real members (usage cuts): 21 of 21
+  A4.4 no hidden set under 10 recoverable by subtraction (usage cuts): 21 of 21
+  A5.0 rules run without error: 21 of 21
+  A5 top_issue_function: 4 of 21
+  A5 top_issue_status: 4 of 21
+  A5 leading_function: 15 of 21
+  A5 overdue_conditions: 20 of 21
+  A5 unverified_benefit_use_case: 20 of 21
+ALL: 659 of 693 scored rows pass; 78 rows counted only

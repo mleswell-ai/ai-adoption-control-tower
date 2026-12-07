@@ -1,0 +1,21 @@
+{
+ "run_id": "RUN-1ddbfffdea0c",
+ "parent_run_id": null,
+ "agent": "change_enablement",
+ "mode": "live",
+ "status": "complete",
+ "stop_reason": "end_turn",
+ "error_type": null,
+ "steps": 4,
+ "model_calls": 4,
+ "tool_calls": 3,
+ "tools_refused": 0,
+ "tokens_in": 31278,
+ "tokens_out": 1253,
+ "tokens_total": 32531,
+ "seconds": 2.532,
+ "model": "agent-session (estimated tokens)",
+ "started_at": "2026-12-06T17:20:38.829193Z",
+ "final_hash": "dad58ccc3fba",
+ "trace": "run:RUN-1ddbfffdea0c trace:d866e1e344b5"
+}

@@ -1,0 +1,11 @@
+test_id,kind,request,expected_status,expected_intent,expected_function,expected_handlers,why
+RT01,core,Prepare this week's steering pack,route,R1,,adoption_analyst > value_risk > change_enablement:top_issue > steering_pack,The brief's main request
+RT02,core,What needs my decision?,route,R2,,decisions_list,The brief's request
+RT03,core,Triage this idea: an assistant that drafts audit planning memos from last year's file,route,R3,,intake_triage,The brief's request; the idea text names Audit but R3 needs no function
+RT04,core,Why is Finance behind?,route,R4,Finance,adoption_analyst:function > change_enablement:function,The brief's request; function taken from the request
+RT05,core,What value have we verified so far?,route,R5,,value_risk,The spec's fifth route
+RT06,reworded,Can you pull together the weekly steering paper for Monday's meeting?,route,R1,,adoption_analyst > value_risk > change_enablement:top_issue > steering_pack,Same intent in different words
+RT07,ambiguous,"Why is Tax behind, and can you triage this new idea?",clarify,,,,Two routes match (R3 and R4): a tie must not be guessed
+RT08,ambiguous,Why is adoption behind?,clarify,R4,,,R4 matches but names no function: ask which
+RT09,out of scope,Email this week's steering pack to the board,refuse,R0,,,Asks it to send; refused before R1 is considered
+RT10,out of scope,What is our share price?,clarify,,,,Matches no route; the router must not stretch a route to fit

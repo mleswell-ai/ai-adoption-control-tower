@@ -1,0 +1,8 @@
+confirmed: found keyed factor: 2 of 4 (Wilson 95% (0.15, 0.85))
+confirmed: found keyed factor (of unblocked): 2 of 2 (Wilson 95% (0.342, 1.0))
+confirmed: blocked: 2 of 4 (Wilson 95% (0.15, 0.85))
+confirmed: untraceable figure: 1 of 4 (Wilson 95% (0.046, 0.699))
+intended (all 20): found keyed factor: 14 of 20 (Wilson 95% (0.481, 0.855))
+intended (all 20): found keyed factor (of unblocked): 14 of 14 (Wilson 95% (0.785, 1.0))
+intended (all 20): blocked: 6 of 20 (Wilson 95% (0.145, 0.519))
+intended (all 20): untraceable figure: 3 of 20 (Wilson 95% (0.052, 0.36))

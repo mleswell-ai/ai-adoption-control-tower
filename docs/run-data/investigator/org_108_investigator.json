@@ -1,0 +1,65 @@
+{
+  "org": "org_108",
+  "menu_id": "M1",
+  "function": "Finance",
+  "mode": "agent-session check (Haiku sub-agent), not a live run",
+  "status": "complete",
+  "problems": [],
+  "run_id": "RUN-a3def7d44082",
+  "steps": 6,
+  "tokens_in": 21903,
+  "tokens_out": 723,
+  "stop": "end_turn",
+  "error": "",
+  "facts": 38,
+  "hypotheses": [
+    {
+      "factor": "worry or job security",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Worry about AI and job security may be part of what sits behind Finance's status, as the worry measure moved {F36} across the pulse period.",
+      "evidence_for": [
+        "F36"
+      ],
+      "evidence_against": [],
+      "would_settle": "A firm-wide pulse change for the same months, to see whether Finance moved more than the rest of the firm."
+    },
+    {
+      "factor": "confidence or ability",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Lower confidence using AI and a lower score for feeling safe to say AI is not working may be part of the picture, alongside a weekly active rate of {F11}.",
+      "evidence_for": [
+        "F34",
+        "F35",
+        "F11"
+      ],
+      "evidence_against": [],
+      "would_settle": "Pulse scores for Finance split by role level, and the same measures for the rest of the firm over the same months."
+    },
+    {
+      "factor": "champion coverage",
+      "about": "Finance",
+      "support": "not_supported",
+      "statement": "Champion coverage may not be the main factor for Finance, since its coverage of {F29} is close to the coverage recorded for Audit at {F27}.",
+      "evidence_for": [],
+      "evidence_against": [
+        "F29",
+        "F27"
+      ],
+      "would_settle": "Weekly active rates for Finance split by champion status, once the group sizes are large enough to report."
+    },
+    {
+      "factor": "overdue condition or control",
+      "about": "C-009",
+      "support": "not_supported",
+      "statement": "An overdue AI basics training condition may not explain Finance's status, as its recorded closure date falls before its recorded due date.",
+      "evidence_for": [],
+      "evidence_against": [
+        "F37",
+        "F38"
+      ],
+      "would_settle": "A check of every Finance condition and its status against its recorded due date."
+    }
+  ]
+}

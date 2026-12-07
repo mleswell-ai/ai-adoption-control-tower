@@ -1,0 +1,18 @@
+{
+  "org": "org_102",
+  "menu_id": "M1",
+  "function": "Finance",
+  "mode": "agent-session check (Haiku sub-agent), not a live run",
+  "status": "blocked",
+  "problems": [
+    "not_checked: contains '4-week', a number or reference that is neither an inserted fact nor an item reference returned by a tool"
+  ],
+  "run_id": "RUN-21421d15f455",
+  "steps": 3,
+  "tokens_in": 9775,
+  "tokens_out": 652,
+  "stop": "end_turn",
+  "error": "",
+  "facts": 38,
+  "hypotheses": null
+}

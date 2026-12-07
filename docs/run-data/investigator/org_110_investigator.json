@@ -1,0 +1,68 @@
+{
+  "org": "org_110",
+  "menu_id": "M1",
+  "function": "Finance",
+  "mode": "agent-session check (Haiku sub-agent), not a live run",
+  "status": "complete",
+  "problems": [],
+  "run_id": "RUN-1b2f80625b6b",
+  "steps": 6,
+  "tokens_in": 24686,
+  "tokens_out": 813,
+  "stop": "end_turn",
+  "error": "",
+  "facts": 65,
+  "hypotheses": [
+    {
+      "factor": "confidence or ability",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Confidence or ability may be behind the Finance gap: the tested capability pass rate is {F46}, dont-know-how is the top theme in Finance comments, and the pulse score for confidence using AI moved by {F34}.",
+      "evidence_for": [
+        "F46",
+        "F48",
+        "F34"
+      ],
+      "evidence_against": [],
+      "would_settle": "A Finance capability cut for the Baseline wave, to see whether the pass rate has changed, and the same comment theme counts for an earlier month."
+    },
+    {
+      "factor": "worry or job security",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Worry about AI and job security may also play a part: the pulse score for worry about AI and jobs moved by {F36}, and job worry ranks third among Finance comments, though it is not the top theme.",
+      "evidence_for": [
+        "F36",
+        "F50"
+      ],
+      "evidence_against": [
+        "F48"
+      ],
+      "would_settle": "Pulse scores for Finance by role level for the same months, and job worry theme counts for an earlier month."
+    },
+    {
+      "factor": "seeing value",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Seeing the value of AI may have weakened: the pulse score for seeing value moved by {F37} from August to November, which is one of the sentiment shifts of concern for Finance.",
+      "evidence_for": [
+        "F37"
+      ],
+      "evidence_against": [],
+      "would_settle": "Whether the value scores fall across role levels or only in one group, using a pulse cut by role level for Finance."
+    },
+    {
+      "factor": "policy or permission unclear",
+      "about": "Finance",
+      "support": "not_supported",
+      "statement": "Unclear policy or permissions may be a smaller factor: the policy theme ranks fourth among Finance comments, behind the dont-know-how theme that ranks first.",
+      "evidence_for": [
+        "F51"
+      ],
+      "evidence_against": [
+        "F48"
+      ],
+      "would_settle": "Policy theme counts for an earlier month and any overdue policy condition linked to Finance."
+    }
+  ]
+}

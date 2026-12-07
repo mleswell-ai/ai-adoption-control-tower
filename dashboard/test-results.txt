@@ -1,0 +1,27 @@
+T39 dashboard tests - laptop Linux workspace, Python 3.10.12, run from a scratch copy of the folder, 6 December 2026
+test_aggregate_only (dashboard.test_dashboard.DashboardTests) ... ok
+test_capability_is_a_plain_count (dashboard.test_dashboard.DashboardTests) ... ok
+test_every_metric_is_defined (dashboard.test_dashboard.DashboardTests) ... ok
+test_finding_leads_the_page (dashboard.test_dashboard.DashboardTests) ... ok
+test_labelled_synthetic (dashboard.test_dashboard.DashboardTests) ... ok
+test_no_em_dashes (dashboard.test_dashboard.DashboardTests) ... ok
+test_page_holds_no_unfilled_placeholder (dashboard.test_dashboard.DashboardTests) ... ok
+test_planted_stories_show (dashboard.test_dashboard.DashboardTests) ... ok
+test_same_data_same_files (dashboard.test_dashboard.DashboardTests) ... ok
+test_usage_matches_adoption_analyst (dashboard.test_dashboard.DashboardTests) ... ok
+test_value_matches_value_and_risk (dashboard.test_dashboard.DashboardTests) ... ok
+test_approvals_and_log_equal_the_saved_files (dashboard.test_dashboard.SystemViewTests) ... ok
+test_disclosure_control (dashboard.test_dashboard.SystemViewTests) ... ok
+test_every_evidence_figure_is_a_recorded_fact (dashboard.test_dashboard.SystemViewTests) ... ok
+test_every_hole_in_the_template_has_a_value (dashboard.test_dashboard.SystemViewTests) ... ok
+test_every_source_file_exists (dashboard.test_dashboard.SystemViewTests) ... ok
+test_follow_up_and_evaluation_equal_their_sources (dashboard.test_dashboard.SystemViewTests) ... ok
+test_labels_and_no_citations_on_the_page (dashboard.test_dashboard.SystemViewTests) ... ok
+test_literal_counts_in_the_copy_are_true (dashboard.test_dashboard.SystemViewTests) ... ok
+test_page_matches_the_steering_pack (dashboard.test_dashboard.SystemViewTests) ... ok
+test_run_figures_equal_the_saved_run (dashboard.test_dashboard.SystemViewTests) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 2.396s
+
+OK

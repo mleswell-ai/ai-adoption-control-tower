@@ -1,0 +1,23 @@
+Ledgerlight Analytics Ltd (fictional) - Customer Terms of Service (synthetic document for Fictional Services)
+Version 3.1
+
+1. Definitions and scope
+The courts of England and Wales shall have exclusive jurisdiction to settle any dispute or claim arising out of or in connection with this Agreement.
+Fees are payable annually in advance and are exclusive of VAT, which shall be added at the prevailing rate.
+
+2. Customer data and model training
+The Supplier shall not use Customer Data, including prompts, inputs and outputs, to train, retrain or improve any machine learning or foundation model.
+
+3. Retention and deletion
+Inputs and outputs are retained for no longer than thirty (30) days for the purpose of abuse monitoring, after which they are permanently deleted.
+
+4. Where data is processed
+The Supplier shall process Customer Data only within the United Kingdom and the European Economic Area and shall not transfer it elsewhere without the Customer's prior written consent.
+
+5. Sub-processors
+The Supplier's current sub-processors, their locations and the services they provide are listed in Schedule 3. The Supplier shall give the Customer not less than thirty (30) days' notice of any change.
+
+6. General
+Fees are payable annually in advance and are exclusive of VAT, which shall be added at the prevailing rate.
+This Agreement constitutes the entire agreement between the parties and supersedes all previous agreements, promises and understandings between them relating to its subject matter.
+The Supplier shall use reasonable endeavours to make the Services available 99.5% of the time in each calendar month, excluding scheduled maintenance.

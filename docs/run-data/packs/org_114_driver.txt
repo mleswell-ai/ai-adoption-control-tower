@@ -1,0 +1,78 @@
+{
+ "org": "org_114",
+ "week": 26,
+ "mode": "agent-session check (Haiku sub-agents), not a live run",
+ "load": "28 of 28 files PASS",
+ "route": "ROUTE: Route R1 steering_pack: Chief of Staff > Chief of Staff > Investigator > Chief of Staff > Change and Enablement > Reviewer > Chief of Staff",
+ "pack_exit": 0,
+ "run_id": "RUN-32b03c54e626",
+ "checker_exit": 1,
+ "checker": "13 of 14 checks pass",
+ "checker_fails": [
+  "  FAIL  V12 fixed files unchanged (changed: ['data/staff.csv', 'data/usage_weekly.csv', 'data/pulse_monthly.csv', 'data/capability_results.csv', 'data/use_case_backlog.csv', 'data/use_case_register.csv', 'data/conditions.csv', 'data/benefits_log.csv'])",
+  "RESULT: FAIL"
+ ],
+ "pack_status": "submitted",
+ "outcomes": [
+  {
+   "menu_id": "M1",
+   "slots": {
+    "function": "Finance"
+   },
+   "status": "complete",
+   "usable": true
+  },
+  {
+   "menu_id": "M3",
+   "slots": {
+    "function": "Finance"
+   },
+   "status": "blocked",
+   "usable": false
+  },
+  {
+   "menu_id": "M4",
+   "slots": {
+    "use_case": "UC-004"
+   },
+   "status": "complete",
+   "usable": true
+  },
+  {
+   "menu_id": "M5",
+   "slots": {
+    "use_case": "UC-004"
+   },
+   "status": "complete",
+   "usable": true
+  }
+ ],
+ "review": {
+  "status": "passed",
+  "verdicts": [
+   "pass"
+  ],
+  "rounds": 1
+ },
+ "plan_status": "passed",
+ "plan_verdicts": [
+  "pass"
+ ],
+ "figures_checked": 74,
+ "pack_problems": [],
+ "role_runs": 9,
+ "steps": 31,
+ "est_tokens": 141512,
+ "run_statuses": {
+  "planning": "complete",
+  "investigator_1": "complete",
+  "investigator_2": "blocked",
+  "investigator_3": "complete",
+  "investigator_4": "complete",
+  "plan_change_enablement_1": "complete",
+  "plan_reviewer_1": "complete",
+  "pack_chief_of_staff_steer_1": "complete",
+  "pack_reviewer_1": "complete"
+ },
+ "decisions_raised": 3
+}

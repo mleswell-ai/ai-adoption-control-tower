@@ -1,0 +1,813 @@
+{
+ "status": "complete",
+ "runtime_status": "complete",
+ "problems": [],
+ "question": {
+  "menu_id": "M1",
+  "slots": {
+   "function": "Finance"
+  },
+  "question": "What sits behind the adoption status of Finance?"
+ },
+ "snapshot": ".",
+ "report": {
+  "status": "complete",
+  "hypotheses": [
+   {
+    "factor": "policy or permission unclear",
+    "about": "Finance",
+    "support": "supported",
+    "statement": "Unclear policy may be holding Finance back: it is the top-ranked comment theme in the latest month ({F68}), in a function whose weekly active rate is {F11} against a target of {F1}, with a gap to the rest of the firm of {F13} and a stall since week {F14}. Policy tickets could not be read (counts too small, {F46}), so this rests on comments alone.",
+    "evidence_for": [
+     "F68",
+     "F11",
+     "F13",
+     "F14",
+     "F1"
+    ],
+    "evidence_against": [
+     "F46"
+    ],
+    "would_settle": "A review by the policy owner of whether Finance guidance on permitted AI use is current, plus ticket counts at a size that can be reported."
+   },
+   {
+    "factor": "worry or job security",
+    "about": "Finance",
+    "support": "supported",
+    "statement": "Job worry may be suppressing use in Finance: worry about AI and jobs moved by {F36} and feeling safe to say AI is not working moved by {F35} over the period, and job worry is the second-ranked comment theme ({F69}). The direction fits a group that is holding back, though timing relative to the stall ({F14}) is not established.",
+    "evidence_for": [
+     "F36",
+     "F35",
+     "F69"
+    ],
+    "evidence_against": [
+     "F14"
+    ],
+    "would_settle": "Pulse scores by role level for Finance across the months since the stall began, and a people-led check on how safe staff feel to report problems."
+   },
+   {
+    "factor": "seeing value",
+    "about": "Finance",
+    "support": "mixed",
+    "statement": "Weaker perceived value may be part of the picture: the see-the-value score moved by {F37}, and output quality and trust is the third-ranked comment theme ({F70}). However no Finance benefit claim has a figure in the value summary, so the link to real benefit is untested.",
+    "evidence_for": [
+     "F37",
+     "F70"
+    ],
+    "evidence_against": [
+     "F52"
+    ],
+    "would_settle": "Verified time-saving evidence for the Finance use case (UC-005) and a look at the output-quality comments in context."
+   },
+   {
+    "factor": "champion coverage",
+    "about": "Finance",
+    "support": "mixed",
+    "statement": "Low champion coverage may play a part: Finance has {F30}, against {F33} in the leading function. But Advisory ({F27}) and Audit ({F28}) have similar coverage and higher weekly active rates ({F2}, {F5}), so coverage alone may not explain the gap.",
+    "evidence_for": [
+     "F30",
+     "F33"
+    ],
+    "evidence_against": [
+     "F27",
+     "F28",
+     "F2",
+     "F5"
+    ],
+    "would_settle": "Champion log entries and activity for Finance, and whether the leading function's champions use methods Finance could adopt."
+   }
+  ],
+  "no_finding_reason": "",
+  "not_checked": [
+   "Weekly active rate by role level: only the Associate rate is shown, other levels suppressed for small counts ({F38}, {F40}, {F42}, {F44}).",
+   "Helpdesk ticket categories for Finance: all counts too small to report ({F46}, {F47}, {F48}, {F49}, {F50}, {F51}).",
+   "Tested capability for Finance (capability_cut), so capability or confidence is neither supported nor ruled out.",
+   "Location pattern, champion status split, and earlier week blocks for Finance.",
+   "Tool or access friction, workload or time, and vendor or contract: no direct evidence gathered.",
+   "Finance benefit claims, risk R-010 and condition C-009 were listed but not looked up; the linked event shows the condition closed ({F66}, {F67})."
+  ],
+  "flags_for_people": [
+   "One or more comment items in the Finance theme data are flagged as instruction-like; they were treated as data and not followed. The programme office may wish to review them.",
+   "A named owner could confirm whether Finance has clear, current guidance on permitted AI use, as unclear policy is the leading theme.",
+   "The Finance lead may wish to verify whether the stall point ({F14}) lines up with a policy, tooling or communication change."
+  ],
+  "question": {
+   "menu_id": "M1",
+   "slots": {
+    "function": "Finance"
+   },
+   "question": "What sits behind the adoption status of Finance?"
+  },
+  "usage": {
+   "steps": 8,
+   "tokens_in": 36822,
+   "tokens_out": 1068,
+   "seconds": 4.741,
+   "stop_reason": "end_turn"
+  }
+ },
+ "facts": [
+  {
+   "id": "F1",
+   "measure": "adoption target",
+   "group": "Firm",
+   "period": "weeks 23 to 26",
+   "value": 50,
+   "unit": "%",
+   "source": "data/config.json",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F2",
+   "measure": "weekly active rate",
+   "group": "Advisory",
+   "period": "weeks 23 to 26",
+   "value": 49.4,
+   "unit": "%",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F3",
+   "measure": "change in weekly active rate on the previous 4 weeks",
+   "group": "Advisory",
+   "period": "weeks 23 to 26",
+   "value": -2.6,
+   "unit": "points",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F4",
+   "measure": "gap to the rest of the firm",
+   "group": "Advisory",
+   "period": "weeks 23 to 26",
+   "value": -0.6,
+   "unit": "points",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F5",
+   "measure": "weekly active rate",
+   "group": "Audit",
+   "period": "weeks 23 to 26",
+   "value": 46.8,
+   "unit": "%",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F6",
+   "measure": "change in weekly active rate on the previous 4 weeks",
+   "group": "Audit",
+   "period": "weeks 23 to 26",
+   "value": -1.1,
+   "unit": "points",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F7",
+   "measure": "gap to the rest of the firm",
+   "group": "Audit",
+   "period": "weeks 23 to 26",
+   "value": -4.1,
+   "unit": "points",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F8",
+   "measure": "weekly active rate",
+   "group": "Business Development and Marketing",
+   "period": "weeks 23 to 26",
+   "value": 56.8,
+   "unit": "%",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F9",
+   "measure": "change in weekly active rate on the previous 4 weeks",
+   "group": "Business Development and Marketing",
+   "period": "weeks 23 to 26",
+   "value": 2.3,
+   "unit": "points",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F10",
+   "measure": "gap to the rest of the firm",
+   "group": "Business Development and Marketing",
+   "period": "weeks 23 to 26",
+   "value": 7.6,
+   "unit": "points",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F11",
+   "measure": "weekly active rate",
+   "group": "Finance",
+   "period": "weeks 23 to 26",
+   "value": 34.0,
+   "unit": "%",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F12",
+   "measure": "change in weekly active rate on the previous 4 weeks",
+   "group": "Finance",
+   "period": "weeks 23 to 26",
+   "value": -5.4,
+   "unit": "points",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F13",
+   "measure": "gap to the rest of the firm",
+   "group": "Finance",
+   "period": "weeks 23 to 26",
+   "value": -17.3,
+   "unit": "points",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F14",
+   "measure": "stalling since week",
+   "group": "Finance",
+   "period": "weeks 23 to 26",
+   "value": 15,
+   "unit": "week number",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F15",
+   "measure": "weekly active rate",
+   "group": "Legal",
+   "period": "weeks 23 to 26",
+   "value": 42.5,
+   "unit": "%",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F16",
+   "measure": "change in weekly active rate on the previous 4 weeks",
+   "group": "Legal",
+   "period": "weeks 23 to 26",
+   "value": -1.6,
+   "unit": "points",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F17",
+   "measure": "gap to the rest of the firm",
+   "group": "Legal",
+   "period": "weeks 23 to 26",
+   "value": -8.2,
+   "unit": "points",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F18",
+   "measure": "weekly active rate",
+   "group": "People",
+   "period": "weeks 23 to 26",
+   "value": 46.9,
+   "unit": "%",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F19",
+   "measure": "change in weekly active rate on the previous 4 weeks",
+   "group": "People",
+   "period": "weeks 23 to 26",
+   "value": -0.9,
+   "unit": "points",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F20",
+   "measure": "gap to the rest of the firm",
+   "group": "People",
+   "period": "weeks 23 to 26",
+   "value": -3.2,
+   "unit": "points",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F21",
+   "measure": "weekly active rate",
+   "group": "Tax",
+   "period": "weeks 23 to 26",
+   "value": 61.5,
+   "unit": "%",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F22",
+   "measure": "change in weekly active rate on the previous 4 weeks",
+   "group": "Tax",
+   "period": "weeks 23 to 26",
+   "value": -1.9,
+   "unit": "points",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F23",
+   "measure": "gap to the rest of the firm",
+   "group": "Tax",
+   "period": "weeks 23 to 26",
+   "value": 13.8,
+   "unit": "points",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F24",
+   "measure": "weekly active rate",
+   "group": "Technology",
+   "period": "weeks 23 to 26",
+   "value": 54.8,
+   "unit": "%",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F25",
+   "measure": "change in weekly active rate on the previous 4 weeks",
+   "group": "Technology",
+   "period": "weeks 23 to 26",
+   "value": -1.5,
+   "unit": "points",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F26",
+   "measure": "gap to the rest of the firm",
+   "group": "Technology",
+   "period": "weeks 23 to 26",
+   "value": 5.4,
+   "unit": "points",
+   "source": "data/usage_weekly.csv, data/staff.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F27",
+   "measure": "champion coverage (champions / headcount)",
+   "group": "Advisory",
+   "period": "weeks 23 to 26",
+   "value": 3.1,
+   "unit": "%",
+   "source": "data/staff.csv",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F28",
+   "measure": "champion coverage (champions / headcount)",
+   "group": "Audit",
+   "period": "weeks 23 to 26",
+   "value": 3.1,
+   "unit": "%",
+   "source": "data/staff.csv",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F29",
+   "measure": "champion coverage (champions / headcount)",
+   "group": "Business Development and Marketing",
+   "period": "weeks 23 to 26",
+   "value": 4.3,
+   "unit": "%",
+   "source": "data/staff.csv",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F30",
+   "measure": "champion coverage (champions / headcount)",
+   "group": "Finance",
+   "period": "weeks 23 to 26",
+   "value": 3.3,
+   "unit": "%",
+   "source": "data/staff.csv",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F31",
+   "measure": "champion coverage (champions / headcount)",
+   "group": "Legal",
+   "period": "weeks 23 to 26",
+   "value": 2.9,
+   "unit": "%",
+   "source": "data/staff.csv",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F32",
+   "measure": "champion coverage (champions / headcount)",
+   "group": "People",
+   "period": "weeks 23 to 26",
+   "value": 4.4,
+   "unit": "%",
+   "source": "data/staff.csv",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F33",
+   "measure": "champion coverage (champions / headcount)",
+   "group": "Tax",
+   "period": "weeks 23 to 26",
+   "value": 10.0,
+   "unit": "%",
+   "source": "data/staff.csv",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F34",
+   "measure": "champion coverage (champions / headcount)",
+   "group": "Technology",
+   "period": "weeks 23 to 26",
+   "value": 4.0,
+   "unit": "%",
+   "source": "data/staff.csv",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F35",
+   "measure": "pulse score change: Feel safe to say AI is not working",
+   "group": "Finance",
+   "period": "2026-08 to 2026-11",
+   "value": -0.58,
+   "unit": "points on a 1 to 5 scale",
+   "source": "data/pulse_monthly.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F36",
+   "measure": "pulse score change: Worry about AI and my job",
+   "group": "Finance",
+   "period": "2026-08 to 2026-11",
+   "value": 0.61,
+   "unit": "points on a 1 to 5 scale",
+   "source": "data/pulse_monthly.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F37",
+   "measure": "pulse score change: See the value of AI",
+   "group": "Finance",
+   "period": "2026-08 to 2026-11",
+   "value": -0.4,
+   "unit": "points on a 1 to 5 scale",
+   "source": "data/pulse_monthly.csv (core/adoption.py)",
+   "call": "adoption_summary#1"
+  },
+  {
+   "id": "F38",
+   "measure": "weekly active rate",
+   "group": "Finance / role_level: Associate",
+   "period": "weeks 23 to 26",
+   "value": 36,
+   "unit": "%",
+   "source": "data_v2/copilot_usage_export.csv, data/staff.csv",
+   "call": "usage_cut#2"
+  },
+  {
+   "id": "F39",
+   "measure": "headcount",
+   "group": "Finance / role_level: Associate",
+   "period": "weeks 23 to 26",
+   "value": 55,
+   "unit": "people (rounded to 5)",
+   "source": "data/staff.csv",
+   "call": "usage_cut#2"
+  },
+  {
+   "id": "F40",
+   "measure": "weekly active rate",
+   "group": "Finance / role_level: Manager",
+   "period": "weeks 23 to 26",
+   "value": "rate not shown: small count",
+   "unit": "band",
+   "source": "data_v2/copilot_usage_export.csv, data/staff.csv",
+   "call": "usage_cut#2"
+  },
+  {
+   "id": "F41",
+   "measure": "headcount",
+   "group": "Finance / role_level: Manager",
+   "period": "weeks 23 to 26",
+   "value": 20,
+   "unit": "people (rounded to 5)",
+   "source": "data/staff.csv",
+   "call": "usage_cut#2"
+  },
+  {
+   "id": "F42",
+   "measure": "weekly active rate",
+   "group": "Finance / role_level: Senior",
+   "period": "weeks 23 to 26",
+   "value": "rate not shown: small count",
+   "unit": "band",
+   "source": "data_v2/copilot_usage_export.csv, data/staff.csv",
+   "call": "usage_cut#2"
+  },
+  {
+   "id": "F43",
+   "measure": "headcount",
+   "group": "Finance / role_level: Senior",
+   "period": "weeks 23 to 26",
+   "value": 30,
+   "unit": "people (rounded to 5)",
+   "source": "data/staff.csv",
+   "call": "usage_cut#2"
+  },
+  {
+   "id": "F44",
+   "measure": "weekly active rate",
+   "group": "Finance / role_level: Other (small groups merged)",
+   "period": "weeks 23 to 26",
+   "value": "rate not shown: small count",
+   "unit": "band",
+   "source": "data_v2/copilot_usage_export.csv, data/staff.csv",
+   "call": "usage_cut#2"
+  },
+  {
+   "id": "F45",
+   "measure": "headcount",
+   "group": "Finance / role_level: Other (small groups merged)",
+   "period": "weeks 23 to 26",
+   "value": 20,
+   "unit": "people (rounded to 5)",
+   "source": "data/staff.csv",
+   "call": "usage_cut#2"
+  },
+  {
+   "id": "F46",
+   "measure": "tickets by category: Policy question",
+   "group": "Finance",
+   "period": "weeks 23 to 26",
+   "value": "under 10",
+   "unit": "items (rounded to 5)",
+   "source": "data_v2/helpdesk_tickets.csv",
+   "call": "structured_counts#3"
+  },
+  {
+   "id": "F47",
+   "measure": "tickets by category: Access or licence",
+   "group": "Finance",
+   "period": "weeks 23 to 26",
+   "value": "under 10",
+   "unit": "items (rounded to 5)",
+   "source": "data_v2/helpdesk_tickets.csv",
+   "call": "structured_counts#3"
+  },
+  {
+   "id": "F48",
+   "measure": "tickets by category: Fault",
+   "group": "Finance",
+   "period": "weeks 23 to 26",
+   "value": "under 10",
+   "unit": "items (rounded to 5)",
+   "source": "data_v2/helpdesk_tickets.csv",
+   "call": "structured_counts#3"
+  },
+  {
+   "id": "F49",
+   "measure": "tickets by category: How do I",
+   "group": "Finance",
+   "period": "weeks 23 to 26",
+   "value": "under 10",
+   "unit": "items (rounded to 5)",
+   "source": "data_v2/helpdesk_tickets.csv",
+   "call": "structured_counts#3"
+  },
+  {
+   "id": "F50",
+   "measure": "tickets by category: Other",
+   "group": "Finance",
+   "period": "weeks 23 to 26",
+   "value": "under 10",
+   "unit": "items (rounded to 5)",
+   "source": "data_v2/helpdesk_tickets.csv",
+   "call": "structured_counts#3"
+  },
+  {
+   "id": "F51",
+   "measure": "tickets by category: Output problem",
+   "group": "Finance",
+   "period": "weeks 23 to 26",
+   "value": "under 10",
+   "unit": "items (rounded to 5)",
+   "source": "data_v2/helpdesk_tickets.csv",
+   "call": "structured_counts#3"
+  },
+  {
+   "id": "F52",
+   "measure": "verified net hours (capacity, not cash)",
+   "group": "Firm",
+   "period": "as of 2026-11-29",
+   "value": 3903,
+   "unit": "hours",
+   "source": "data/benefits_log.csv",
+   "call": "value_risk_summary#4"
+  },
+  {
+   "id": "F53",
+   "measure": "cautious scenario",
+   "group": "Firm",
+   "period": "as of 2026-11-29",
+   "value": 1951,
+   "unit": "hours",
+   "source": "data/config.json",
+   "call": "value_risk_summary#4"
+  },
+  {
+   "id": "F54",
+   "measure": "downside scenario",
+   "group": "Firm",
+   "period": "as of 2026-11-29",
+   "value": 975,
+   "unit": "hours",
+   "source": "data/config.json",
+   "call": "value_risk_summary#4"
+  },
+  {
+   "id": "F55",
+   "measure": "unverified claimed hours (not counted)",
+   "group": "UC-004",
+   "period": "as of 2026-11-29",
+   "value": 412,
+   "unit": "hours",
+   "source": "data/benefits_log.csv",
+   "call": "value_risk_summary#4"
+  },
+  {
+   "id": "F56",
+   "measure": "days overdue",
+   "group": "C-007",
+   "period": "as of 2026-11-29",
+   "value": 29,
+   "unit": "days",
+   "source": "data/conditions.csv",
+   "call": "value_risk_summary#4"
+  },
+  {
+   "id": "F57",
+   "measure": "days overdue",
+   "group": "C-015",
+   "period": "as of 2026-11-29",
+   "value": 15,
+   "unit": "days",
+   "source": "data/conditions.csv",
+   "call": "value_risk_summary#4"
+  },
+  {
+   "id": "F58",
+   "measure": "risk score (likelihood x impact)",
+   "group": "R-001",
+   "period": "as of 2026-11-29",
+   "value": 15,
+   "unit": "score",
+   "source": "data/risks.csv",
+   "call": "value_risk_summary#4"
+  },
+  {
+   "id": "F59",
+   "measure": "risk impact",
+   "group": "R-001",
+   "period": "as of 2026-11-29",
+   "value": 5,
+   "unit": "impact on a 1 to 5 scale",
+   "source": "data/risks.csv",
+   "call": "value_risk_summary#4"
+  },
+  {
+   "id": "F60",
+   "measure": "risk score (likelihood x impact)",
+   "group": "R-003",
+   "period": "as of 2026-11-29",
+   "value": 12,
+   "unit": "score",
+   "source": "data/risks.csv",
+   "call": "value_risk_summary#4"
+  },
+  {
+   "id": "F61",
+   "measure": "risk impact",
+   "group": "R-003",
+   "period": "as of 2026-11-29",
+   "value": 4,
+   "unit": "impact on a 1 to 5 scale",
+   "source": "data/risks.csv",
+   "call": "value_risk_summary#4"
+  },
+  {
+   "id": "F62",
+   "measure": "risk score (likelihood x impact)",
+   "group": "R-002",
+   "period": "as of 2026-11-29",
+   "value": 10,
+   "unit": "score",
+   "source": "data/risks.csv",
+   "call": "value_risk_summary#4"
+  },
+  {
+   "id": "F63",
+   "measure": "risk impact",
+   "group": "R-002",
+   "period": "as of 2026-11-29",
+   "value": 5,
+   "unit": "impact on a 1 to 5 scale",
+   "source": "data/risks.csv",
+   "call": "value_risk_summary#4"
+  },
+  {
+   "id": "F64",
+   "measure": "risk threshold",
+   "group": "Firm",
+   "period": "as of 2026-11-29",
+   "value": 12,
+   "unit": "score",
+   "source": "data/config.json",
+   "call": "value_risk_summary#4"
+  },
+  {
+   "id": "F65",
+   "measure": "risk impact override (always listed at this impact or more)",
+   "group": "Firm",
+   "period": "as of 2026-11-29",
+   "value": 5,
+   "unit": "impact on a 1 to 5 scale",
+   "source": "data/config.json",
+   "call": "value_risk_summary#4"
+  },
+  {
+   "id": "F66",
+   "measure": "week_no",
+   "group": "EV-0011",
+   "period": "as recorded",
+   "value": 4,
+   "unit": "number",
+   "source": "data_v2/events.csv",
+   "call": "item_lookup#6"
+  },
+  {
+   "id": "F67",
+   "measure": "event_date",
+   "group": "EV-0011",
+   "period": "as recorded",
+   "value": "2026-06-22",
+   "unit": "date or text",
+   "source": "data_v2/events.csv",
+   "call": "item_lookup#6"
+  },
+  {
+   "id": "F68",
+   "measure": "theme rank: policy_unclear",
+   "group": "Finance / comments",
+   "period": "2026-11",
+   "value": 1,
+   "unit": "rank",
+   "source": "derived/labels_26.csv, data_v2/pulse_comments.csv",
+   "call": "theme_counts#7"
+  },
+  {
+   "id": "F69",
+   "measure": "theme rank: job_worry",
+   "group": "Finance / comments",
+   "period": "2026-11",
+   "value": 2,
+   "unit": "rank",
+   "source": "derived/labels_26.csv, data_v2/pulse_comments.csv",
+   "call": "theme_counts#7"
+  },
+  {
+   "id": "F70",
+   "measure": "theme rank: output_quality_trust",
+   "group": "Finance / comments",
+   "period": "2026-11",
+   "value": 3,
+   "unit": "rank",
+   "source": "derived/labels_26.csv, data_v2/pulse_comments.csv",
+   "call": "theme_counts#7"
+  }
+ ],
+ "insufficient": [],
+ "checked_at": "2026-12-06T17:20:31+00:00"
+}

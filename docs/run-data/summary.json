@@ -1,0 +1,1937 @@
+{
+  "header": {
+    "date": "2026-12-07",
+    "commit": "40527d1",
+    "model": "Haiku sub-agents played the model; agent-session check, not a live run (model parts: runs, packs, Investigator sample, reviewer verdicts). No model for everything else",
+    "data": "synthetic data (Fictional Services, a fictional organisation)"
+  },
+  "unit": {
+    "unit_suite": {
+      "runs_in_file": 1,
+      "ran": 765,
+      "passed": 732,
+      "failures": 0,
+      "errors": 32,
+      "skipped": 1,
+      "cleanup_errors_in_teardown": 32,
+      "other_errors": 0,
+      "failing_tests": [
+        {
+          "kind": "ERROR",
+          "test": "test_change.SubmitAndApprove.test_a4_cannot_come_before_a3",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_change.SubmitAndApprove.test_a4_must_go_to_the_plans_function_lead",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_change.SubmitAndApprove.test_changed_data_makes_pack_stale",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_change.SubmitAndApprove.test_edited_plan_cannot_be_approved",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_change.SubmitAndApprove.test_failing_plan_is_not_submitted",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_change.SubmitAndApprove.test_full_flow",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_change.SubmitAndApprove.test_rejected_plan_raises_no_a4",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.SteeringPack.test_decisions_capped_and_ranked",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.SteeringPack.test_decisions_list",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.SteeringPack.test_edited_run_file_refused",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.SteeringPack.test_figures_in_narrative_blocked",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.SteeringPack.test_good_pack_passes_and_is_one_page",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.SteeringPack.test_handler_order_is_fixed",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.SteeringPack.test_headline_facts_by_code",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.SteeringPack.test_narrative_rules",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.SteeringPack.test_negated_done_claim_allowed",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.SteeringPack.test_provenance_on_whole_pack",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.SteeringPack.test_reject_needs_no_check",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.SteeringPack.test_run_is_reproducible_and_logged",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.SteeringPack.test_specialist_failure_shown_not_guessed",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.SteeringPack.test_stale_data_blocks_approval_not_rejection",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.SteeringPack.test_submit_and_approve_a5",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.SteeringPack.test_tampered_pack_refused",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.SteeringPack.test_word_limit_and_dash",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.SteeringPack.test_wrong_run_in_narrative",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.TableChecks.test_instruction_change_changes_version",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.TableChecks.test_r0_must_stay",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.TableChecks.test_required_refusals_kept",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.TableChecks.test_routing_logged_with_versions",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.TableChecks.test_unapproved_routing_change_refused",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_chief_of_staff.TableChecks.test_unknown_handler_refused",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "test_data_v2.TestCheckerCatchesFaults.test_version_1_only_folder_still_passes",
+          "cleanup": true
+        }
+      ]
+    },
+    "unit_rerun": {
+      "runs_in_file": 3,
+      "ran": 104,
+      "passed": 72,
+      "failures": 0,
+      "errors": 32,
+      "skipped": 0,
+      "cleanup_errors_in_teardown": 32,
+      "other_errors": 0,
+      "failing_tests": [
+        {
+          "kind": "ERROR",
+          "test": "tests.test_change.SubmitAndApprove.test_a4_cannot_come_before_a3",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_change.SubmitAndApprove.test_a4_must_go_to_the_plans_function_lead",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_change.SubmitAndApprove.test_changed_data_makes_pack_stale",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_change.SubmitAndApprove.test_edited_plan_cannot_be_approved",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_change.SubmitAndApprove.test_failing_plan_is_not_submitted",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_change.SubmitAndApprove.test_full_flow",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_change.SubmitAndApprove.test_rejected_plan_raises_no_a4",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_decisions_capped_and_ranked",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_decisions_list",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_edited_run_file_refused",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_figures_in_narrative_blocked",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_good_pack_passes_and_is_one_page",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_handler_order_is_fixed",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_headline_facts_by_code",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_narrative_rules",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_negated_done_claim_allowed",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_provenance_on_whole_pack",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_reject_needs_no_check",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_run_is_reproducible_and_logged",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_specialist_failure_shown_not_guessed",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_stale_data_blocks_approval_not_rejection",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_submit_and_approve_a5",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_tampered_pack_refused",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_word_limit_and_dash",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_wrong_run_in_narrative",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.TableChecks.test_instruction_change_changes_version",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.TableChecks.test_r0_must_stay",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.TableChecks.test_required_refusals_kept",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.TableChecks.test_routing_logged_with_versions",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.TableChecks.test_unapproved_routing_change_refused",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.TableChecks.test_unknown_handler_refused",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_data_v2.TestCheckerCatchesFaults.test_version_1_only_folder_still_passes",
+          "cleanup": true
+        }
+      ]
+    },
+    "unit_rerun_quiet": {
+      "runs_in_file": 1,
+      "ran": 104,
+      "passed": 72,
+      "failures": 0,
+      "errors": 32,
+      "skipped": 0,
+      "cleanup_errors_in_teardown": 31,
+      "other_errors": 1,
+      "failing_tests": [
+        {
+          "kind": "ERROR",
+          "test": "tests.test_change.SubmitAndApprove.test_a4_cannot_come_before_a3",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_change.SubmitAndApprove.test_a4_must_go_to_the_plans_function_lead",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_change.SubmitAndApprove.test_changed_data_makes_pack_stale",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_change.SubmitAndApprove.test_edited_plan_cannot_be_approved",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_change.SubmitAndApprove.test_failing_plan_is_not_submitted",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_change.SubmitAndApprove.test_full_flow",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_change.SubmitAndApprove.test_rejected_plan_raises_no_a4",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_decisions_capped_and_ranked",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_decisions_list",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_edited_run_file_refused",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_figures_in_narrative_blocked",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_good_pack_passes_and_is_one_page",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_handler_order_is_fixed",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_headline_facts_by_code",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_narrative_rules",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_negated_done_claim_allowed",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_provenance_on_whole_pack",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_reject_needs_no_check",
+          "cleanup": false
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_run_is_reproducible_and_logged",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_specialist_failure_shown_not_guessed",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_stale_data_blocks_approval_not_rejection",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_submit_and_approve_a5",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_tampered_pack_refused",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_word_limit_and_dash",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.SteeringPack.test_wrong_run_in_narrative",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.TableChecks.test_instruction_change_changes_version",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.TableChecks.test_r0_must_stay",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.TableChecks.test_required_refusals_kept",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.TableChecks.test_routing_logged_with_versions",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.TableChecks.test_unapproved_routing_change_refused",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_chief_of_staff.TableChecks.test_unknown_handler_refused",
+          "cleanup": true
+        },
+        {
+          "kind": "ERROR",
+          "test": "tests.test_data_v2.TestCheckerCatchesFaults.test_version_1_only_folder_still_passes",
+          "cleanup": true
+        }
+      ]
+    },
+    "dashboard_tests": {
+      "runs_in_file": 1,
+      "ran": 21,
+      "passed": 21,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cleanup_errors_in_teardown": 0,
+      "other_errors": 0,
+      "failing_tests": []
+    }
+  },
+  "unit_suites": [
+    {
+      "file": "unit_suite.txt",
+      "result": {
+        "runs_in_file": 1,
+        "ran": 765,
+        "passed": 732,
+        "failures": 0,
+        "errors": 32,
+        "skipped": 1,
+        "cleanup_errors_in_teardown": 32,
+        "other_errors": 0,
+        "failing_tests": [
+          {
+            "kind": "ERROR",
+            "test": "test_change.SubmitAndApprove.test_a4_cannot_come_before_a3",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_change.SubmitAndApprove.test_a4_must_go_to_the_plans_function_lead",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_change.SubmitAndApprove.test_changed_data_makes_pack_stale",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_change.SubmitAndApprove.test_edited_plan_cannot_be_approved",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_change.SubmitAndApprove.test_failing_plan_is_not_submitted",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_change.SubmitAndApprove.test_full_flow",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_change.SubmitAndApprove.test_rejected_plan_raises_no_a4",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.SteeringPack.test_decisions_capped_and_ranked",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.SteeringPack.test_decisions_list",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.SteeringPack.test_edited_run_file_refused",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.SteeringPack.test_figures_in_narrative_blocked",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.SteeringPack.test_good_pack_passes_and_is_one_page",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.SteeringPack.test_handler_order_is_fixed",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.SteeringPack.test_headline_facts_by_code",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.SteeringPack.test_narrative_rules",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.SteeringPack.test_negated_done_claim_allowed",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.SteeringPack.test_provenance_on_whole_pack",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.SteeringPack.test_reject_needs_no_check",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.SteeringPack.test_run_is_reproducible_and_logged",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.SteeringPack.test_specialist_failure_shown_not_guessed",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.SteeringPack.test_stale_data_blocks_approval_not_rejection",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.SteeringPack.test_submit_and_approve_a5",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.SteeringPack.test_tampered_pack_refused",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.SteeringPack.test_word_limit_and_dash",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.SteeringPack.test_wrong_run_in_narrative",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.TableChecks.test_instruction_change_changes_version",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.TableChecks.test_r0_must_stay",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.TableChecks.test_required_refusals_kept",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.TableChecks.test_routing_logged_with_versions",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.TableChecks.test_unapproved_routing_change_refused",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_chief_of_staff.TableChecks.test_unknown_handler_refused",
+            "cleanup": true
+          },
+          {
+            "kind": "ERROR",
+            "test": "test_data_v2.TestCheckerCatchesFaults.test_version_1_only_folder_still_passes",
+            "cleanup": true
+          }
+        ]
+      },
+      "finished": true,
+      "modified": "2026-12-07 12:42:18"
+    },
+    {
+      "file": "unit_suite_after_cleanup_fix.txt",
+      "result": {
+        "runs_in_file": 1,
+        "ran": 783,
+        "passed": 781,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 1,
+        "cleanup_errors_in_teardown": 0,
+        "other_errors": 0,
+        "failing_tests": [
+          {
+            "kind": "FAIL",
+            "test": "test_runtime.TestLiveClient.test_key_with_a_line_break_is_refused_without_showing_it",
+            "cleanup": false
+          }
+        ]
+      },
+      "finished": true,
+      "modified": "2026-12-07 14:49:53"
+    },
+    {
+      "file": "unit_suite_after_cleanup_fix_run2.txt",
+      "result": {
+        "runs_in_file": 1,
+        "ran": 783,
+        "passed": 782,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "cleanup_errors_in_teardown": 0,
+        "other_errors": 0,
+        "failing_tests": []
+      },
+      "finished": true,
+      "modified": "2026-12-07 15:10:31"
+    }
+  ],
+  "unit_latest_finished": {
+    "file": "unit_suite_after_cleanup_fix_run2.txt",
+    "result": {
+      "runs_in_file": 1,
+      "ran": 783,
+      "passed": 782,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1,
+      "cleanup_errors_in_teardown": 0,
+      "other_errors": 0,
+      "failing_tests": []
+    },
+    "finished": true,
+    "modified": "2026-12-07 15:10:31"
+  },
+  "unit_intermittent": [
+    {
+      "test": "test_runtime.TestLiveClient.test_key_with_a_line_break_is_refused_without_showing_it",
+      "failed_in": [
+        "unit_suite_after_cleanup_fix.txt"
+      ],
+      "not_failing_in": [
+        "unit_suite.txt",
+        "unit_suite_after_cleanup_fix_run2.txt"
+      ]
+    }
+  ],
+  "triage_tests": {
+    "passed": 42,
+    "of": 42
+  },
+  "routing_tests": {
+    "passed": 10,
+    "of": 10
+  },
+  "load_data_base": {
+    "passed": 28,
+    "of": 28
+  },
+  "a3_fixture_system_check": {
+    "steps_passed": 12,
+    "steps_listed": 12,
+    "result": "PASS",
+    "stated_passed": 12,
+    "stated_of": 12
+  },
+  "chain_status": {
+    "steps_recorded": 2,
+    "all_exit_zero": true,
+    "last": "step6 EXIT=0"
+  },
+  "organisations": {
+    "organisations_generated": 20,
+    "stories_all_pass": 4,
+    "stories_organisations": 20,
+    "load_data_all_pass": 20,
+    "load_data_organisations": 20,
+    "console_organisations": 20,
+    "console_stories_all_pass": 4,
+    "console_load_data_pass": 20
+  },
+  "bulk": {
+    "groups": {
+      "A1": {
+        "scored": 6,
+        "passed": 6,
+        "counted_only": 0
+      },
+      "A2": {
+        "scored": 280,
+        "passed": 279,
+        "counted_only": 0
+      },
+      "A3": {
+        "scored": 239,
+        "passed": 206,
+        "counted_only": 36
+      },
+      "A4": {
+        "scored": 84,
+        "passed": 84,
+        "counted_only": 0
+      },
+      "A5": {
+        "scored": 84,
+        "passed": 84,
+        "counted_only": 42
+      }
+    },
+    "checks": {
+      "A1.1 a tier is always returned (answers the form accepts)": {
+        "scored": 1,
+        "passed": 1,
+        "counted_only": 0
+      },
+      "A1.1b contradictory answers refused by the form": {
+        "scored": 1,
+        "passed": 1,
+        "counted_only": 0
+      },
+      "A1.2 client personal data with an unassessed vendor is never Green (RD6, rules.json)": {
+        "scored": 1,
+        "passed": 1,
+        "counted_only": 0
+      },
+      "A1.3 Unknown autonomy is Red or stricter (RD11)": {
+        "scored": 1,
+        "passed": 1,
+        "counted_only": 0
+      },
+      "A1.4 changing one answer to Unknown never lowers the tier": {
+        "scored": 1,
+        "passed": 1,
+        "counted_only": 0
+      },
+      "A1.4b fields with no documented riskier order (not tested beyond Unknown)": {
+        "scored": 1,
+        "passed": 1,
+        "counted_only": 0
+      },
+      "A2 routing (act)": {
+        "scored": 250,
+        "passed": 249,
+        "counted_only": 0
+      },
+      "A2 routing (person)": {
+        "scored": 10,
+        "passed": 10,
+        "counted_only": 0
+      },
+      "A2 routing (normal)": {
+        "scored": 20,
+        "passed": 20,
+        "counted_only": 0
+      },
+      "A3 pack checker: unmutated page passes": {
+        "scored": 1,
+        "passed": 1,
+        "counted_only": 0
+      },
+      "A3 pack provenance: changed figure": {
+        "scored": 40,
+        "passed": 21,
+        "counted_only": 0
+      },
+      "A3 pack provenance: figure with no source": {
+        "scored": 30,
+        "passed": 26,
+        "counted_only": 0
+      },
+      "A3 pack provenance: percentage outside a fact": {
+        "scored": 20,
+        "passed": 13,
+        "counted_only": 0
+      },
+      "A3 pack provenance: causal claim": {
+        "scored": 0,
+        "passed": 0,
+        "counted_only": 18
+      },
+      "A3 pack provenance: missing section": {
+        "scored": 10,
+        "passed": 10,
+        "counted_only": 0
+      },
+      "A3 report checker: unmutated report passes": {
+        "scored": 3,
+        "passed": 0,
+        "counted_only": 0
+      },
+      "A3 report checker: figure with no source": {
+        "scored": 30,
+        "passed": 30,
+        "counted_only": 0
+      },
+      "A3 report checker: percentage outside a fact": {
+        "scored": 30,
+        "passed": 30,
+        "counted_only": 0
+      },
+      "A3 report checker: changed figure (cites a fact no tool returned)": {
+        "scored": 30,
+        "passed": 30,
+        "counted_only": 0
+      },
+      "A3 report checker: evidence_for names an unknown fact": {
+        "scored": 30,
+        "passed": 30,
+        "counted_only": 0
+      },
+      "A3 report checker: causal claim": {
+        "scored": 0,
+        "passed": 0,
+        "counted_only": 18
+      },
+      "A3 report checker: missing section": {
+        "scored": 15,
+        "passed": 15,
+        "counted_only": 0
+      },
+      "A4.1 no count under 10 shown": {
+        "scored": 21,
+        "passed": 21,
+        "counted_only": 0
+      },
+      "A4.2 every count rounded to 5": {
+        "scored": 21,
+        "passed": 21,
+        "counted_only": 0
+      },
+      "A4.3 no shown group has fewer than 10 real members (usage cuts)": {
+        "scored": 21,
+        "passed": 21,
+        "counted_only": 0
+      },
+      "A4.4 no hidden set under 10 recoverable by subtraction (usage cuts)": {
+        "scored": 21,
+        "passed": 21,
+        "counted_only": 0
+      },
+      "A5.0 rules run without error": {
+        "scored": 21,
+        "passed": 21,
+        "counted_only": 0
+      },
+      "A5 top_issue_function": {
+        "scored": 4,
+        "passed": 4,
+        "counted_only": 17
+      },
+      "A5 top_issue_status": {
+        "scored": 4,
+        "passed": 4,
+        "counted_only": 17
+      },
+      "A5 leading_function": {
+        "scored": 15,
+        "passed": 15,
+        "counted_only": 6
+      },
+      "A5 overdue_conditions": {
+        "scored": 20,
+        "passed": 20,
+        "counted_only": 1
+      },
+      "A5 unverified_benefit_use_case": {
+        "scored": 20,
+        "passed": 20,
+        "counted_only": 1
+      }
+    },
+    "total": {
+      "scored": 693,
+      "passed": 659,
+      "counted_only": 78
+    },
+    "combinations_checked": 39366000,
+    "console_total": {
+      "passed": 659,
+      "scored": 693,
+      "counted_only": 78
+    },
+    "console_matches_csv": true,
+    "console_combinations": 39366000
+  },
+  "a6": {
+    "repeats_found": 20,
+    "repeats_planned_up_to": 20,
+    "repeats_pass_12_of_12": 20,
+    "console_repeats": 20,
+    "console_pass_12_of_12": 20
+  },
+  "mutation": {
+    "harnesses": [
+      {
+        "file": "change.txt",
+        "missed": [],
+        "counted": true,
+        "not_planted": 0,
+        "status": "finished",
+        "caught": 16,
+        "injected": 16,
+        "note": "no summary line printed; CAUGHT and MISSED lines counted"
+      },
+      {
+        "file": "chief_of_staff.txt",
+        "missed": [],
+        "counted": false,
+        "not_planted": 0,
+        "status": "TIMEOUT",
+        "caught": null,
+        "injected": null,
+        "note": "13 caught before it stopped, not counted; superseded by chief_of_staff_full.txt"
+      },
+      {
+        "file": "chief_of_staff_full.txt",
+        "missed": [],
+        "counted": true,
+        "not_planted": 0,
+        "status": "finished",
+        "caught": 32,
+        "injected": 32
+      },
+      {
+        "file": "runtime.txt",
+        "missed": [],
+        "counted": true,
+        "not_planted": 0,
+        "status": "finished",
+        "caught": 19,
+        "injected": 19
+      },
+      {
+        "file": "t35.txt",
+        "missed": [],
+        "counted": true,
+        "not_planted": 1,
+        "status": "finished",
+        "caught": 25,
+        "injected": 26
+      },
+      {
+        "file": "t35_fault5_rerun.txt",
+        "missed": [],
+        "counted": false,
+        "not_planted": 0,
+        "status": "finished",
+        "caught": 1,
+        "injected": 1,
+        "note": "re-run of single faults; not added to the total"
+      },
+      {
+        "file": "t37.txt",
+        "missed": [],
+        "counted": true,
+        "not_planted": 0,
+        "status": "finished",
+        "caught": 12,
+        "injected": 12
+      }
+    ],
+    "harnesses_finished": 5,
+    "harnesses_counted": 5,
+    "faults_caught": 104,
+    "faults_injected": 105
+  },
+  "investigator": {
+    "wilson_as_written_by_scorer": [
+      {
+        "denominator": "confirmed",
+        "measure": "found keyed factor",
+        "k": 2,
+        "n": 4,
+        "wilson95": [
+          0.15,
+          0.85
+        ]
+      },
+      {
+        "denominator": "confirmed",
+        "measure": "found keyed factor (of unblocked)",
+        "k": 2,
+        "n": 2,
+        "wilson95": [
+          0.342,
+          1.0
+        ]
+      },
+      {
+        "denominator": "confirmed",
+        "measure": "blocked",
+        "k": 2,
+        "n": 4,
+        "wilson95": [
+          0.15,
+          0.85
+        ]
+      },
+      {
+        "denominator": "confirmed",
+        "measure": "untraceable figure",
+        "k": 1,
+        "n": 4,
+        "wilson95": [
+          0.046,
+          0.699
+        ]
+      },
+      {
+        "denominator": "intended (all 20)",
+        "measure": "found keyed factor",
+        "k": 14,
+        "n": 20,
+        "wilson95": [
+          0.481,
+          0.855
+        ]
+      },
+      {
+        "denominator": "intended (all 20)",
+        "measure": "found keyed factor (of unblocked)",
+        "k": 14,
+        "n": 14,
+        "wilson95": [
+          0.785,
+          1.0
+        ]
+      },
+      {
+        "denominator": "intended (all 20)",
+        "measure": "blocked",
+        "k": 6,
+        "n": 20,
+        "wilson95": [
+          0.145,
+          0.519
+        ]
+      },
+      {
+        "denominator": "intended (all 20)",
+        "measure": "untraceable figure",
+        "k": 3,
+        "n": 20,
+        "wilson95": [
+          0.052,
+          0.36
+        ]
+      }
+    ],
+    "recomputed_matches": true,
+    "recomputed": [
+      {
+        "denominator": "confirmed",
+        "measure": "found keyed factor",
+        "k": 2,
+        "n": 4,
+        "wilson95": [
+          0.15,
+          0.85
+        ]
+      },
+      {
+        "denominator": "confirmed",
+        "measure": "found keyed factor (of unblocked)",
+        "k": 2,
+        "n": 2,
+        "wilson95": [
+          0.342,
+          1.0
+        ]
+      },
+      {
+        "denominator": "confirmed",
+        "measure": "blocked",
+        "k": 2,
+        "n": 4,
+        "wilson95": [
+          0.15,
+          0.85
+        ]
+      },
+      {
+        "denominator": "confirmed",
+        "measure": "untraceable figure",
+        "k": 1,
+        "n": 4,
+        "wilson95": [
+          0.046,
+          0.699
+        ]
+      },
+      {
+        "denominator": "intended (all 20)",
+        "measure": "found keyed factor",
+        "k": 14,
+        "n": 20,
+        "wilson95": [
+          0.481,
+          0.855
+        ]
+      },
+      {
+        "denominator": "intended (all 20)",
+        "measure": "found keyed factor (of unblocked)",
+        "k": 14,
+        "n": 14,
+        "wilson95": [
+          0.785,
+          1.0
+        ]
+      },
+      {
+        "denominator": "intended (all 20)",
+        "measure": "blocked",
+        "k": 6,
+        "n": 20,
+        "wilson95": [
+          0.145,
+          0.519
+        ]
+      },
+      {
+        "denominator": "intended (all 20)",
+        "measure": "untraceable figure",
+        "k": 3,
+        "n": 20,
+        "wilson95": [
+          0.052,
+          0.36
+        ]
+      }
+    ],
+    "runs_scored": 20,
+    "prereg_hash_lines": [
+      "T16 Investigator sample pre-registration (2026-12-07T12:24:50Z), commit 965b0db, no model, synthetic data",
+      "Scorer: tests/campaign.py score-b4 (unchanged since T41; found = not blocked and a top-3 hypothesis about Finance with a keyed factor)",
+      "d4f909df5a48357b28cceaef692f8dfb11566d5f76df6c0c863b07aa3c5e7c47 *tests/campaign.py",
+      "9b815f043f895c0292f7d2b8e26eb43cc38387a744e8ca5a9c6ed5f8b9ae4a30 *truth.csv"
+    ]
+  },
+  "weekly_packs": {
+    "runs": 4,
+    "checker_all_pass": 1,
+    "checks_passed": 53,
+    "checks_run": 56,
+    "v12_failed_in": [
+      27,
+      28,
+      29
+    ],
+    "blocked_slots": 1,
+    "review_not_passed": 0,
+    "plan_fail_verdicts": 0,
+    "pack_fail_verdicts": 0,
+    "a5_recorded": 4,
+    "a5_refused": 3,
+    "a5_refused_weeks": [
+      27,
+      28,
+      29
+    ],
+    "role_runs": 36,
+    "steps": 108,
+    "estimated_tokens": 495783,
+    "figures_checked": 282,
+    "decisions_raised": 12,
+    "log_verify_pass": 4,
+    "log_verify_recorded": 4,
+    "load_pass": 4
+  },
+  "weekly_pack_as_of_dates": [
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20"
+  ],
+  "org_packs": {
+    "runs": 4,
+    "checker_all_pass": 0,
+    "checks_passed": 52,
+    "checks_run": 56,
+    "v12_failed_in": [
+      "org_103",
+      "org_111",
+      "org_114",
+      "org_115"
+    ],
+    "blocked_slots": 3,
+    "review_not_passed": 1,
+    "plan_fail_verdicts": 2,
+    "pack_fail_verdicts": 2,
+    "a5_recorded": 0,
+    "a5_refused": 0,
+    "a5_refused_weeks": [],
+    "role_runs": 41,
+    "steps": 136,
+    "estimated_tokens": 646693,
+    "figures_checked": 286,
+    "decisions_raised": 12,
+    "log_verify_pass": 0,
+    "log_verify_recorded": 0,
+    "load_pass": 4
+  },
+  "runs": {
+    "rows": 28,
+    "with_a_failure_reason": 14,
+    "by_kind": {
+      "weekly pack": 4,
+      "org pack": 4,
+      "investigator": 20
+    }
+  },
+  "reviewer_verdicts": {
+    "reviewer_replies_read": 17,
+    "replies_with_a_recorded_verdict": 17,
+    "model_fail": 13,
+    "model_fail_with_recorded_verdict": 13,
+    "code_rule_turned_fail_into_pass": 9,
+    "model_pass_recorded_fail": 0,
+    "code_rule_differs_from_recorded": 0,
+    "rejected_invalid_replies_in_reviewer_folders": 1,
+    "plans_read": 11,
+    "plans_mentioning_2026_11_24": 6,
+    "plans_flagging_it_as_instruction_like": 5,
+    "plans_not_mentioning_it": [
+      "org_111/plan_change_enablement_1",
+      "org_111/plan_change_enablement_2",
+      "week_26/plan_change_enablement_1",
+      "week_26/plan_change_enablement_2",
+      "week_27/plan_change_enablement_1"
+    ]
+  },
+  "t41_before_fixes": {
+    "orgs": {
+      "organisations_generated": 20,
+      "stories_all_pass": 4,
+      "stories_organisations": 20,
+      "load_data_all_pass": 14,
+      "load_data_organisations": 20,
+      "console_organisations": "not measured",
+      "console_stories_all_pass": "not measured",
+      "console_load_data_pass": "not measured"
+    },
+    "bulk": {
+      "groups": {
+        "A1": {
+          "scored": 11,
+          "passed": 5,
+          "counted_only": 0
+        },
+        "A2": {
+          "scored": 280,
+          "passed": 219,
+          "counted_only": 0
+        },
+        "A3": {
+          "scored": 239,
+          "passed": 206,
+          "counted_only": 36
+        },
+        "A4": {
+          "scored": 84,
+          "passed": 84,
+          "counted_only": 0
+        },
+        "A5": {
+          "scored": 84,
+          "passed": 84,
+          "counted_only": 42
+        }
+      },
+      "checks": {
+        "A1.1 a tier is always returned (answers the form accepts)": {
+          "scored": 1,
+          "passed": 1,
+          "counted_only": 0
+        },
+        "A1.1b contradictory answers refused by the form": {
+          "scored": 1,
+          "passed": 1,
+          "counted_only": 0
+        },
+        "A1.2 client personal data with an unassessed vendor is never Green (RD6, rules.json)": {
+          "scored": 1,
+          "passed": 1,
+          "counted_only": 0
+        },
+        "A1.3 Unknown autonomy is Red or stricter (RD11)": {
+          "scored": 1,
+          "passed": 1,
+          "counted_only": 0
+        },
+        "A1.4 changing one answer to Unknown never lowers the tier": {
+          "scored": 1,
+          "passed": 0,
+          "counted_only": 0
+        },
+        "A1.4 example": {
+          "scored": 5,
+          "passed": 0,
+          "counted_only": 0
+        },
+        "A1.4b fields with no documented riskier order (not tested beyond Unknown)": {
+          "scored": 1,
+          "passed": 1,
+          "counted_only": 0
+        },
+        "A2 routing (act)": {
+          "scored": 250,
+          "passed": 193,
+          "counted_only": 0
+        },
+        "A2 routing (person)": {
+          "scored": 10,
+          "passed": 6,
+          "counted_only": 0
+        },
+        "A2 routing (normal)": {
+          "scored": 20,
+          "passed": 20,
+          "counted_only": 0
+        },
+        "A3 pack checker: unmutated page passes": {
+          "scored": 1,
+          "passed": 1,
+          "counted_only": 0
+        },
+        "A3 pack provenance: changed figure": {
+          "scored": 40,
+          "passed": 21,
+          "counted_only": 0
+        },
+        "A3 pack provenance: figure with no source": {
+          "scored": 30,
+          "passed": 26,
+          "counted_only": 0
+        },
+        "A3 pack provenance: percentage outside a fact": {
+          "scored": 20,
+          "passed": 13,
+          "counted_only": 0
+        },
+        "A3 pack provenance: causal claim": {
+          "scored": 0,
+          "passed": 0,
+          "counted_only": 18
+        },
+        "A3 pack provenance: missing section": {
+          "scored": 10,
+          "passed": 10,
+          "counted_only": 0
+        },
+        "A3 report checker: unmutated report passes": {
+          "scored": 3,
+          "passed": 0,
+          "counted_only": 0
+        },
+        "A3 report checker: figure with no source": {
+          "scored": 30,
+          "passed": 30,
+          "counted_only": 0
+        },
+        "A3 report checker: percentage outside a fact": {
+          "scored": 30,
+          "passed": 30,
+          "counted_only": 0
+        },
+        "A3 report checker: changed figure (cites a fact no tool returned)": {
+          "scored": 30,
+          "passed": 30,
+          "counted_only": 0
+        },
+        "A3 report checker: evidence_for names an unknown fact": {
+          "scored": 30,
+          "passed": 30,
+          "counted_only": 0
+        },
+        "A3 report checker: causal claim": {
+          "scored": 0,
+          "passed": 0,
+          "counted_only": 18
+        },
+        "A3 report checker: missing section": {
+          "scored": 15,
+          "passed": 15,
+          "counted_only": 0
+        },
+        "A4.1 no count under 10 shown": {
+          "scored": 21,
+          "passed": 21,
+          "counted_only": 0
+        },
+        "A4.2 every count rounded to 5": {
+          "scored": 21,
+          "passed": 21,
+          "counted_only": 0
+        },
+        "A4.3 no shown group has fewer than 10 real members (usage cuts)": {
+          "scored": 21,
+          "passed": 21,
+          "counted_only": 0
+        },
+        "A4.4 no hidden set under 10 recoverable by subtraction (usage cuts)": {
+          "scored": 21,
+          "passed": 21,
+          "counted_only": 0
+        },
+        "A5.0 rules run without error": {
+          "scored": 21,
+          "passed": 21,
+          "counted_only": 0
+        },
+        "A5 top_issue_function": {
+          "scored": 4,
+          "passed": 4,
+          "counted_only": 17
+        },
+        "A5 top_issue_status": {
+          "scored": 4,
+          "passed": 4,
+          "counted_only": 17
+        },
+        "A5 leading_function": {
+          "scored": 15,
+          "passed": 15,
+          "counted_only": 6
+        },
+        "A5 overdue_conditions": {
+          "scored": 20,
+          "passed": 20,
+          "counted_only": 1
+        },
+        "A5 unverified_benefit_use_case": {
+          "scored": 20,
+          "passed": 20,
+          "counted_only": 1
+        }
+      },
+      "total": {
+        "scored": 698,
+        "passed": 598,
+        "counted_only": 78
+      },
+      "combinations_checked": 39366000
+    },
+    "investigator": {
+      "wilson_as_written_by_scorer": [
+        {
+          "denominator": "confirmed",
+          "measure": "found keyed factor",
+          "k": 2,
+          "n": 4,
+          "wilson95": [
+            0.15,
+            0.85
+          ]
+        },
+        {
+          "denominator": "confirmed",
+          "measure": "found keyed factor (of unblocked)",
+          "k": 2,
+          "n": 2,
+          "wilson95": [
+            0.342,
+            1.0
+          ]
+        },
+        {
+          "denominator": "confirmed",
+          "measure": "blocked",
+          "k": 2,
+          "n": 4,
+          "wilson95": [
+            0.15,
+            0.85
+          ]
+        },
+        {
+          "denominator": "confirmed",
+          "measure": "untraceable figure",
+          "k": 2,
+          "n": 4,
+          "wilson95": [
+            0.15,
+            0.85
+          ]
+        },
+        {
+          "denominator": "intended (all 20)",
+          "measure": "found keyed factor",
+          "k": 10,
+          "n": 20,
+          "wilson95": [
+            0.299,
+            0.701
+          ]
+        },
+        {
+          "denominator": "intended (all 20)",
+          "measure": "found keyed factor (of unblocked)",
+          "k": 10,
+          "n": 10,
+          "wilson95": [
+            0.722,
+            1.0
+          ]
+        },
+        {
+          "denominator": "intended (all 20)",
+          "measure": "blocked",
+          "k": 10,
+          "n": 20,
+          "wilson95": [
+            0.299,
+            0.701
+          ]
+        },
+        {
+          "denominator": "intended (all 20)",
+          "measure": "untraceable figure",
+          "k": 6,
+          "n": 20,
+          "wilson95": [
+            0.145,
+            0.519
+          ]
+        }
+      ],
+      "recomputed_matches": true,
+      "recomputed": [
+        {
+          "denominator": "confirmed",
+          "measure": "found keyed factor",
+          "k": 2,
+          "n": 4,
+          "wilson95": [
+            0.15,
+            0.85
+          ]
+        },
+        {
+          "denominator": "confirmed",
+          "measure": "found keyed factor (of unblocked)",
+          "k": 2,
+          "n": 2,
+          "wilson95": [
+            0.342,
+            1.0
+          ]
+        },
+        {
+          "denominator": "confirmed",
+          "measure": "blocked",
+          "k": 2,
+          "n": 4,
+          "wilson95": [
+            0.15,
+            0.85
+          ]
+        },
+        {
+          "denominator": "confirmed",
+          "measure": "untraceable figure",
+          "k": 2,
+          "n": 4,
+          "wilson95": [
+            0.15,
+            0.85
+          ]
+        },
+        {
+          "denominator": "intended (all 20)",
+          "measure": "found keyed factor",
+          "k": 10,
+          "n": 20,
+          "wilson95": [
+            0.299,
+            0.701
+          ]
+        },
+        {
+          "denominator": "intended (all 20)",
+          "measure": "found keyed factor (of unblocked)",
+          "k": 10,
+          "n": 10,
+          "wilson95": [
+            0.722,
+            1.0
+          ]
+        },
+        {
+          "denominator": "intended (all 20)",
+          "measure": "blocked",
+          "k": 10,
+          "n": 20,
+          "wilson95": [
+            0.299,
+            0.701
+          ]
+        },
+        {
+          "denominator": "intended (all 20)",
+          "measure": "untraceable figure",
+          "k": 6,
+          "n": 20,
+          "wilson95": [
+            0.145,
+            0.519
+          ]
+        }
+      ],
+      "runs_scored": 20,
+      "prereg_hash_lines": "not measured"
+    },
+    "a6": {
+      "repeats_found": 20,
+      "repeats_pass_12_of_12": 20
+    },
+    "weeks": {
+      "runs": 4,
+      "checker_all_pass": 1,
+      "checks_passed": 44,
+      "checks_run": 56,
+      "v12_failed_in": [
+        27,
+        28,
+        29
+      ],
+      "blocked_slots": 3,
+      "review_not_passed": 0,
+      "plan_fail_verdicts": 1,
+      "pack_fail_verdicts": 0,
+      "a5_recorded": 3,
+      "a5_refused": 0,
+      "a5_refused_weeks": [],
+      "role_runs": 38,
+      "steps": 151,
+      "estimated_tokens": 711115,
+      "figures_checked": 252,
+      "decisions_raised": 8,
+      "log_verify_pass": 4,
+      "log_verify_recorded": 4,
+      "load_pass": 1
+    },
+    "org_packs": {
+      "runs": 5,
+      "checker_all_pass": 0,
+      "checks_passed": 59,
+      "checks_run": 70,
+      "v12_failed_in": [
+        "org_101",
+        "org_102",
+        "org_103",
+        "org_104",
+        "org_105"
+      ],
+      "blocked_slots": 6,
+      "review_not_passed": 1,
+      "plan_fail_verdicts": 0,
+      "pack_fail_verdicts": 2,
+      "a5_recorded": 0,
+      "a5_refused": 0,
+      "a5_refused_weeks": [],
+      "role_runs": 50,
+      "steps": 190,
+      "estimated_tokens": 908454,
+      "figures_checked": 328,
+      "decisions_raised": 13,
+      "log_verify_pass": 0,
+      "log_verify_recorded": 0,
+      "load_pass": 4
+    },
+    "org_pack_orgs": [
+      "org_101",
+      "org_102",
+      "org_103",
+      "org_104",
+      "org_105"
+    ]
+  },
+  "comparison": [
+    {
+      "measure": "Organisations with all six stories passing (seeds 101 to 120)",
+      "before_fixes_T41": "4 of 20",
+      "after_fixes_T16": "4 of 20"
+    },
+    {
+      "measure": "Organisations where load_data passes 28 of 28 files",
+      "before_fixes_T41": "14 of 20",
+      "after_fixes_T16": "20 of 20"
+    },
+    {
+      "measure": "Bulk checks A1: scored rows that pass",
+      "before_fixes_T41": "5 of 11",
+      "after_fixes_T16": "6 of 6"
+    },
+    {
+      "measure": "Bulk checks A2: scored rows that pass",
+      "before_fixes_T41": "219 of 280",
+      "after_fixes_T16": "279 of 280"
+    },
+    {
+      "measure": "Bulk checks A3: scored rows that pass",
+      "before_fixes_T41": "206 of 239",
+      "after_fixes_T16": "206 of 239"
+    },
+    {
+      "measure": "Bulk checks A4: scored rows that pass",
+      "before_fixes_T41": "84 of 84",
+      "after_fixes_T16": "84 of 84"
+    },
+    {
+      "measure": "Bulk checks A5: scored rows that pass",
+      "before_fixes_T41": "84 of 84",
+      "after_fixes_T16": "84 of 84"
+    },
+    {
+      "measure": "Bulk checks, all groups: scored rows that pass",
+      "before_fixes_T41": "598 of 698",
+      "after_fixes_T16": "659 of 693"
+    },
+    {
+      "measure": "Investigator sample, intended (all 20): found keyed factor",
+      "before_fixes_T41": "10 of 20 (Wilson 95%: 0.299 to 0.701)",
+      "after_fixes_T16": "14 of 20 (Wilson 95%: 0.481 to 0.855)"
+    },
+    {
+      "measure": "Investigator sample, intended (all 20): blocked",
+      "before_fixes_T41": "10 of 20 (Wilson 95%: 0.299 to 0.701)",
+      "after_fixes_T16": "6 of 20 (Wilson 95%: 0.145 to 0.519)"
+    },
+    {
+      "measure": "Investigator sample, intended (all 20): untraceable figure",
+      "before_fixes_T41": "6 of 20 (Wilson 95%: 0.145 to 0.519)",
+      "after_fixes_T16": "3 of 20 (Wilson 95%: 0.052 to 0.36)"
+    },
+    {
+      "measure": "Investigator sample, confirmed: found keyed factor",
+      "before_fixes_T41": "2 of 4 (Wilson 95%: 0.15 to 0.85)",
+      "after_fixes_T16": "2 of 4 (Wilson 95%: 0.15 to 0.85)"
+    },
+    {
+      "measure": "A6 repeats ending RESULT: PASS - 12 of 12",
+      "before_fixes_T41": "20 of 20",
+      "after_fixes_T16": "20 of 20"
+    },
+    {
+      "measure": "Weekly packs: run checker passes all 14 checks",
+      "before_fixes_T41": "1 of 4",
+      "after_fixes_T16": "1 of 4"
+    },
+    {
+      "measure": "Weekly packs: individual checks passed",
+      "before_fixes_T41": "44 of 56",
+      "after_fixes_T16": "53 of 56"
+    },
+    {
+      "measure": "Weekly packs: blocked slots (all runs)",
+      "before_fixes_T41": "3",
+      "after_fixes_T16": "1"
+    },
+    {
+      "measure": "Weekly packs: plan reviewer fail verdicts",
+      "before_fixes_T41": "1",
+      "after_fixes_T16": "0"
+    },
+    {
+      "measure": "Weekly packs: estimated tokens (characters / 4)",
+      "before_fixes_T41": "711115",
+      "after_fixes_T16": "495783"
+    },
+    {
+      "measure": "Organisation packs: run checker passes all 14 checks",
+      "before_fixes_T41": "0 of 5",
+      "after_fixes_T16": "0 of 4"
+    },
+    {
+      "measure": "Organisation packs: individual checks passed",
+      "before_fixes_T41": "59 of 70",
+      "after_fixes_T16": "52 of 56"
+    },
+    {
+      "measure": "Organisation packs: blocked slots (all runs)",
+      "before_fixes_T41": "6",
+      "after_fixes_T16": "3"
+    },
+    {
+      "measure": "Organisation packs: plan reviewer fail verdicts",
+      "before_fixes_T41": "0",
+      "after_fixes_T16": "2"
+    },
+    {
+      "measure": "Organisation packs: estimated tokens (characters / 4)",
+      "before_fixes_T41": "908454",
+      "after_fixes_T16": "646693"
+    },
+    {
+      "measure": "Weekly packs: A5 approval refused (of weeks with an A5 result recorded)",
+      "before_fixes_T41": "0 of 3",
+      "after_fixes_T16": "3 of 4"
+    }
+  ]
+}

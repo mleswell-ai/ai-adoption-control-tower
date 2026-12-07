@@ -1,0 +1,22 @@
+{
+ "run_id": "RUN-1ddbfffdea0c",
+ "parent_run_id": null,
+ "agent": "change_enablement",
+ "task": "{\"feedback\": {\"check_problems\": [\"Managers message: anything on jobs, roles or redundancy must be the placeholder '[What has and has not been decided about roles - sponsor to confirm in writing before this is sent]', filled from the sponsor's written text at A4: '- Do: Make time for team practice, and hold job conversations only after the sponsor's wri'\"]}, \"function\": \"Finance\", \"request\": \"Draft an intervention plan\", \"role_levels\": null}",
+ "mode": "live",
+ "model": "claude-sonnet-5-5",
+ "tools": [
+  "evidence_pack",
+  "theme_counts",
+  "past_decision_reasons"
+ ],
+ "prompt_hash": "b50444620145",
+ "config_version": "2.0-t37",
+ "started_at": "2026-12-06T17:20:38.829193Z",
+ "limits": {
+  "max_steps": 5,
+  "max_seconds": 3600.0,
+  "max_tokens": 150000,
+  "max_output_tokens": 4000
+ }
+}

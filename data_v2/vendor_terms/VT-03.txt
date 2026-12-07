@@ -1,0 +1,23 @@
+Shortlist Engine Ltd (fictional) - Customer Terms of Service (synthetic document for Fictional Services)
+Version 3.1
+
+1. Definitions and scope
+Either party may terminate this Agreement on ninety (90) days' written notice to the other party.
+Either party may terminate this Agreement with immediate effect if the other party commits a material breach which is not remedied within thirty (30) days of written notice.
+
+2. Customer data and model training
+Inputs submitted to the Services may be reviewed and used by the Supplier and its affiliates for the purposes of service improvement, including the training of artificial intelligence models, unless the Customer has enabled the data exclusion setting in its administrator console.
+
+3. Retention and deletion
+Following termination, the Supplier may continue to hold Customer Data in backup systems for such period as is consistent with its standard retention schedule, which may exceed two (2) years.
+
+4. Where data is processed
+Customer Data may be processed in any country in which the Supplier or its sub-processors maintain facilities, including the United States.
+
+5. Sub-processors
+The Customer gives general authorisation for the Supplier to appoint third-party service providers as required from time to time.
+
+6. General
+Nothing in this Agreement limits or excludes liability for death or personal injury caused by negligence, or for fraud or fraudulent misrepresentation.
+Standard support is available between 09:00 and 17:30 UK time on Business Days, excluding bank holidays in England.
+Neither party shall be in breach of this Agreement nor liable for delay in performing its obligations if such delay results from events beyond its reasonable control.

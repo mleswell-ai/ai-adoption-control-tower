@@ -1,0 +1,22 @@
+{
+ "status": "passed",
+ "findings": [],
+ "check_problems": [],
+ "rounds": 1,
+ "drafts": 1,
+ "verdicts": [
+  "pass"
+ ],
+ "reviewer_runs": [
+  {
+   "role": "pack_reviewer_1",
+   "run_id": "RUN-4ff7cc98c7ac",
+   "verdict": "pass",
+   "findings": [],
+   "error": ""
+  }
+ ],
+ "error": "",
+ "pack_run_id": "RUN-c07dc1c98d07",
+ "base_run_id": "RUN-9ef0ba4a509f"
+}

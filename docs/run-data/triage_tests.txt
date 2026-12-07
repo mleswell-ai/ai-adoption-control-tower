@@ -1,0 +1,44 @@
+﻿TC01  PASS  Red           Journal entry anomaly spotter
+TC02  PASS  Red           Client tax query auto-responder
+TC03  PASS  Green         Market scan summaries
+TC04  PASS  Amber         Clause comparison tool
+TC05  PASS  Green         Supplier invoice coding
+TC06  PASS  Red           Expense claim checker
+TC07  PASS  Not permitted CV shortlisting assistant
+TC08  PASS  Green         Policy question chatbot
+TC09  PASS  Amber         Ticket triage
+TC10  PASS  Green         Security alert summaries
+TC11  PASS  Amber         Social post drafts
+TC12  PASS  Not permitted Client sentiment from feedback
+TC13  PASS  Amber         Audit planning checklist builder
+TC14  PASS  Green         Legislation change alerts
+TC15  PASS  Amber         Staff interview transcript analysis
+TC16  PASS  Amber         Matter time narrative tidy-up
+TC17  PASS  Not permitted Sickness absence pattern alerts
+TC18  PASS  Green         Cash flow forecast narrative
+TC19  PASS  Amber         Contract summariser
+TC20  PASS  Amber         Client email first drafts
+TC21  PASS  Not permitted Free chatbot for a client board pack
+TC22  PASS  Amber         Free chatbot to brainstorm event themes
+TC23  PASS  Not permitted Free chatbot for internal budget notes
+TC24  PASS  Not permitted Automatic tax return filing
+TC25  PASS  Not permitted Audit report first drafts
+TC26  PASS  Red           Performance review summaries
+TC27  PASS  Red           Access rights agent
+TC28  PASS  Not permitted Supplier payment agent from a new vendor
+TC29  PASS  Red           Public website FAQ chatbot
+TC30  PASS  Not permitted Leave request triage
+TC31  PASS  Red           Occupational health referral letters
+TC32  PASS  Red           Internal meeting transcription by an assessed supplier
+TC33  PASS  Amber         Bank reconciliation matching
+TC34  PASS  Amber         Audit analytics with an assessed supplier
+TC35  PASS  Amber         Proposal drafting, client data unsure
+TC36  PASS  Red           Firm-wide email drafting
+TC37  PASS  Green         Brand style checker
+TC38  PASS  Amber         Know-how search from a new vendor
+TC39  PASS  Red           Wellbeing check-in summariser
+TC40  PASS  Red           Copilot usage dashboard by person
+TC41  PASS  Red           Purchase order agent, autonomy unsure
+TC42  PASS  Not permitted Licence reassignment agent from a new vendor, autonomy unsure
+
+42 of 42 passed. Expected tiers: {'Red': 12, 'Green': 7, 'Amber': 13, 'Not permitted': 10}. Borderline cases: 13. Rules version 1.1.

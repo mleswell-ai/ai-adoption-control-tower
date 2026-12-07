@@ -1,0 +1,23 @@
+date 2026-12-07, no model, synthetic data, commit: see RESULTS.md
+CAUGHT allowed-list check removed
+CAUGHT read-only check removed
+CAUGHT last-step tool use not switched off
+CAUGHT token budget removed
+CAUGHT pre-call time check removed
+CAUGHT tools run on last step
+CAUGHT replay fingerprint check removed
+CAUGHT outbound check removed
+CAUGHT spend cap retried
+CAUGHT time-outs retried without limit
+CAUGHT retries unbounded
+CAUGHT staff-ID redaction removed
+CAUGHT key redaction removed
+CAUGHT spend cap does not stop launches
+CAUGHT queued runs start after a spend cap
+CAUGHT key shape check removed
+CAUGHT spend cap not recognised
+CAUGHT thinking blocks dropped
+CAUGHT purge keeps content
+19 of 19 deliberate faults caught
+
+[COMPLETED] exit code 0, run time 1759 s

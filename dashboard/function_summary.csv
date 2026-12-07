@@ -1,0 +1,9 @@
+as_of_date,function,headcount,weekly_active_pct,previous_active_pct,change_points,gap_to_rest_points,status,stalling_since_week,confidence,worry,feel_safe,see_value,pulse_responses,capability_baseline_pass_pct,capability_month6_pass_pct,licence_cost_quarter_gbp_synthetic,verified_net_hours,capacity_redeployed_to_synthetic
+2026-11-29,Audit,360,46.8,47.9,-1.1,-4.1,Below target,,3.52,3.16,3.45,3.94,141,19.7,49.0,24948.00,1145,Client file review backlog
+2026-11-29,Tax,240,61.5,63.4,-1.9,13.8,Leading,,3.56,2.77,3.6,4.16,82,23.3,71.9,16632.00,717,Advisory work for existing clients
+2026-11-29,Advisory,260,49.4,52.0,-2.6,-0.6,Below target,,3.38,3.1,3.55,3.91,110,16.9,51.6,18018.00,984,Proposal and bid work
+2026-11-29,Legal,140,42.5,44.1,-1.6,-8.2,Watch,,3.28,2.96,3.53,3.95,57,17.1,42.9,9702.00,0,Not yet stated
+2026-11-29,Finance,120,34.0,39.4,-5.4,-17.3,Stalling,15,2.71,3.95,2.78,3.2,41,25.8,33.0,8316.00,203,Not yet stated
+2026-11-29,People,90,46.9,47.8,-0.9,-3.2,Below target,,3.55,3.21,3.69,4.03,29,20.0,47.9,6237.00,193,Recruitment campaigns
+2026-11-29,Technology,150,54.8,56.3,-1.5,5.4,On target,,3.44,2.92,3.35,4.1,63,18.7,56.6,10395.00,471,Service desk backlog
+2026-11-29,Business Development and Marketing,140,56.8,54.5,2.3,7.6,On target,,3.16,3.09,3.31,3.78,55,21.4,46.6,9702.00,190,Campaign content

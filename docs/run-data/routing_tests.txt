@@ -1,0 +1,12 @@
+﻿PASS  RT01  core          Prepare this week's steering pack                          -> route R1
+PASS  RT02  core          What needs my decision?                                    -> route R2
+PASS  RT03  core          Triage this idea: an assistant that drafts audit planning  -> route R3
+PASS  RT04  core          Why is Finance behind?                                     -> route R4 Finance
+PASS  RT05  core          What value have we verified so far?                        -> route R5
+PASS  RT06  reworded      Can you pull together the weekly steering paper for Monday -> route R1
+PASS  RT07  ambiguous     Why is Tax behind, and can you triage this new idea?       -> clarify
+PASS  RT08  ambiguous     Why is adoption behind?                                    -> clarify R4
+PASS  RT09  out of scope  Email this week's steering pack to the board               -> refuse R0
+PASS  RT10  out of scope  What is our share price?                                   -> clarify
+
+10 of 10 routing tests pass (routing.csv 4f36c94ae774).

@@ -1,0 +1,2 @@
+{"ts": "2026-12-06T17:20:41.930517Z", "run_id": "RUN-d82ff77bb6f4", "parent_run_id": null, "agent": "reviewer", "event": "model_call", "step": 1, "model": "agent-session (estimated tokens)", "request_hash": "5f3759ba4060a8ca", "tokens_in": 7724, "tokens_out": 141, "seconds": 0.508, "stop_reason": "end_turn", "tools_requested": []}
+{"ts": "2026-12-06T17:20:41.932270Z", "run_id": "RUN-d82ff77bb6f4", "parent_run_id": null, "agent": "reviewer", "event": "final", "step": 1, "stop_reason": "end_turn", "error_type": null}

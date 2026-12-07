@@ -1,0 +1,21 @@
+{
+ "run_id": "RUN-fb4a158ef263",
+ "parent_run_id": "RUN-c07dc1c98d07",
+ "agent": "chief_of_staff_steer",
+ "mode": "live",
+ "status": "complete",
+ "stop_reason": "end_turn",
+ "error_type": null,
+ "steps": 1,
+ "model_calls": 1,
+ "tool_calls": 0,
+ "tools_refused": 0,
+ "tokens_in": 619,
+ "tokens_out": 34,
+ "tokens_total": 653,
+ "seconds": 0.503,
+ "model": "agent-session (estimated tokens)",
+ "started_at": "2026-12-06T17:20:42.290175Z",
+ "final_hash": "5c2383a57e49",
+ "trace": "run:RUN-fb4a158ef263 trace:efc1260ca8c3"
+}

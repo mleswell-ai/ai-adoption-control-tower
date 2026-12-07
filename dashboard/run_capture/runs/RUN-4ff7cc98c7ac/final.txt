@@ -1,0 +1,1 @@
+{"unsupported_claims": [], "omitted_counter_evidence": [], "findings": [], "verdict": "pass"}

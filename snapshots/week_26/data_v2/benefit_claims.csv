@@ -1,0 +1,62 @@
+benefit_id,use_case_id,owner_role,period,claimed_hours,baseline_method,baseline_period,baseline_sample,claim_method,claim_sample,validation_status,validated_by_role,claim_status,submitted_week
+B-001,UC-001,Audit lead,2026-07,144,System timestamps,2026-04,30,Time-and-motion sample,21,Validated,Programme lead,Logged,9
+B-002,UC-001,Audit lead,2026-08,176,Self-report diary,2026-05,24,Self-report diary,33,Validated,Programme lead,Logged,13
+B-003,UC-001,Audit lead,2026-09,105,Self-report diary,2026-07,10,Self-report diary,22,Validated,Programme lead,Logged,18
+B-004,UC-001,Audit lead,2026-10,101,System timestamps,2026-07,20,System timestamps,37,Validated,Programme lead,Logged,22
+B-005,UC-001,Audit lead,2026-11,155,Self-report diary,2026-08,13,Self-report diary,27,Validated,Programme lead,Logged,26
+B-006,UC-002,Tax lead,2026-07,58,Self-report diary,2026-04,29,Self-report diary,11,Validated,Programme lead,Logged,9
+B-007,UC-002,Tax lead,2026-08,134,Self-report diary,2026-05,22,Time-and-motion sample,39,Validated,Programme lead,Logged,13
+B-008,UC-002,Tax lead,2026-09,134,System timestamps,2026-07,27,Time-and-motion sample,17,Validated,Programme lead,Logged,18
+B-009,UC-002,Tax lead,2026-10,67,Time-and-motion sample,2026-07,25,Time-and-motion sample,15,Validated,Programme lead,Logged,22
+B-010,UC-002,Tax lead,2026-11,106,Self-report diary,2026-08,16,Time-and-motion sample,20,Validated,Programme lead,Logged,26
+B-011,UC-003,Advisory lead,2026-07,66,Time-and-motion sample,2026-04,26,Self-report diary,21,Validated,Programme lead,Logged,9
+B-012,UC-003,Advisory lead,2026-08,117,System timestamps,2026-05,13,Self-report diary,25,Validated,Programme lead,Logged,13
+B-013,UC-003,Advisory lead,2026-09,145,System timestamps,2026-07,20,Self-report diary,9,Validated,Programme lead,Logged,18
+B-014,UC-003,Advisory lead,2026-10,140,System timestamps,2026-07,21,Self-report diary,32,Validated,Programme lead,Logged,22
+B-015,UC-003,Advisory lead,2026-11,166,System timestamps,2026-08,22,Self-report diary,17,Validated,Programme lead,Logged,26
+B-016,UC-004,Legal lead,2026-07,43,None recorded,,,Self-report diary,14,Awaiting baseline,,Logged,9
+B-017,UC-004,Legal lead,2026-08,96,None recorded,,,Self-report diary,17,Awaiting baseline,,Logged,13
+B-018,UC-004,Legal lead,2026-09,93,None recorded,,,Self-report diary,23,Awaiting baseline,,Logged,18
+B-019,UC-004,Legal lead,2026-10,90,None recorded,,,Self-report diary,36,Awaiting baseline,,Logged,22
+B-020,UC-004,Legal lead,2026-11,90,None recorded,,,Self-report diary,10,Awaiting baseline,,Logged,26
+B-021,UC-005,Finance lead,2026-07,83,Self-report diary,2026-04,19,Time-and-motion sample,21,Validated,Programme lead,Logged,9
+B-022,UC-005,Finance lead,2026-08,32,Self-report diary,2026-05,14,Time-and-motion sample,12,Validated,Programme lead,Logged,13
+B-023,UC-005,Finance lead,2026-09,39,Time-and-motion sample,2026-07,21,Time-and-motion sample,34,Validated,Programme lead,Logged,18
+B-024,UC-005,Finance lead,2026-10,43,System timestamps,2026-07,25,Time-and-motion sample,40,Validated,Programme lead,Logged,22
+B-025,UC-005,Finance lead,2026-11,63,System timestamps,2026-08,18,Time-and-motion sample,14,Validated,Programme lead,Logged,26
+B-026,UC-006,People lead,2026-07,32,Self-report diary,2026-04,19,Self-report diary,22,Validated,Programme lead,Logged,9
+B-027,UC-006,People lead,2026-08,48,System timestamps,2026-05,19,System timestamps,27,Validated,Programme lead,Logged,13
+B-028,UC-006,People lead,2026-09,57,System timestamps,2026-07,9,System timestamps,12,Validated,Programme lead,Logged,18
+B-029,UC-006,People lead,2026-10,49,Time-and-motion sample,2026-07,29,Self-report diary,27,Validated,Programme lead,Logged,22
+B-030,UC-006,People lead,2026-11,62,System timestamps,2026-08,16,System timestamps,17,Validated,Programme lead,Logged,26
+B-031,UC-007,Technology lead,2026-07,85,Self-report diary,2026-04,26,System timestamps,16,Validated,Programme lead,Logged,9
+B-032,UC-007,Technology lead,2026-08,97,System timestamps,2026-05,20,Time-and-motion sample,12,Validated,Programme lead,Logged,13
+B-033,UC-007,Technology lead,2026-09,43,Self-report diary,2026-07,16,Self-report diary,12,Validated,Programme lead,Logged,18
+B-034,UC-007,Technology lead,2026-10,60,Time-and-motion sample,2026-07,14,Time-and-motion sample,36,Validated,Programme lead,Logged,22
+B-035,UC-007,Technology lead,2026-11,36,Self-report diary,2026-08,23,Time-and-motion sample,22,Validated,Programme lead,Logged,26
+B-036,UC-008,Business Development and Marketing lead,2026-07,41,System timestamps,2026-04,14,System timestamps,23,Validated,Programme lead,Logged,9
+B-037,UC-008,Business Development and Marketing lead,2026-08,53,Self-report diary,2026-05,26,Self-report diary,19,Validated,Programme lead,Logged,13
+B-038,UC-008,Business Development and Marketing lead,2026-09,62,Time-and-motion sample,2026-07,22,Time-and-motion sample,29,Validated,Programme lead,Logged,18
+B-039,UC-008,Business Development and Marketing lead,2026-10,57,Self-report diary,2026-07,16,Time-and-motion sample,31,Validated,Programme lead,Logged,22
+B-040,UC-008,Business Development and Marketing lead,2026-11,35,Time-and-motion sample,2026-08,19,System timestamps,37,Validated,Programme lead,Logged,26
+B-041,UC-009,Audit lead,2026-07,232,Time-and-motion sample,2026-04,29,Time-and-motion sample,36,Validated,Programme lead,Logged,9
+B-042,UC-009,Audit lead,2026-08,233,System timestamps,2026-05,13,System timestamps,40,Validated,Programme lead,Logged,13
+B-043,UC-009,Audit lead,2026-09,134,System timestamps,2026-07,29,Self-report diary,17,Validated,Programme lead,Logged,18
+B-044,UC-009,Audit lead,2026-10,98,System timestamps,2026-07,20,System timestamps,8,Validated,Programme lead,Logged,22
+B-045,UC-009,Audit lead,2026-11,131,Time-and-motion sample,2026-08,17,Self-report diary,35,Validated,Programme lead,Logged,26
+B-046,UC-010,Tax lead,2026-07,76,System timestamps,2026-04,29,System timestamps,13,Validated,Programme lead,Logged,9
+B-047,UC-010,Tax lead,2026-08,58,Time-and-motion sample,2026-05,26,Self-report diary,12,Validated,Programme lead,Logged,13
+B-048,UC-010,Tax lead,2026-09,93,System timestamps,2026-07,20,System timestamps,29,Validated,Programme lead,Logged,18
+B-049,UC-010,Tax lead,2026-10,88,System timestamps,2026-07,30,System timestamps,40,Validated,Programme lead,Logged,22
+B-050,UC-010,Tax lead,2026-11,82,Self-report diary,2026-08,13,Self-report diary,19,Validated,Programme lead,Logged,26
+B-051,UC-011,Advisory lead,2026-07,92,Time-and-motion sample,2026-04,11,System timestamps,40,Validated,Programme lead,Logged,9
+B-052,UC-011,Advisory lead,2026-08,65,Self-report diary,2026-05,18,Time-and-motion sample,8,Validated,Programme lead,Logged,13
+B-053,UC-011,Advisory lead,2026-09,121,Self-report diary,2026-07,14,Self-report diary,34,Validated,Programme lead,Logged,18
+B-054,UC-011,Advisory lead,2026-10,173,Self-report diary,2026-07,29,Time-and-motion sample,29,Validated,Programme lead,Logged,22
+B-055,UC-011,Advisory lead,2026-11,157,Time-and-motion sample,2026-08,27,Self-report diary,26,Validated,Programme lead,Logged,26
+B-056,UC-012,Technology lead,2026-07,38,Self-report diary,2026-04,11,Time-and-motion sample,40,Validated,Programme lead,Logged,9
+B-057,UC-012,Technology lead,2026-08,63,Self-report diary,2026-05,17,System timestamps,35,Validated,Programme lead,Logged,13
+B-058,UC-012,Technology lead,2026-09,68,Time-and-motion sample,2026-07,13,Time-and-motion sample,38,Validated,Programme lead,Logged,18
+B-059,UC-012,Technology lead,2026-10,39,Time-and-motion sample,2026-07,23,Self-report diary,34,Validated,Programme lead,Logged,22
+B-060,UC-012,Technology lead,2026-11,70,Self-report diary,2026-08,28,Self-report diary,24,Validated,Programme lead,Logged,26
+B-061,UC-007,Technology lead,2026-06,70,System timestamps,2026-04,30,System timestamps,30,Validated,Programme lead,New - awaiting entry,26

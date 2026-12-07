@@ -1,0 +1,57 @@
+{
+  "org": "org_119",
+  "menu_id": "M1",
+  "function": "Finance",
+  "mode": "agent-session check (Haiku sub-agent), not a live run",
+  "status": "complete",
+  "problems": [],
+  "run_id": "RUN-e7880fc67a16",
+  "steps": 5,
+  "tokens_in": 17701,
+  "tokens_out": 630,
+  "stop": "end_turn",
+  "error": "",
+  "facts": 39,
+  "hypotheses": [
+    {
+      "factor": "worry or job security",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Worry about AI and job security may be rising in Finance, with a lower sense of feeling safe to say AI is not working. These pulse shifts could sit alongside the weekly active rate of {F11} and the change of {F12}.",
+      "evidence_for": [
+        "F35",
+        "F34",
+        "F11"
+      ],
+      "evidence_against": [
+        "F37"
+      ],
+      "would_settle": "A Finance pulse breakdown by role level, and a count of worry-related comment themes across more months."
+    },
+    {
+      "factor": "capability",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Tested capability may be lower in Finance, with a later-wave pass rate of {F38} across {F39} people tested. No baseline was checked, so a change over time might not be shown.",
+      "evidence_for": [
+        "F38",
+        "F39"
+      ],
+      "evidence_against": [],
+      "would_settle": "The Finance capability pass rate at the baseline wave, compared with the later wave."
+    },
+    {
+      "factor": "champion coverage",
+      "about": "Finance",
+      "support": "not_supported",
+      "statement": "Champion coverage may not explain the Finance gap, since {F29} is close to {F26} and {F27}.",
+      "evidence_for": [],
+      "evidence_against": [
+        "F29",
+        "F26",
+        "F27"
+      ],
+      "would_settle": "A usage cut by champion status for Finance over a period with enough people to report."
+    }
+  ]
+}

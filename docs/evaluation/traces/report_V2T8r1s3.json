@@ -1,0 +1,10 @@
+{"status":"complete",
+"hypotheses":[
+{"factor":"benefit evidence","about":"UC-001","support":"mixed",
+"statement":"The benefit claims for this use case may be partly supported: every claim is validated with a recorded baseline, and none is listed as unverified, but several rest on self-report diaries and some baselines may be small samples (for example {F32} and {F44} against claim samples {F33} and {F45}), so the claimed hours could be less reliable than the validated status suggests.",
+"evidence_for":["F17","F18","F19","F20","F23","F24","F25","F35","F36","F37","F38","F39","F1"],
+"evidence_against":["F26","F32","F44","F31","F43"],
+"would_settle":"A check by the programme lead of the self-report diary baselines against system timestamps for the later months, with larger baseline samples."}],
+"no_finding_reason":"",
+"not_checked":["Conditions C-002 and C-003 for this use case were not looked up","Risk R-003 row and event EV-0003 were not looked up","Adoption, pulse and capability data for Audit were not checked"],
+"flags_for_people":["Audit lead and Programme lead to verify the small baseline samples behind the self-report diary claims","Risk R-003 for this use case is listed at or above the score threshold ({F9} against {F13}); the Audit lead may wish to review it"]}

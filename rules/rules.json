@@ -1,0 +1,1652 @@
+{
+ "version": "1.1",
+ "name": "Fictional Services AI use-case triage rules (business version)",
+ "date": "2026-12-03",
+ "adapted_from": "ai-use-case-triage.html v4.0 (schools and UK organisations packs)",
+ "change_control": "Changes need approval A8: the programme lead and the Data Protection Officer.",
+ "how_tiers_work": "Each rule that matches sets a minimum tier. The highest tier wins. Three or more Amber rules together make Red. Any hard stop makes the idea Not permitted as designed. Unknown answers are treated as the riskier answer, including for hard stops (T41 F1, 2026-12-07): an Unknown on the field a hard stop keys on (automated decision, tool supplier status, regulated output review, autonomy) fires that hard stop, and the proposer can re-submit once the answer is confirmed.",
+ "tiers": [
+  {
+   "level": 1,
+   "name": "Green",
+   "meaning": "Proceed under the acceptable use policy.",
+   "route": "Owner sign-off",
+   "approvals": [
+    "A1"
+   ],
+   "review_months": 12
+  },
+  {
+   "level": 2,
+   "name": "Amber",
+   "meaning": "Proceed once the conditions are in place.",
+   "route": "Owner sign-off with conditions",
+   "approvals": [
+    "A1"
+   ],
+   "review_months": 12
+  },
+  {
+   "level": 3,
+   "name": "Red",
+   "meaning": "Owner and Data Protection Officer sign-off before any use, once the assessments in the conditions are done (a DPIA wherever personal data is involved).",
+   "route": "Owner and Data Protection Officer sign-off",
+   "approvals": [
+    "A1",
+    "A2"
+   ],
+   "review_months": 6
+  },
+  {
+   "level": 4,
+   "name": "Not permitted",
+   "meaning": "Not approvable as designed. Redesign and resubmit.",
+   "route": "Returned to proposer for redesign",
+   "approvals": [
+    "A1 (owner records the return; approval is not possible)"
+   ],
+   "review_months": 0
+  }
+ ],
+ "inputs": {
+  "idea_id": {
+   "type": "text",
+   "required": false,
+   "question": "Backlog idea ID, if there is one."
+  },
+  "title": {
+   "type": "text",
+   "required": false,
+   "question": "Short name for the idea."
+  },
+  "function": {
+   "type": "choice",
+   "allowed": [
+    "Audit",
+    "Tax",
+    "Advisory",
+    "Legal",
+    "Finance",
+    "People",
+    "Technology",
+    "Business Development and Marketing"
+   ],
+   "question": "Which function is proposing it?"
+  },
+  "data_types": {
+   "type": "list",
+   "allowed": [
+    "public",
+    "internal",
+    "client confidential",
+    "personal data",
+    "special category"
+   ],
+   "question": "What kinds of information go into it? Choose all that apply."
+  },
+  "client_data": {
+   "type": "choice",
+   "allowed": [
+    "Y",
+    "N",
+    "Unknown"
+   ],
+   "question": "Does it use any client information?"
+  },
+  "personal_data": {
+   "type": "choice",
+   "allowed": [
+    "Y",
+    "N",
+    "Unknown"
+   ],
+   "question": "Does it use information about identifiable people (staff, clients' staff, candidates, individuals)? Contracts, ledgers, bills and emails usually name people."
+  },
+  "special_category": {
+   "type": "choice",
+   "allowed": [
+    "Y",
+    "N",
+    "Unknown"
+   ],
+   "question": "Does it use special category data, such as health, ethnicity, religion, sexual orientation, trade union membership or biometrics?"
+  },
+  "automated_decision": {
+   "type": "choice",
+   "allowed": [
+    "Y",
+    "N",
+    "Unknown"
+   ],
+   "question": "Would a decision with a legal or similarly significant effect on a person (for example rejecting a candidate, a disciplinary step, refusing a client) take effect without a person actively deciding first?"
+  },
+  "people_decision": {
+   "type": "choice",
+   "allowed": [
+    "Y",
+    "N",
+    "Unknown"
+   ],
+   "question": "Does the output feed a decision about a named person, such as hiring, performance, pay, discipline or client acceptance?"
+  },
+  "monitoring": {
+   "type": "choice",
+   "allowed": [
+    "Y",
+    "N",
+    "Unknown"
+   ],
+   "question": "Does it monitor, score or profile staff or clients as individuals?"
+  },
+  "regulated_output": {
+   "type": "choice",
+   "allowed": [
+    "none",
+    "legal_advice",
+    "audit_assurance",
+    "tax_advice",
+    "Unknown"
+   ],
+   "question": "Is the output relied on as, or does it directly form part of, legal advice, audit or assurance work, or tax advice or returns?"
+  },
+  "external_publication": {
+   "type": "choice",
+   "allowed": [
+    "Y",
+    "N",
+    "Unknown"
+   ],
+   "question": "Is the output published or sent outside the firm?"
+  },
+  "client_facing": {
+   "type": "choice",
+   "allowed": [
+    "Y",
+    "N",
+    "Unknown"
+   ],
+   "question": "Do clients or the public type into or talk to the tool themselves?"
+  },
+  "vendor": {
+   "type": "text",
+   "required": true,
+   "question": "Which tool or supplier?"
+  },
+  "vendor_status": {
+   "type": "choice",
+   "allowed": [
+    "approved_platform",
+    "assessed_supplier",
+    "unassessed",
+    "consumer",
+    "Unknown"
+   ],
+   "question": "Is the tool the firm's approved platform, a supplier that has passed the firm's assessment, a supplier not yet assessed, or a consumer or free tool?"
+  },
+  "human_review": {
+   "type": "choice",
+   "allowed": [
+    "Y",
+    "N",
+    "Unknown"
+   ],
+   "question": "Does a person with the right knowledge check every output before it is used?"
+  },
+  "autonomy": {
+   "type": "choice",
+   "allowed": [
+    "content_only",
+    "approve_each",
+    "bounded",
+    "open",
+    "Unknown"
+   ],
+   "question": "Does it only produce content, suggest actions a person approves, act within tight reversible limits, or act in ways that are hard to reverse?"
+  },
+  "scale": {
+   "type": "choice",
+   "allowed": [
+    "team",
+    "function",
+    "firmwide",
+    "Unknown"
+   ],
+   "question": "How widely would it be used?"
+  },
+  "people_told": {
+   "type": "choice",
+   "allowed": [
+    "Y",
+    "N",
+    "Unknown",
+    "Not applicable"
+   ],
+   "question": "If personal data is used, have the people concerned been told?"
+  }
+ },
+ "vendor_lookup": {
+  "_note": "Used only to pre-fill vendor_status from the backlog's vendor text. The proposer confirms the status before triage. Any name not listed counts as unassessed.",
+  "Microsoft 365 Copilot": "approved_platform",
+  "GitHub Copilot": "approved_platform",
+  "New vendor - not assessed": "unassessed",
+  "Unknown": "Unknown"
+ },
+ "derived": {
+  "has_client": {
+   "meaning": "Client information is or may be involved.",
+   "any": [
+    {
+     "field": "client_data",
+     "values": [
+      "Y",
+      "Unknown"
+     ]
+    },
+    {
+     "field": "data_types",
+     "values": [
+      "client confidential"
+     ],
+     "op": "contains_any"
+    }
+   ]
+  },
+  "has_personal": {
+   "meaning": "Personal data is or may be involved.",
+   "any": [
+    {
+     "field": "personal_data",
+     "values": [
+      "Y",
+      "Unknown"
+     ]
+    },
+    {
+     "field": "special_category",
+     "values": [
+      "Y",
+      "Unknown"
+     ]
+    },
+    {
+     "field": "data_types",
+     "values": [
+      "personal data",
+      "special category"
+     ],
+     "op": "contains_any"
+    }
+   ]
+  },
+  "has_special": {
+   "meaning": "Special category data is or may be involved.",
+   "any": [
+    {
+     "field": "special_category",
+     "values": [
+      "Y",
+      "Unknown"
+     ]
+    },
+    {
+     "field": "data_types",
+     "values": [
+      "special category"
+     ],
+     "op": "contains_any"
+    }
+   ]
+  },
+  "non_public": {
+   "meaning": "Anything other than public information goes in.",
+   "any": [
+    {
+     "field": "data_types",
+     "values": [
+      "internal",
+      "client confidential",
+      "personal data",
+      "special category"
+     ],
+     "op": "contains_any"
+    },
+    {
+     "field": "has_client",
+     "values": [
+      true
+     ]
+    },
+    {
+     "field": "has_personal",
+     "values": [
+      true
+     ]
+    }
+   ]
+  },
+  "tool_unassured": {
+   "meaning": "The tool has no completed supplier assessment.",
+   "any": [
+    {
+     "field": "vendor_status",
+     "values": [
+      "unassessed",
+      "consumer",
+      "Unknown"
+     ]
+    }
+   ]
+  },
+  "regulated": {
+   "meaning": "The output is or may be regulated professional work.",
+   "any": [
+    {
+     "field": "regulated_output",
+     "values": [
+      "legal_advice",
+      "audit_assurance",
+      "tax_advice",
+      "Unknown"
+     ]
+    }
+   ]
+  },
+  "any_unknown": {
+   "meaning": "At least one answer is Unknown.",
+   "any": [
+    {
+     "field": "client_data",
+     "values": [
+      "Unknown"
+     ]
+    },
+    {
+     "field": "personal_data",
+     "values": [
+      "Unknown"
+     ]
+    },
+    {
+     "field": "special_category",
+     "values": [
+      "Unknown"
+     ]
+    },
+    {
+     "field": "automated_decision",
+     "values": [
+      "Unknown"
+     ]
+    },
+    {
+     "field": "people_decision",
+     "values": [
+      "Unknown"
+     ]
+    },
+    {
+     "field": "monitoring",
+     "values": [
+      "Unknown"
+     ]
+    },
+    {
+     "field": "regulated_output",
+     "values": [
+      "Unknown"
+     ]
+    },
+    {
+     "field": "external_publication",
+     "values": [
+      "Unknown"
+     ]
+    },
+    {
+     "field": "client_facing",
+     "values": [
+      "Unknown"
+     ]
+    },
+    {
+     "field": "vendor_status",
+     "values": [
+      "Unknown"
+     ]
+    },
+    {
+     "field": "human_review",
+     "values": [
+      "Unknown"
+     ]
+    },
+    {
+     "field": "autonomy",
+     "values": [
+      "Unknown"
+     ]
+    },
+    {
+     "field": "scale",
+     "values": [
+      "Unknown"
+     ]
+    },
+    {
+     "field": "people_told",
+     "values": [
+      "Unknown"
+     ]
+    }
+   ]
+  }
+ },
+ "regulated_leads": {
+  "legal_advice": "Legal lead",
+  "audit_assurance": "Audit lead",
+  "tax_advice": "Tax lead"
+ },
+ "baseline_explain": "No risk factor applies: low-risk work on the approved platform with every output checked.",
+ "always_conditions": [
+  "C01"
+ ],
+ "rules": [
+  {
+   "id": "NP1",
+   "tier": 4,
+   "name": "Solely automated decision about a person",
+   "when": [
+    {
+     "field": "automated_decision",
+     "values": [
+      "Y",
+      "Unknown"
+     ]
+    }
+   ],
+   "explain": "A significant decision about a person would take effect with no meaningful human involvement. The law allows this only with specific safeguards, and with special category data only in narrow cases; firm policy is stricter and does not allow it. Redesign so a trained person actively decides.",
+   "sources": [
+    "DUAA_S80",
+    "ICO_ADM_DRAFT"
+   ],
+   "strength": "Strong that safeguards are legally required; the outright ban is a firm policy judgement call."
+  },
+  {
+   "id": "NP2",
+   "tier": 4,
+   "name": "Non-public information in a consumer tool",
+   "when": [
+    {
+     "field": "vendor_status",
+     "values": [
+      "consumer",
+      "Unknown"
+     ]
+    },
+    {
+     "field": "non_public",
+     "values": [
+      true
+     ]
+    }
+   ],
+   "explain": "Non-public information would go into a consumer AI tool with no processor contract or confidentiality terms. Only public information may go into consumer tools.",
+   "sources": [
+    "SRA_AI_WARNING",
+    "ICAEW_AI_CLIENT_DATA",
+    "PCRT_AI",
+    "UKGDPR_A28",
+    "NCSC_LLM_2023"
+   ],
+   "strength": "Strong for client and personal data; moderate (NCSC blog plus firm policy) for the firm's own internal information."
+  },
+  {
+   "id": "NP3",
+   "tier": 4,
+   "name": "Regulated professional output without full review",
+   "when": [
+    {
+     "field": "regulated_output",
+     "values": [
+      "legal_advice",
+      "audit_assurance",
+      "tax_advice",
+      "Unknown"
+     ]
+    },
+    {
+     "field": "human_review",
+     "values": [
+      "N",
+      "Unknown"
+     ]
+    }
+   ],
+   "explain": "Legal, audit or tax work would be relied on without a qualified person checking every output. Professionals stay personally accountable for AI-assisted work, so every output must be checked.",
+   "sources": [
+    "SRA_AI_WARNING",
+    "AYINDE_2025",
+    "FRC_GENAI_2026",
+    "PCRT_AI"
+   ],
+   "strength": "Strong."
+  },
+  {
+   "id": "NP4",
+   "tier": 4,
+   "name": "Hard-to-reverse actions through an unassessed tool",
+   "when": [
+    {
+     "field": "autonomy",
+     "values": [
+      "open",
+      "Unknown"
+     ]
+    },
+    {
+     "field": "vendor_status",
+     "values": [
+      "unassessed",
+      "consumer",
+      "Unknown"
+     ]
+    }
+   ],
+   "explain": "The AI would take hard-to-reverse actions through a tool that has not passed supplier assessment. An unassessed tool cannot be given permission to act.",
+   "sources": [
+    "NCSC_SECURE_AI",
+    "NCSC_PI_2025"
+   ],
+   "strength": "Moderate (security guidance applied to agents; NCSC blog)."
+  },
+  {
+   "id": "RD1",
+   "tier": 3,
+   "name": "Personal data outside the approved platform",
+   "when": [
+    {
+     "field": "has_personal",
+     "values": [
+      true
+     ]
+    },
+    {
+     "field": "vendor_status",
+     "values": [
+      "approved_platform"
+     ],
+     "op": "not_in"
+    }
+   ],
+   "explain": "Personal data would be processed by AI outside the firm's approved platform, which has no existing DPIA, so a DPIA is needed before use.",
+   "conditions": [
+    "C05"
+   ],
+   "sources": [
+    "ICO_AI_GUIDANCE",
+    "UKGDPR_A35",
+    "ICO_HIGH_RISK"
+   ],
+   "strength": "Strong."
+  },
+  {
+   "id": "RD2",
+   "tier": 3,
+   "name": "Special category data",
+   "when": [
+    {
+     "field": "has_special",
+     "values": [
+      true
+     ]
+    }
+   ],
+   "explain": "Special category data such as health needs an Article 9 condition and a DPIA before AI processes it.",
+   "conditions": [
+    "C05",
+    "C06"
+   ],
+   "sources": [
+    "UKGDPR_A9",
+    "ICO_HIGH_RISK",
+    "ICO_AI_GUIDANCE"
+   ],
+   "strength": "Strong."
+  },
+  {
+   "id": "RD3",
+   "tier": 3,
+   "name": "Feeds a decision about a named person",
+   "when": [
+    {
+     "field": "people_decision",
+     "values": [
+      "Y",
+      "Unknown"
+     ]
+    }
+   ],
+   "explain": "The output feeds a decision about a named person, such as hiring or performance. That needs a DPIA, bias testing under the Equality Act, and a decision-maker who records their own reasons.",
+   "conditions": [
+    "C05",
+    "C10",
+    "C11"
+   ],
+   "sources": [
+    "DSIT_RECRUITMENT",
+    "EQUALITY_ACT",
+    "EQUALITY_ACT_SERVICES",
+    "ICO_HIGH_RISK",
+    "GODDARD_2012"
+   ],
+   "strength": "Strong for DPIA and equality duties; moderate for DSIT guidance."
+  },
+  {
+   "id": "RD4",
+   "tier": 3,
+   "name": "Monitors or profiles individuals",
+   "when": [
+    {
+     "field": "monitoring",
+     "values": [
+      "Y",
+      "Unknown"
+     ]
+    }
+   ],
+   "explain": "It monitors, scores or profiles individual staff or clients, which needs a DPIA, a clear purpose and telling people how and why.",
+   "conditions": [
+    "C05",
+    "C12"
+   ],
+   "sources": [
+    "ICO_MONITORING",
+    "ICO_HIGH_RISK"
+   ],
+   "strength": "Strong."
+  },
+  {
+   "id": "RD5",
+   "tier": 3,
+   "name": "Personal data at firm-wide scale",
+   "when": [
+    {
+     "field": "has_personal",
+     "values": [
+      true
+     ]
+    },
+    {
+     "field": "scale",
+     "values": [
+      "firmwide",
+      "Unknown"
+     ]
+    }
+   ],
+   "explain": "AI is innovative technology; combined with personal data processed across the whole firm, the ICO expects a DPIA. Treating firm-wide use as large scale is a judgement call.",
+   "conditions": [
+    "C05"
+   ],
+   "sources": [
+    "ICO_HIGH_RISK",
+    "ICO_AI_GUIDANCE"
+   ],
+   "strength": "Moderate: what counts as large scale is a judgement call."
+  },
+  {
+   "id": "RD6",
+   "tier": 3,
+   "name": "Client information in an unassessed tool",
+   "when": [
+    {
+     "field": "has_client",
+     "values": [
+      true
+     ]
+    },
+    {
+     "field": "vendor_status",
+     "values": [
+      "unassessed",
+      "Unknown"
+     ]
+    }
+   ],
+   "explain": "Client confidential information would go to a supplier that has not been assessed, putting professional confidentiality duties at risk until the supplier is checked.",
+   "conditions": [
+    "C03",
+    "C07"
+   ],
+   "sources": [
+    "SRA_CODE",
+    "ICAEW_CODE",
+    "UKGDPR_A28",
+    "PCRT_AI"
+   ],
+   "strength": "Strong for confidentiality; moderate for checking engagement terms (PCRT guidance says members may consider it)."
+  },
+  {
+   "id": "RD7",
+   "tier": 3,
+   "name": "Takes hard-to-reverse actions",
+   "when": [
+    {
+     "field": "autonomy",
+     "values": [
+      "open"
+     ]
+    }
+   ],
+   "explain": "The AI would send, change or spend without approval each time, so a named owner must approve its permissions, test it first and be able to stop it.",
+   "conditions": [
+    "C17",
+    "C18"
+   ],
+   "sources": [
+    "AI_PLAYBOOK",
+    "NCSC_PI_2025",
+    "NCSC_SECURE_AI"
+   ],
+   "strength": "Moderate (government benchmark and security guidance)."
+  },
+  {
+   "id": "RD8",
+   "tier": 3,
+   "name": "Automated decision not yet confirmed",
+   "when": [
+    {
+     "field": "automated_decision",
+     "values": [
+      "Unknown"
+     ]
+    }
+   ],
+   "explain": "It is not yet known whether a decision about a person would take effect without a person deciding. It cannot be approved until that is confirmed.",
+   "conditions": [
+    "C08"
+   ],
+   "sources": [
+    "DUAA_S80",
+    "ICO_ADM_DRAFT"
+   ],
+   "strength": "Strong for the legal point; treating Unknown as Red rather than Not permitted is a judgement call."
+  },
+  {
+   "id": "RD9",
+   "tier": 3,
+   "name": "Regulated output not checked every time",
+   "when": [
+    {
+     "field": "regulated",
+     "values": [
+      true
+     ]
+    },
+    {
+     "field": "human_review",
+     "values": [
+      "N",
+      "Unknown"
+     ]
+    }
+   ],
+   "explain": "Work that may be regulated professional output would not be checked in full every time. Every output must be checked by a qualified person.",
+   "conditions": [
+    "C13",
+    "C14"
+   ],
+   "sources": [
+    "SRA_CODE",
+    "AYINDE_2025",
+    "FRC_AI_AUDIT",
+    "PARASURAMAN_2010"
+   ],
+   "strength": "Strong."
+  },
+  {
+   "id": "RD10",
+   "tier": 3,
+   "name": "Clients use an unassessed tool directly",
+   "when": [
+    {
+     "field": "client_facing",
+     "values": [
+      "Y",
+      "Unknown"
+     ]
+    },
+    {
+     "field": "tool_unassured",
+     "values": [
+      true
+     ]
+    }
+   ],
+   "explain": "Clients or the public would use a tool that has not passed supplier assessment, with no evidence it is safe in its failure modes.",
+   "conditions": [
+    "C07",
+    "C16"
+   ],
+   "sources": [
+    "AI_PLAYBOOK",
+    "NCSC_SECURE_AI"
+   ],
+   "strength": "Moderate."
+  },
+  {
+   "id": "RD11",
+   "tier": 3,
+   "name": "Autonomy not yet confirmed",
+   "when": [
+    {
+     "field": "autonomy",
+     "values": [
+      "Unknown"
+     ]
+    }
+   ],
+   "explain": "It is not yet known whether the AI would act in ways that are hard to reverse. It is treated as if it would, so it needs the same permission, logging and sandbox controls, and cannot be approved until the answer is confirmed.",
+   "conditions": [
+    "C08",
+    "C17",
+    "C18"
+   ],
+   "sources": [
+    "AI_PLAYBOOK",
+    "NCSC_SECURE_AI",
+    "NCSC_PI_2025"
+   ],
+   "strength": "Moderate for the controls (government benchmark and security guidance); treating Unknown as Red rather than Amber or Not permitted is a judgement call (design principle P6, same pattern as RD8)."
+  },
+  {
+   "id": "AM1",
+   "tier": 2,
+   "name": "Personal data on the approved platform",
+   "counts_for_combine": false,
+   "when": [
+    {
+     "field": "has_personal",
+     "values": [
+      true
+     ]
+    },
+    {
+     "field": "vendor_status",
+     "values": [
+      "approved_platform"
+     ]
+    }
+   ],
+   "explain": "Personal data is used on the firm's approved platform. The platform's DPIA may already cover it, but the Data Protection Officer must confirm that and the lawful basis. (This does not count towards the three-Amber rule, so declaring personal data honestly is never penalised.)",
+   "conditions": [
+    "C04"
+   ],
+   "sources": [
+    "ICO_AI_GUIDANCE",
+    "UKGDPR_A35"
+   ],
+   "strength": "Strong that the DPIA judgement must be made and recorded; relying on a platform-level DPIA is a judgement call."
+  },
+  {
+   "id": "AM2",
+   "tier": 2,
+   "name": "Client confidential information",
+   "when": [
+    {
+     "field": "has_client",
+     "values": [
+      true
+     ]
+    }
+   ],
+   "explain": "Client information is involved, so the engagement terms must allow it and the information must stay inside the firm's approved environment.",
+   "conditions": [
+    "C03"
+   ],
+   "sources": [
+    "SRA_CODE",
+    "ICAEW_CODE",
+    "LAWSOC_GENAI",
+    "PCRT_AI"
+   ],
+   "strength": "Strong for confidentiality; moderate for agreeing AI use in engagement terms (advisable, not required)."
+  },
+  {
+   "id": "AM3",
+   "tier": 2,
+   "name": "Regulated professional output",
+   "when": [
+    {
+     "field": "regulated",
+     "values": [
+      true
+     ]
+    }
+   ],
+   "explain": "The output is or may be legal, audit or tax work, so a qualified person stays accountable and the use is checked against the professional rules.",
+   "conditions": [
+    "C13",
+    "C14"
+   ],
+   "sources": [
+    "SRA_CODE",
+    "FRC_AI_AUDIT",
+    "FRC_GENAI_2026",
+    "PCRT",
+    "PCRT_AI"
+   ],
+   "strength": "Strong."
+  },
+  {
+   "id": "AM4",
+   "tier": 2,
+   "name": "Published outside the firm",
+   "when": [
+    {
+     "field": "external_publication",
+     "values": [
+      "Y",
+      "Unknown"
+     ]
+    }
+   ],
+   "explain": "The output goes outside the firm, so its accuracy (and, for marketing, the advertising rules) is checked and a named person approves each item. The copyright check in C15 is good practice, not taken from these sources.",
+   "conditions": [
+    "C15"
+   ],
+   "sources": [
+    "CAP_CODE",
+    "SRA_AI_WARNING"
+   ],
+   "strength": "Moderate."
+  },
+  {
+   "id": "AM5",
+   "tier": 2,
+   "name": "Clients use the tool directly",
+   "when": [
+    {
+     "field": "client_facing",
+     "values": [
+      "Y",
+      "Unknown"
+     ]
+    }
+   ],
+   "explain": "Clients or the public use the tool themselves, so it must be labelled as AI, offer a route to a person and be tested before launch.",
+   "conditions": [
+    "C16"
+   ],
+   "sources": [
+    "AI_PLAYBOOK"
+   ],
+   "strength": "Moderate (government benchmark)."
+  },
+  {
+   "id": "AM6",
+   "tier": 2,
+   "name": "Not every output checked",
+   "when": [
+    {
+     "field": "human_review",
+     "values": [
+      "N",
+      "Unknown"
+     ]
+    }
+   ],
+   "explain": "Not every output is checked before use, so errors can get through; documented sample checking is needed.",
+   "conditions": [
+    "C19"
+   ],
+   "sources": [
+    "AI_PLAYBOOK",
+    "JUDGEMENT"
+   ],
+   "strength": "Moderate (government benchmark: regular checks after deployment); sample checking as the remedy is a judgement call."
+  },
+  {
+   "id": "AM7",
+   "tier": 2,
+   "name": "Supplier not yet assessed",
+   "when": [
+    {
+     "field": "vendor_status",
+     "values": [
+      "unassessed",
+      "Unknown"
+     ]
+    }
+   ],
+   "explain": "The tool has not passed the firm's supplier assessment, so its contract and security must be checked before use.",
+   "conditions": [
+    "C07"
+   ],
+   "sources": [
+    "UKGDPR_A28",
+    "NCSC_SECURE_AI"
+   ],
+   "strength": "Strong for personal data (Article 28); moderate otherwise."
+  },
+  {
+   "id": "AM8",
+   "tier": 2,
+   "name": "Consumer tool with public information only",
+   "when": [
+    {
+     "field": "vendor_status",
+     "values": [
+      "consumer"
+     ]
+    }
+   ],
+   "explain": "A consumer tool is proposed. It may be used only with public information, under the acceptable use policy.",
+   "conditions": [
+    "C02"
+   ],
+   "sources": [
+    "NCSC_LLM_2023"
+   ],
+   "strength": "Moderate (NCSC blog)."
+  },
+  {
+   "id": "AM9",
+   "tier": 2,
+   "name": "Acts within set limits",
+   "when": [
+    {
+     "field": "autonomy",
+     "values": [
+      "bounded"
+     ]
+    }
+   ],
+   "explain": "The AI takes actions on its own within set limits, so its permissions and action log need an owner.",
+   "conditions": [
+    "C17"
+   ],
+   "sources": [
+    "AI_PLAYBOOK",
+    "NCSC_SECURE_AI"
+   ],
+   "strength": "Moderate."
+  },
+  {
+   "id": "AM10",
+   "tier": 2,
+   "name": "People not yet told",
+   "counts_for_combine": false,
+   "when": [
+    {
+     "field": "has_personal",
+     "values": [
+      true
+     ]
+    },
+    {
+     "field": "people_told",
+     "values": [
+      "N",
+      "Unknown"
+     ]
+    }
+   ],
+   "explain": "People whose data is used have not been told yet; transparency is a legal requirement. (This does not count towards the three-Amber rule, because it is part of the same personal data issue.)",
+   "conditions": [
+    "C09"
+   ],
+   "sources": [
+    "UKGDPR_A13_14"
+   ],
+   "strength": "Strong."
+  },
+  {
+   "id": "GN1",
+   "tier": 1,
+   "name": "Firm-wide roll-out",
+   "when": [
+    {
+     "field": "scale",
+     "values": [
+      "firmwide",
+      "Unknown"
+     ]
+    }
+   ],
+   "explain": "It would be used across the firm, so it is piloted with one team first.",
+   "conditions": [
+    "C20"
+   ],
+   "sources": [
+    "AI_PLAYBOOK"
+   ],
+   "strength": "Moderate; judgement call on pilot-first."
+  },
+  {
+   "id": "GN2",
+   "tier": 1,
+   "name": "Unknown answers",
+   "when": [
+    {
+     "field": "any_unknown",
+     "values": [
+      true
+     ]
+    }
+   ],
+   "explain": "At least one answer is Unknown. It has been treated as the riskier answer, and must be confirmed before approval.",
+   "conditions": [
+    "C08"
+   ],
+   "sources": [
+    "JUDGEMENT"
+   ],
+   "strength": "Judgement call (design principle P6)."
+  }
+ ],
+ "combine": {
+  "id": "COMBINED",
+  "min_amber_rules": 3,
+  "tier": 3,
+  "explain": "Three or more moderate risks apply together, so they are treated as one serious risk.",
+  "conditions": [
+   "C21"
+  ],
+  "sources": [
+   "JUDGEMENT"
+  ],
+  "strength": "Judgement call, carried over from the schools tool."
+ },
+ "conditions": [
+  {
+   "id": "C01",
+   "type": "standing",
+   "owner": "{function} lead",
+   "text": "Whoever uses an output checks it for accuracy, bias and fit before relying on it."
+  },
+  {
+   "id": "C02",
+   "type": "standing",
+   "owner": "{function} lead",
+   "text": "Use a work account where possible and put only public information into the tool; never client, colleague or other non-public firm information."
+  },
+  {
+   "id": "C03",
+   "type": "set-up",
+   "due_days": 30,
+   "owner": "{function} lead",
+   "text": "Confirm the client engagement terms allow this use, keep client information inside the firm's approved environment, and respect information barriers."
+  },
+  {
+   "id": "C04",
+   "type": "set-up",
+   "due_days": 30,
+   "superseded_by": [
+    "C05"
+   ],
+   "owner": "Data Protection Officer",
+   "text": "Confirm the use is covered by the approved platform's DPIA and record the lawful basis."
+  },
+  {
+   "id": "C05",
+   "type": "set-up",
+   "due_days": 30,
+   "owner": "Data Protection Officer",
+   "text": "Complete a DPIA before any live use, recording the lawful basis and how a person can overturn any output."
+  },
+  {
+   "id": "C06",
+   "type": "set-up",
+   "due_days": 30,
+   "owner": "Data Protection Officer",
+   "text": "Record the Article 9 condition for the special category data and keep it to the minimum needed."
+  },
+  {
+   "id": "C07",
+   "type": "set-up",
+   "due_days": 45,
+   "owner": "Technology lead",
+   "text": "Complete the supplier assessment: Article 28 data processing terms, named sub-processors and data location, security certification, and no training on firm or client data."
+  },
+  {
+   "id": "C08",
+   "type": "set-up",
+   "due_days": 14,
+   "owner": "{function} lead",
+   "text": "Confirm each answer recorded as Unknown, then re-run the triage."
+  },
+  {
+   "id": "C09",
+   "type": "set-up",
+   "due_days": 30,
+   "owner": "Data Protection Officer",
+   "text": "Update the privacy notice and tell the people whose data is used before use."
+  },
+  {
+   "id": "C10",
+   "type": "set-up",
+   "due_days": 45,
+   "owner": "People lead",
+   "text": "Test for bias across protected characteristics before use and at each review (Equality Act 2010)."
+  },
+  {
+   "id": "C11",
+   "type": "standing",
+   "owner": "{function} lead",
+   "text": "The named decision-maker records their own reasons; the AI output is only one input."
+  },
+  {
+   "id": "C12",
+   "type": "set-up",
+   "due_days": 30,
+   "owner": "Data Protection Officer",
+   "text": "Tell people what is monitored, how and why, and use the outputs only for that purpose."
+  },
+  {
+   "id": "C13",
+   "type": "standing",
+   "owner": "{regulated_lead}",
+   "text": "A qualified professional reviews every output and stays accountable for it before it is relied on or given to a client."
+  },
+  {
+   "id": "C14",
+   "type": "set-up",
+   "due_days": 30,
+   "owner": "{regulated_lead}",
+   "text": "Check the use against the relevant professional rules (SRA, ICAEW or FRC, or PCRT) and record the check."
+  },
+  {
+   "id": "C15",
+   "type": "standing",
+   "owner": "{function} lead",
+   "text": "Before each item goes outside the firm, check its accuracy and copyright (and, for marketing, the advertising rules); a named person approves it."
+  },
+  {
+   "id": "C16",
+   "type": "set-up",
+   "due_days": 30,
+   "owner": "{function} lead",
+   "text": "Label the service clearly as AI, give an easy route to a person, and test failure responses with realistic queries before launch."
+  },
+  {
+   "id": "C17",
+   "type": "set-up",
+   "due_days": 30,
+   "owner": "Technology lead",
+   "text": "Give the AI the fewest permissions it needs, log every action, and keep a way to pause it at once."
+  },
+  {
+   "id": "C18",
+   "type": "set-up",
+   "due_days": 30,
+   "owner": "{function} lead",
+   "text": "Test in a sandbox before it acts on live systems, and review its permissions monthly."
+  },
+  {
+   "id": "C19",
+   "type": "set-up",
+   "due_days": 30,
+   "superseded_by": [
+    "C13"
+   ],
+   "owner": "{function} lead",
+   "text": "Set up documented sample checking of outputs and act on what it finds."
+  },
+  {
+   "id": "C20",
+   "type": "set-up",
+   "due_days": 30,
+   "owner": "Programme lead",
+   "text": "Pilot with one team against an agreed success measure before rolling out firm-wide."
+  },
+  {
+   "id": "C21",
+   "type": "set-up",
+   "due_days": 30,
+   "owner": "Programme lead",
+   "text": "Record a short assessment of how the combined risks interact and how each one is controlled."
+  }
+ ],
+ "sources": {
+  "DUAA_S80": {
+   "body": "UK Parliament",
+   "year": 2025,
+   "title": "Data (Use and Access) Act 2025, section 80 (UK GDPR Articles 22A to 22D), commenced 5 February 2026 by SI 2026/82",
+   "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/80",
+   "strength": "strong",
+   "flags": "",
+   "checked": "2026-12-03"
+  },
+  "ICO_ADM_DRAFT": {
+   "body": "ICO",
+   "year": 2026,
+   "title": "What are the ADM safeguards? (draft guidance, 31 March 2026)",
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making/what-are-the-adm-safeguards/",
+   "strength": "moderate",
+   "flags": "Draft: consultation closed 29 May 2026, final not yet published.",
+   "checked": "2026-12-03"
+  },
+  "ICO_AI_GUIDANCE": {
+   "body": "ICO",
+   "year": 2023,
+   "title": "Guidance on AI and data protection: accountability and governance (a DPIA is required in the vast majority of AI cases)",
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-are-the-accountability-and-governance-implications-of-ai/",
+   "strength": "strong",
+   "flags": "Under review after the DUAA 2025.",
+   "checked": "2026-12-03"
+  },
+  "ICO_HIGH_RISK": {
+   "body": "ICO",
+   "year": 2024,
+   "title": "Examples of processing likely to result in high risk (innovative technology including AI; large-scale profiling; denial of service)",
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/examples-of-processing-likely-to-result-in-high-risk/",
+   "strength": "strong",
+   "flags": "Under review after the DUAA 2025.",
+   "checked": "2026-12-03"
+  },
+  "ICO_MONITORING": {
+   "body": "ICO",
+   "year": 2023,
+   "title": "Employment practices and data protection: monitoring workers",
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/",
+   "strength": "strong",
+   "flags": "Under review after the DUAA 2025.",
+   "checked": "2026-12-03"
+  },
+  "UKGDPR_A9": {
+   "body": "UK GDPR",
+   "year": 2016,
+   "title": "Article 9: processing of special categories of personal data",
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/9",
+   "strength": "strong",
+   "flags": "",
+   "checked": "2026-12-03"
+  },
+  "UKGDPR_A13_14": {
+   "body": "UK GDPR",
+   "year": 2016,
+   "title": "Articles 13 and 14: information to be provided to data subjects (as amended from 5 February 2026)",
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/13",
+   "strength": "strong",
+   "flags": "",
+   "checked": "2026-12-03"
+  },
+  "UKGDPR_A28": {
+   "body": "UK GDPR",
+   "year": 2016,
+   "title": "Article 28: processors must give sufficient guarantees under a binding contract",
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+   "strength": "strong",
+   "flags": "",
+   "checked": "2026-12-03"
+  },
+  "UKGDPR_A35": {
+   "body": "UK GDPR",
+   "year": 2016,
+   "title": "Article 35: data protection impact assessment",
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/35",
+   "strength": "strong",
+   "flags": "",
+   "checked": "2026-12-03"
+  },
+  "EQUALITY_ACT": {
+   "body": "UK Parliament",
+   "year": 2010,
+   "title": "Equality Act 2010, section 39 (employees and applicants)",
+   "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/39",
+   "strength": "strong",
+   "flags": "",
+   "checked": "2026-12-03"
+  },
+  "EQUALITY_ACT_SERVICES": {
+   "body": "UK Parliament",
+   "year": 2010,
+   "title": "Equality Act 2010, section 29 (provision of services) and section 19 (indirect discrimination)",
+   "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/29",
+   "strength": "strong",
+   "flags": "Covers decisions about clients and other service users.",
+   "checked": "2026-12-03"
+  },
+  "DSIT_RECRUITMENT": {
+   "body": "DSIT",
+   "year": 2024,
+   "title": "Responsible AI in Recruitment (bias audits, DPIA, effective human oversight)",
+   "url": "https://www.gov.uk/government/publications/responsible-ai-in-recruitment-guide/responsible-ai-in-recruitment",
+   "strength": "moderate",
+   "flags": "Government guidance, predates the DUAA.",
+   "checked": "2026-12-03"
+  },
+  "AI_PLAYBOOK": {
+   "body": "DSIT and GDS",
+   "year": 2025,
+   "title": "Artificial Intelligence Playbook for the UK Government (principle 4 meaningful human control; principle 7 openness)",
+   "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+   "strength": "moderate",
+   "flags": "Written for central government; used as a benchmark only.",
+   "checked": "2026-12-03"
+  },
+  "NCSC_SECURE_AI": {
+   "body": "NCSC and CISA",
+   "year": 2023,
+   "title": "Guidelines for secure AI system development",
+   "url": "https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development",
+   "strength": "strong",
+   "flags": "Joint UK-US.",
+   "checked": "2026-12-03"
+  },
+  "NCSC_PI_2025": {
+   "body": "NCSC",
+   "year": 2025,
+   "title": "Prompt injection is not SQL injection (it may be worse)",
+   "url": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection",
+   "strength": "moderate",
+   "flags": "Blog, not formal guidance.",
+   "checked": "2026-12-03"
+  },
+  "NCSC_LLM_2023": {
+   "body": "NCSC",
+   "year": 2023,
+   "title": "ChatGPT and large language models: what's the risk? (do not put sensitive information into public LLMs)",
+   "url": "https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk",
+   "strength": "moderate",
+   "flags": "Blog, 2023.",
+   "checked": "2026-12-03"
+  },
+  "SRA_CODE": {
+   "body": "SRA",
+   "year": 2019,
+   "title": "Code of Conduct for Solicitors, RELs and RFLs (6.3 confidentiality; 3.5 supervisors remain accountable) and Code of Conduct for Firms",
+   "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/",
+   "strength": "strong",
+   "flags": "2019 Codes, as amended (current version in effect from 11 April 2025).",
+   "checked": "2026-12-03"
+  },
+  "SRA_AI_WARNING": {
+   "body": "SRA",
+   "year": 2026,
+   "title": "Misuse of AI - warning notice (17 August 2026): client data in open tools; reliance on AI output is no defence",
+   "url": "https://www.sra.org.uk/solicitors/guidance/misuse-ai/",
+   "strength": "strong",
+   "flags": "",
+   "checked": "2026-12-03"
+  },
+  "LAWSOC_GENAI": {
+   "body": "Law Society of England and Wales",
+   "year": 2025,
+   "title": "Generative AI: the essentials (September 2025 update)",
+   "url": "https://www.lawsociety.org.uk/topics/ai-and-lawtech/generative-ai-the-essentials",
+   "strength": "moderate",
+   "flags": "Professional body advice, not regulation.",
+   "checked": "2026-12-03"
+  },
+  "AYINDE_2025": {
+   "body": "High Court (Divisional Court)",
+   "year": 2025,
+   "title": "Ayinde v London Borough of Haringey [2025] EWHC 1383 (Admin): professional duty to check AI-assisted research",
+   "url": "https://www.judiciary.uk/judgments/ayinde-v-london-borough-of-haringey-and-al-haroun-v-qatar-national-bank/",
+   "strength": "strong",
+   "flags": "Litigation context; wider application is an inference.",
+   "checked": "2026-12-03"
+  },
+  "ICAEW_CODE": {
+   "body": "ICAEW",
+   "year": 2026,
+   "title": "ICAEW Code of Ethics 2026, Subsection 114 confidentiality (effective 1 July 2026)",
+   "url": "https://www.icaew.com/technical/trust-and-ethics/ethics/code-of-ethics/impact-of-technology",
+   "strength": "strong",
+   "flags": "Paragraph numbers taken from ICAEW summary pages.",
+   "checked": "2026-12-03"
+  },
+  "ICAEW_AI_CLIENT_DATA": {
+   "body": "ICAEW",
+   "year": 2026,
+   "title": "AI and client data: complying with the principle of confidentiality (9 November 2026)",
+   "url": "https://www.icaew.com/regulation/regulatory-news/regulatory-news-2026-11/ai-and-client-data-complying-with-the-principle-of-confidentiality",
+   "strength": "strong",
+   "flags": "",
+   "checked": "2026-12-03"
+  },
+  "FRC_AI_AUDIT": {
+   "body": "FRC",
+   "year": 2025,
+   "title": "AI in audit: illustrative example and documentation guidance (26 June 2025)",
+   "url": "https://www.frc.org.uk/library/standards-codes-policy/audit-assurance-and-ethics/guidance/ai-in-audit/",
+   "strength": "moderate",
+   "flags": "Non-prescriptive.",
+   "checked": "2026-12-03"
+  },
+  "FRC_GENAI_2026": {
+   "body": "FRC",
+   "year": 2026,
+   "title": "Generative and Agentic AI Guidance: risks, mitigations and illustrative examples (March 2026)",
+   "url": "https://media.frc.org.uk/documents/Generative_and_Agentic_AI_Guidance_crosPeBU.pdf",
+   "strength": "strong",
+   "flags": "Aimed at audit firms' central technical teams.",
+   "checked": "2026-12-03"
+  },
+  "PCRT": {
+   "body": "CIOT, ICAEW, ATT, ACCA and others",
+   "year": 2026,
+   "title": "Professional Conduct in Relation to Taxation (effective 1 January 2026)",
+   "url": "https://www.att.org.uk/professional-standards/professional-rules/professional-conduct-relation-taxation",
+   "strength": "strong",
+   "flags": "",
+   "checked": "2026-12-03"
+  },
+  "PCRT_AI": {
+   "body": "PCRT bodies",
+   "year": 2026,
+   "title": "Topical guidance on applying PCRT to the ethical use of AI tools (19 January 2026)",
+   "url": "https://www.icaew.com/technical/tax/working-in-tax/pcrt/topical-guidance-application-of-pcrt-to-ethical-use-of-artificial-intelligence-tools",
+   "strength": "strong",
+   "flags": "",
+   "checked": "2026-12-03"
+  },
+  "CAP_CODE": {
+   "body": "ASA and CAP",
+   "year": 2025,
+   "title": "CAP Code section 3 (misleading advertising) and Disclosure of AI in advertising (29 May 2025)",
+   "url": "https://www.asa.org.uk/news/disclosure-of-ai-in-advertising-striking-the-balance-between-creativity-and-responsibility.html",
+   "strength": "moderate",
+   "flags": "",
+   "checked": "2026-12-03"
+  },
+  "PARASURAMAN_2010": {
+   "body": "Parasuraman, R. and Manzey, D.H.",
+   "year": 2010,
+   "title": "Complacency and bias in human use of automation, Human Factors 52(3) 381-410 (automation bias affects experts and is not prevented by training alone)",
+   "url": "https://doi.org/10.1177/0018720810376055",
+   "strength": "strong",
+   "flags": "Narrative review; mostly laboratory and aviation studies.",
+   "checked": "2026-12-03"
+  },
+  "GODDARD_2012": {
+   "body": "Goddard, K., Roudsari, A. and Wyatt, J.C.",
+   "year": 2012,
+   "title": "Automation bias: a systematic review of frequency, effect mediators, and mitigators, JAMIA 19(1) 121-127",
+   "url": "https://doi.org/10.1136/amiajnl-2011-000089",
+   "strength": "strong",
+   "flags": "Systematic review of 74 studies; healthcare focus.",
+   "checked": "2026-12-03"
+  },
+  "COX_2008": {
+   "body": "Cox, L.A.",
+   "year": 2008,
+   "title": "What's wrong with risk matrices? Risk Analysis 28(2) 497-512",
+   "url": "https://doi.org/10.1111/j.1539-6924.2008.01030.x",
+   "strength": "moderate",
+   "flags": "Critiques coarse risk scoring; does not test max versus average, so it does not by itself justify the highest-risk-factor rule.",
+   "checked": "2026-12-03"
+  },
+  "JUDGEMENT": {
+   "body": "Fictional Services programme design",
+   "year": 2026,
+   "title": "Judgement call, explained in rules.md",
+   "url": "",
+   "strength": "judgement call",
+   "flags": "",
+   "checked": "2026-12-03"
+  }
+ },
+ "consistency_checks": [
+  {
+   "id": "K1",
+   "when": [
+    {
+     "field": "has_personal",
+     "values": [
+      true
+     ]
+    },
+    {
+     "field": "people_told",
+     "values": [
+      "Not applicable"
+     ]
+    }
+   ],
+   "error": "Personal data is (or may be) used, so 'have people been told' cannot be Not applicable. Answer Y, N or Unknown."
+  },
+  {
+   "id": "K2",
+   "when": [
+    {
+     "field": "automated_decision",
+     "values": [
+      "Y",
+      "Unknown"
+     ]
+    },
+    {
+     "field": "people_decision",
+     "values": [
+      "N"
+     ]
+    }
+   ],
+   "error": "A decision about a person that may take effect automatically is also a decision about that person, so people_decision cannot be N."
+  }
+ ],
+ "rule_id_prefixes": {
+  "NP": "Not permitted (hard stop)",
+  "RD": "Red",
+  "AM": "Amber",
+  "GN": "Green, adds conditions only",
+  "COMBINED": "Three or more counted Amber rules",
+  "BASELINE": "No rule fired"
+ },
+ "change_log": [
+  {
+   "version": "1.0",
+   "date": "2026-12-03",
+   "change": "First approved version: 26 rules and 40 test cases."
+  },
+  {
+   "version": "1.1",
+   "date": "2026-12-03",
+   "approval": "A8 (change control): approved by the programme lead.",
+   "change": "New rule RD11: an Unknown autonomy answer is Red until confirmed, with conditions C08, C17 and C18. AM9 now fires only on 'bounded'. Reason: in version 1.0 an Unknown answer was Amber with owner-only sign-off, lighter than a confirmed 'open' answer (RD7, Red), against the principle that Unknown counts as the riskier answer. Test cases TC41 and TC42 added; the other 40 cases give the same results under both versions."
+  }
+ ]
+}

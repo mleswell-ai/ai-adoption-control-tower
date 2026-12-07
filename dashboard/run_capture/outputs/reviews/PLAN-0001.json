@@ -1,0 +1,39 @@
+{
+ "function": "Finance",
+ "pack_id": "PACK-d67e8e7e4b9c",
+ "status": "passed",
+ "findings": [
+  {
+   "severity": "minor",
+   "type": "tone",
+   "sentence": "Know: [What has and has not been decided about roles - sponsor to confirm in writing before this is sent]; Finance weekly active rate is 34.0%.",
+   "evidence": "sentiment.measures.pressure: Pressure to use AI is 3.22 in Finance against 2.88 for the rest of the firm (gap +0.34). Putting a low usage figure in a frontline message, alongside high job worry, may read as pressure; the plan does not note the pressure result."
+  }
+ ],
+ "check_problems": [],
+ "rounds": 1,
+ "drafts": 2,
+ "verdicts": [
+  "pass"
+ ],
+ "reviewer_runs": [
+  {
+   "run_id": "RUN-d82ff77bb6f4",
+   "trace": "run:RUN-d82ff77bb6f4 trace:13cfd847be20",
+   "verdict": "pass",
+   "error": ""
+  }
+ ],
+ "drafter_runs": [
+  {
+   "run_id": "RUN-2fd2e79ad837",
+   "trace": "run:RUN-2fd2e79ad837 trace:8db8c14da65e"
+  },
+  {
+   "run_id": "RUN-1ddbfffdea0c",
+   "trace": "run:RUN-1ddbfffdea0c trace:d866e1e344b5"
+  }
+ ],
+ "plan_id": "PLAN-0001",
+ "approval_id": "APR-0001"
+}

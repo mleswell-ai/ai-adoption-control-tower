@@ -1,0 +1,41 @@
+{
+  "org": "org_114",
+  "menu_id": "M1",
+  "function": "Finance",
+  "mode": "agent-session check (Haiku sub-agent), not a live run",
+  "status": "complete",
+  "problems": [],
+  "run_id": "RUN-15301abeaac8",
+  "steps": 4,
+  "tokens_in": 13905,
+  "tokens_out": 559,
+  "stop": "end_turn",
+  "error": "",
+  "facts": 40,
+  "hypotheses": [
+    {
+      "factor": "confidence or ability",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Low confidence or ability with AI may sit behind Finance stalling: the confidence score fell by {F35} points on the five-point pulse scale, and dont_know_how is the top Finance comment theme for the latest comment period (rank {F39}).",
+      "evidence_for": [
+        "F35",
+        "F39"
+      ],
+      "evidence_against": [],
+      "would_settle": "A Finance capability cut by role level, and a check that the dont_know_how labels are clean before the theme ranks are relied on."
+    },
+    {
+      "factor": "worry or job security",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Worry about AI and jobs may also sit behind Finance stalling: the worry score rose by {F37} points, and job_worry is ranked {F40} among Finance comment themes for the latest comment period.",
+      "evidence_for": [
+        "F37",
+        "F40"
+      ],
+      "evidence_against": [],
+      "would_settle": "A Finance pulse cut by role level, and a check that the job_worry theme is not driven by a small number of comments."
+    }
+  ]
+}

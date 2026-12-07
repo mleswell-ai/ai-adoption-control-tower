@@ -1,0 +1,487 @@
+..............................EEEEEEE............EEEEEEEEEEEEEEEEEEEEEEEE...........E...................
+======================================================================
+ERROR: test_a4_cannot_come_before_a3 (tests.test_change.SubmitAndApprove.test_a4_cannot_come_before_a3)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_change.py", line 324, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_a4_must_go_to_the_plans_function_lead (tests.test_change.SubmitAndApprove.test_a4_must_go_to_the_plans_function_lead)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_change.py", line 324, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_changed_data_makes_pack_stale (tests.test_change.SubmitAndApprove.test_changed_data_makes_pack_stale)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_change.py", line 324, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_edited_plan_cannot_be_approved (tests.test_change.SubmitAndApprove.test_edited_plan_cannot_be_approved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_change.py", line 324, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_failing_plan_is_not_submitted (tests.test_change.SubmitAndApprove.test_failing_plan_is_not_submitted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_change.py", line 324, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_full_flow (tests.test_change.SubmitAndApprove.test_full_flow)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_change.py", line 324, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_rejected_plan_raises_no_a4 (tests.test_change.SubmitAndApprove.test_rejected_plan_raises_no_a4)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_change.py", line 324, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_decisions_capped_and_ranked (tests.test_chief_of_staff.SteeringPack.test_decisions_capped_and_ranked)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 256, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_decisions_list (tests.test_chief_of_staff.SteeringPack.test_decisions_list)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 256, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_edited_run_file_refused (tests.test_chief_of_staff.SteeringPack.test_edited_run_file_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 256, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_figures_in_narrative_blocked (tests.test_chief_of_staff.SteeringPack.test_figures_in_narrative_blocked)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 256, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_good_pack_passes_and_is_one_page (tests.test_chief_of_staff.SteeringPack.test_good_pack_passes_and_is_one_page)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 256, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_handler_order_is_fixed (tests.test_chief_of_staff.SteeringPack.test_handler_order_is_fixed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 256, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_headline_facts_by_code (tests.test_chief_of_staff.SteeringPack.test_headline_facts_by_code)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 256, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_narrative_rules (tests.test_chief_of_staff.SteeringPack.test_narrative_rules)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 256, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_negated_done_claim_allowed (tests.test_chief_of_staff.SteeringPack.test_negated_done_claim_allowed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 256, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_provenance_on_whole_pack (tests.test_chief_of_staff.SteeringPack.test_provenance_on_whole_pack)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 256, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_reject_needs_no_check (tests.test_chief_of_staff.SteeringPack.test_reject_needs_no_check)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 251, in setUp
+    self.tmp, self.proj = make_project()
+                          ^^^^^^^^^^^^^^
+  File "<project>\tests\test_chief_of_staff.py", line 44, in make_project
+    shutil.copytree(PROJECT, proj, ignore=shutil.ignore_patterns(
+  File "<scratch>", line 600, in copytree
+    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 554, in _copytree
+    raise Error(errors)
+shutil.Error: [('<project>\\.tmp.driveupload\\20880', '<scratch>', '[WinError 2] The system cannot find the file specified'), ('<project>\\.tmp.driveupload\\20892', '<scratch>', '[WinError 2] The system cannot find the file specified'), ('<project>\\.tmp.driveupload\\20906', '<scratch>', '[WinError 2] The system cannot find the file specified')]
+
+======================================================================
+ERROR: test_run_is_reproducible_and_logged (tests.test_chief_of_staff.SteeringPack.test_run_is_reproducible_and_logged)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 256, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_specialist_failure_shown_not_guessed (tests.test_chief_of_staff.SteeringPack.test_specialist_failure_shown_not_guessed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 256, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_stale_data_blocks_approval_not_rejection (tests.test_chief_of_staff.SteeringPack.test_stale_data_blocks_approval_not_rejection)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 256, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_submit_and_approve_a5 (tests.test_chief_of_staff.SteeringPack.test_submit_and_approve_a5)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 256, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_tampered_pack_refused (tests.test_chief_of_staff.SteeringPack.test_tampered_pack_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 256, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_word_limit_and_dash (tests.test_chief_of_staff.SteeringPack.test_word_limit_and_dash)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 256, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_wrong_run_in_narrative (tests.test_chief_of_staff.SteeringPack.test_wrong_run_in_narrative)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 256, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_instruction_change_changes_version (tests.test_chief_of_staff.TableChecks.test_instruction_change_changes_version)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 181, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_r0_must_stay (tests.test_chief_of_staff.TableChecks.test_r0_must_stay)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 181, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_required_refusals_kept (tests.test_chief_of_staff.TableChecks.test_required_refusals_kept)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 181, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_routing_logged_with_versions (tests.test_chief_of_staff.TableChecks.test_routing_logged_with_versions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 181, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_unapproved_routing_change_refused (tests.test_chief_of_staff.TableChecks.test_unapproved_routing_change_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 181, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_unknown_handler_refused (tests.test_chief_of_staff.TableChecks.test_unknown_handler_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_chief_of_staff.py", line 181, in tearDown
+    shutil.rmtree(self.tmp)
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+======================================================================
+ERROR: test_version_1_only_folder_still_passes (tests.test_data_v2.TestCheckerCatchesFaults.test_version_1_only_folder_still_passes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_data_v2.py", line 313, in test_version_1_only_folder_still_passes
+    shutil.rmtree(self.root / "data_v2")
+  File "<scratch>", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>", line 629, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+  File "<scratch>", line 627, in _rmtree_unsafe
+    os.rmdir(fullname)
+PermissionError: [WinError 5] Access is denied: '<scratch>'
+
+----------------------------------------------------------------------
+Ran 104 tests in 472.398s
+
+FAILED (errors=32)
+EXIT 1

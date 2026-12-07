@@ -1,0 +1,10 @@
+{"status":"complete",
+"hypotheses":[
+{"factor":"benefit evidence","about":"UC-007","support":"mixed",
+"statement":"The benefit claims for UC-007 may be largely supported: every claim has a recorded baseline and a Programme lead validation, and UC-007 is not among the unverified claims. However, some claims may be weaker, since several baselines rely on self-report diaries ({F19}, {F31}, {F43}) and one claim uses a diary for both baseline and claim ({F29}, {F31}). Some baseline samples may be small ({F38}, {F32}), and one claim (B-061) is still awaiting entry ({F47}, {F48}).",
+"evidence_for":["F17","F19","F20","F25","F37","F49","F50","F51"],
+"evidence_against":["F31","F32","F38","F43"],
+"would_settle":"A check by the Programme lead of the diary-based baselines against system timestamps, and confirmation of the claim awaiting entry."}],
+"no_finding_reason":"",
+"not_checked":["Pulse, usage, capability and ticket data for Technology were not examined","Condition C-011, risk R-007 and events EV-0010 and EV-0015 for UC-007 were listed but not looked up"],
+"flags_for_people":["Programme lead to verify the self-report diary baselines for UC-007 claims","Technology lead to complete entry of the claim B-061 awaiting entry"]}

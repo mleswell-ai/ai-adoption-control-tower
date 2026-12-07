@@ -1,0 +1,426 @@
+{
+  "card": "Change and Enablement evidence pack",
+  "synthetic_data": true,
+  "organisation": "Fictional Services (fictional)",
+  "as_of_date": "2026-11-29",
+  "config_version": "0.5",
+  "data_fingerprint": "2fc26778b473",
+  "request": {
+    "function": "Finance",
+    "role_levels": null,
+    "audience": "Finance (whole function)",
+    "notes": "",
+    "notes_status": "Context from the programme lead. Unverified: never quote it as evidence, and do not repeat any figure in it.",
+    "notes_flags": []
+  },
+  "plan_indicated": true,
+  "usage": {
+    "latest_block": {
+      "weeks": "23 to 26",
+      "from": "2026-11-02",
+      "to": "2026-11-29"
+    },
+    "previous_block": {
+      "weeks": "19 to 22",
+      "from": "2026-10-05",
+      "to": "2026-11-01"
+    },
+    "adoption_target": 50,
+    "function": {
+      "group": "Finance",
+      "headcount": 120,
+      "latest_rate_pct": 34.0,
+      "previous_rate_pct": 39.4,
+      "change_points": -5.4,
+      "rest_of_firm_latest_pct": 51.3,
+      "gap_to_rest_points": -17.3,
+      "block_rates_pct": [
+        {
+          "weeks": "3 to 6",
+          "rate_pct": 54.2
+        },
+        {
+          "weeks": "7 to 10",
+          "rate_pct": 45.8
+        },
+        {
+          "weeks": "11 to 14",
+          "rate_pct": 50.0
+        },
+        {
+          "weeks": "15 to 18",
+          "rate_pct": 47.3
+        },
+        {
+          "weeks": "19 to 22",
+          "rate_pct": 39.4
+        },
+        {
+          "weeks": "23 to 26",
+          "rate_pct": 34.0
+        }
+      ],
+      "stall_checks": {
+        "below_target": true,
+        "fell_by_at_least_min": true,
+        "fell_in_each_recent_block": true,
+        "below_rest_by_at_least_min": true
+      },
+      "falling_blocks_in_a_row": 3,
+      "status": "Stalling",
+      "stalling_since_week": 15,
+      "stalling_since_date": "2026-09-07"
+    },
+    "firm_latest_pct": 49.9
+  },
+  "sentiment": {
+    "latest_month": "2026-11",
+    "earlier_month": "2026-08",
+    "responses_latest": 41,
+    "measures": {
+      "confidence": {
+        "label": "Confidence using AI",
+        "latest": 2.71,
+        "earlier": 2.89,
+        "change": -0.18,
+        "standard_error": 0.18,
+        "rest_of_firm_latest": 3.43,
+        "gap_to_rest": -0.72,
+        "flag": "No notable change"
+      },
+      "feel_safe": {
+        "label": "Feel safe to say AI is not working",
+        "latest": 2.78,
+        "earlier": 3.36,
+        "change": -0.58,
+        "standard_error": 0.18,
+        "rest_of_firm_latest": 3.49,
+        "gap_to_rest": -0.71,
+        "flag": "Shift of concern"
+      },
+      "worry": {
+        "label": "Worry about AI and my job",
+        "latest": 3.95,
+        "earlier": 3.34,
+        "change": 0.61,
+        "standard_error": 0.18,
+        "rest_of_firm_latest": 3.03,
+        "gap_to_rest": 0.92,
+        "flag": "Shift of concern"
+      },
+      "pressure": {
+        "label": "Pressure to use AI",
+        "latest": 3.22,
+        "earlier": 3.0,
+        "change": 0.22,
+        "standard_error": 0.18,
+        "rest_of_firm_latest": 2.88,
+        "gap_to_rest": 0.34,
+        "flag": "No notable change"
+      },
+      "see_value": {
+        "label": "See the value of AI",
+        "latest": 3.2,
+        "earlier": 3.6,
+        "change": -0.4,
+        "standard_error": 0.17,
+        "rest_of_firm_latest": 3.98,
+        "gap_to_rest": -0.78,
+        "flag": "Shift of concern"
+      }
+    },
+    "scale": "1 to 5"
+  },
+  "roles": null,
+  "capability": {
+    "scope": "Finance",
+    "wave": "Month6",
+    "baseline_wave": "Baseline",
+    "pass_mark": 70,
+    "rest_of_firm": {
+      "tested": 1161,
+      "pass_rate_pct": 53.4,
+      "baseline_tested": 1380,
+      "baseline_pass_rate_pct": 19.6,
+      "change_points": 33.8
+    },
+    "min_group_size": 10,
+    "tested": 100,
+    "pass_rate_pct": 33.0,
+    "baseline_tested": 120,
+    "baseline_pass_rate_pct": 25.8,
+    "change_points": 7.2,
+    "gap_to_rest_points": -20.4
+  },
+  "pathway": {
+    "recommended": "Bronze",
+    "for": "Finance",
+    "rule": "pass rate 33.0% of 100 tested at Month6: Bronze below 40%, Silver 40% to under 65%, Gold 65% or more",
+    "bands": {
+      "bronze_below": 40,
+      "gold_from": 65
+    },
+    "champions": "Champions follow the Gold track whatever the band."
+  },
+  "champions": {
+    "count": 4,
+    "coverage_pct": 3.3,
+    "headcount": 120,
+    "suggested_range": [
+      3,
+      6
+    ],
+    "suggested_range_rule": "one champion per 20 to 40 staff (90-day pack template T5; a judgement call)",
+    "champions_vs_others": "too small to report (fewer than 10 champions or other staff)"
+  },
+  "settings_used": {
+    "sentiment_min_change": 0.3,
+    "sentiment_min_se_multiple": 2,
+    "sentiment_lookback_months": 3,
+    "sentiment_gap": 0.3,
+    "capability_gap_points": 10,
+    "min_group_size": 10
+  },
+  "ranks": [
+    {
+      "measure": "weekly active rate",
+      "terms": [
+        "weekly active",
+        "usage",
+        "use",
+        "adoption"
+      ],
+      "superlatives": [
+        "lowest",
+        "furthest behind",
+        "worst",
+        "weakest",
+        "bottom",
+        "least",
+        "furthest behind"
+      ],
+      "statement": "Finance has the lowest weekly active rate of the 8 functions (the least favourable)"
+    },
+    {
+      "measure": "capability pass rate",
+      "terms": [
+        "capability",
+        "pass rate",
+        "passed",
+        "diagnostic"
+      ],
+      "superlatives": [
+        "lowest",
+        "furthest behind",
+        "worst",
+        "weakest",
+        "bottom",
+        "least"
+      ],
+      "statement": "Finance has the lowest capability pass rate of the 8 functions (the least favourable)"
+    },
+    {
+      "measure": "worry about AI and my job",
+      "terms": [
+        "worry",
+        "worried"
+      ],
+      "superlatives": [
+        "highest",
+        "best",
+        "strongest",
+        "top",
+        "most",
+        "leading"
+      ],
+      "statement": "Finance has the highest worry about AI and my job of the 8 functions (the least favourable)"
+    },
+    {
+      "measure": "feel safe to say AI is not working",
+      "terms": [
+        "safe"
+      ],
+      "superlatives": [
+        "lowest",
+        "furthest behind",
+        "worst",
+        "weakest",
+        "bottom",
+        "least"
+      ],
+      "statement": "Finance has the lowest feel safe to say AI is not working of the 8 functions (the least favourable)"
+    },
+    {
+      "measure": "see the value of AI",
+      "terms": [
+        "value"
+      ],
+      "superlatives": [
+        "lowest",
+        "furthest behind",
+        "worst",
+        "weakest",
+        "bottom",
+        "least"
+      ],
+      "statement": "Finance has the lowest see the value of AI of the 8 functions (the least favourable)"
+    },
+    {
+      "measure": "confidence using AI",
+      "terms": [
+        "confidence",
+        "confident"
+      ],
+      "superlatives": [
+        "lowest",
+        "furthest behind",
+        "worst",
+        "weakest",
+        "bottom",
+        "least"
+      ],
+      "statement": "Finance has the lowest confidence using AI of the 8 functions (the least favourable)"
+    }
+  ],
+  "signals": [
+    {
+      "element": "Awareness",
+      "status": "Not measured",
+      "evidence": [],
+      "rule": "Not measured: no pulse item asks whether people understand why the firm is using AI. Check in listening sessions."
+    },
+    {
+      "element": "Desire",
+      "status": "Flagged",
+      "evidence": [
+        "Worry about AI and my job: 3.95 (was 3.34, change +0.61; rest of firm 3.03, gap +0.92) - Shift of concern",
+        "Feel safe to say AI is not working: 2.78 (was 3.36, change -0.58; rest of firm 3.49, gap -0.71) - Shift of concern",
+        "See the value of AI: 3.2 (was 3.6, change -0.4; rest of firm 3.98, gap -0.78) - Shift of concern"
+      ],
+      "flagged_by": [
+        "worry",
+        "feel_safe",
+        "see_value"
+      ],
+      "rule": "Flagged if worry about AI and my job, feeling safe to say AI is not working, or seeing the value of AI is a shift of concern, or sits at least the sentiment gap from the rest of the firm in the unhelpful direction (personal benefit and fear shape willingness; Holt et al., 2007; Oreg et al., 2011)."
+    },
+    {
+      "element": "Knowledge",
+      "status": "Flagged",
+      "evidence": [
+        "Capability pass rate 33.0% of 100 tested at Month6 (baseline 25.8%, change +7.2 points); rest of firm 53.4% (baseline 19.6%, change +33.8 points); gap -20.4 points"
+      ],
+      "rule": "Flagged if the capability pass rate is at least capability_gap_points below the rest of the firm (tested capability, not attendance)."
+    },
+    {
+      "element": "Ability",
+      "status": "Flagged",
+      "evidence": [
+        "Confidence using AI: 2.71 (was 2.89, change -0.18; rest of firm 3.43, gap -0.72) - No notable change"
+      ],
+      "flagged_by": [
+        "confidence"
+      ],
+      "rule": "Flagged if confidence using AI is a shift of concern, or sits at least the sentiment gap below the rest of the firm."
+    },
+    {
+      "element": "Reinforcement",
+      "status": "Flagged",
+      "evidence": [
+        "Usage status Stalling, stalling since week 15 (2026-09-07): weekly active 34.0% (previous 39.4%, change -5.4 points; highest 4-week block 54.2%)"
+      ],
+      "rule": "Flagged if the Adoption Analyst rates usage Stalling or Watch: people used it before and use is now falling or low against the rest of the firm."
+    }
+  ],
+  "starting_hypothesis": "Desire",
+  "learning_from": {
+    "function": "Tax",
+    "weekly_active_pct": 61.5,
+    "champion_coverage_pct": 10.0,
+    "champions_active_pct": 71.9,
+    "other_staff_active_pct": 60.3,
+    "capability_pass_rate_pct": 71.9,
+    "note": "An association only. It does not show that champions or anything else caused the difference (design spec D10)."
+  },
+  "questions_from_the_data": [
+    "Finance started at 25.8% (rest of firm 19.6%) but gained +7.2 points against +33.8: check whether the training reached people in this function and fitted their work (a question to test, not a cause)."
+  ],
+  "measures_to_watch": [
+    {
+      "measure": "Weekly active rate",
+      "now": 34.0,
+      "target": 50,
+      "counts_as_movement": "a rise of at least 3 points from one 4-week block to the next, using the Adoption Analyst's rules",
+      "first_check": "4-week block 2026-11-30 to 2026-12-27",
+      "second_check": "4-week block 2026-12-28 to 2027-01-24",
+      "caution": "The first check includes Christmas and New Year, when many staff are on leave, so treat it as an early look and judge on the second check."
+    },
+    {
+      "measure": "Worry about AI and my job",
+      "now": 3.95,
+      "counts_as_movement": "a change of at least 0.3 in the helpful direction and at least 2 standard errors, 3 months apart",
+      "first_check": "pulse 2026-12 (early look only)",
+      "second_check": "pulse 2027-02"
+    },
+    {
+      "measure": "Feel safe to say AI is not working",
+      "now": 2.78,
+      "counts_as_movement": "a change of at least 0.3 in the helpful direction and at least 2 standard errors, 3 months apart",
+      "first_check": "pulse 2026-12 (early look only)",
+      "second_check": "pulse 2027-02"
+    },
+    {
+      "measure": "See the value of AI",
+      "now": 3.2,
+      "counts_as_movement": "a change of at least 0.3 in the helpful direction and at least 2 standard errors, 3 months apart",
+      "first_check": "pulse 2026-12 (early look only)",
+      "second_check": "pulse 2027-02"
+    },
+    {
+      "measure": "Confidence using AI",
+      "now": 2.71,
+      "counts_as_movement": "a change of at least 0.3 in the helpful direction and at least 2 standard errors, 3 months apart",
+      "first_check": "pulse 2026-12 (early look only)",
+      "second_check": "pulse 2027-02"
+    },
+    {
+      "measure": "Capability pass rate",
+      "now": 33.0,
+      "counts_as_movement": "a higher pass rate at the next diagnostic wave, compared with the rest of the firm",
+      "first_check": "next capability diagnostic wave (not yet scheduled)",
+      "second_check": "-"
+    }
+  ],
+  "process_measures": [
+    "listening sessions held, against those planned",
+    "questions raised, and how many were answered by the follow-up date",
+    "people attending practice sessions",
+    "whether the sponsor's written position on roles was issued, and when"
+  ],
+  "approvals": {
+    "A3": {
+      "role": "Programme lead",
+      "name": "Programme Lead"
+    },
+    "A4": {
+      "role": "Finance lead",
+      "name": "Priya Shah"
+    }
+  },
+  "sources": [
+    "data/usage_weekly.csv",
+    "data/staff.csv",
+    "data/pulse_monthly.csv",
+    "data/capability_results.csv",
+    "data/config.json",
+    "knowledge/change-principles.md"
+  ],
+  "limits": [
+    "Synthetic data for Fictional Services, a fictional organisation.",
+    "ADKAR is used as shared vocabulary only; it has not been tested directly in research (Stouten et al., 2018). The starting hypothesis is the first flagged element by fixed rules, to be tested with the team, not a finding.",
+    "Pulse results are anonymous averages; a flag means a change worth checking, not a cause. Usage shows use of an approved tool, not good use.",
+    "Signals are read at function level. Role-level figures are context for the programme lead and function lead only and never go in messages to staff.",
+    "The pathway bands and signal thresholds are judgement calls set in T11 with sight of this synthetic data; a real roll-out fixes them on baseline data first."
+  ],
+  "pack_id": "PACK-d67e8e7e4b9c"
+}

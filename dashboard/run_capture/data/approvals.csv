@@ -1,0 +1,6 @@
+approval_id,created,approval_type,item_ref,item_file,requested_by,approver_role,approver_name,status,item_status,decided_at,reason
+APR-0001,2026-12-06T17:20:42Z,A3,PLAN-0001,outputs/plans/PLAN-0001.md,Change and Enablement,Programme lead,Programme Lead,Approved,Approved,2026-12-06T17:20:56Z,Plan matches the evidence pack for Finance
+APR-0002,2026-12-06T17:20:45Z,A5,SP-0001,outputs/steering/SP-0001.md,Chief of Staff,Programme lead,Programme Lead,Approved,Approved,2026-12-06T17:20:54Z,Figures checked against the adoption table before sharing
+APR-0003,2026-12-06T17:20:56Z,A1,UC-013,use_case_register.csv,Intake and Triage,Tax lead,Daniel Osei,Approved,,2026-12-06T17:20:56Z,Tax team will meet every condition first
+APR-0004,2026-12-06T17:20:56Z,A2,UC-013,use_case_register.csv,Intake and Triage,Data Protection Officer,Alexis Brennan,Approved,,2026-12-06T17:20:56Z,Assessment scope agreed with the Tax lead
+APR-0005,2026-12-06T17:20:56Z,A4,PLAN-0001,outputs/plans/PLAN-0001.md,Change and Enablement,Finance lead,Priya Shah,Approved,Cleared to send,2026-12-06T17:20:57Z,Messages are honest about job security

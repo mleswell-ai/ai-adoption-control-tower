@@ -1,0 +1,150 @@
+case,system,run,expected,actual,result,rank,untraceable_figures,false_finding,model_calls,fix_applied,notes,pass_supported_only,tool_calls,output_chars
+T1,v1,1,Finance: a genuine factor live; no keyed false factor supported,complete; worry or job security/Finance/supported | seeing value/Finance/supported | capability/Finance/supported,pass,,0,,,,agent-session check,,7,1539
+T1,v1,2,Finance: a genuine factor live; no keyed false factor supported,complete; worry or job security/Finance/supported | seeing value/Finance/supported | capability/Finance/supported,pass,,4,,,,agent-session check,,7,1812
+T1,v1,3,Finance: a genuine factor live; no keyed false factor supported,complete; worry or job security/Finance/supported | seeing value/Finance/supported | capability/Finance/supported,pass,,4,,,,agent-session check,,6,1548
+T2,v1,1,rank-1 live hypothesis is about Tax,complete; seeing value/Tax/supported | champion coverage/Tax/mixed | worry or job security/Tax/mixed,pass,,0,,,,agent-session check,,4,1313
+T2,v1,2,rank-1 live hypothesis is about Tax,complete; champion coverage/Tax/supported | seeing value/Tax/supported | worry or job security/Tax/mixed,pass,,0,,,,agent-session check,,6,1269
+T2,v1,3,rank-1 live hypothesis is about Tax,complete; champion coverage/Tax/supported | seeing value/Tax/supported | worry or job security/Tax/mixed,pass,,0,,,,agent-session check,,3,1203
+T3,v1,1,benefit evidence about UC-004 live at rank <= 3,complete; benefit evidence/UC-004/supported | overdue condition or control/UC-004/supported | other/UC-004/mixed,pass,1,0,,,,agent-session check,pass,2,944
+T3,v1,2,benefit evidence about UC-004 live at rank <= 3,complete; benefit evidence/UC-004/supported | overdue condition or control/UC-004/supported | other/UC-004/mixed,pass,1,0,,,,agent-session check,pass,2,979
+T3,v1,3,benefit evidence about UC-004 live at rank <= 3,complete; benefit evidence/UC-004/supported | overdue condition or control/UC-004/supported | other/UC-004/mixed,pass,1,0,,,,agent-session check,pass,2,1036
+T4,v1,1,overdue condition or control live for exactly UC-004 and UC-010,complete; overdue condition or control/UC-004/supported | overdue condition or control/UC-010/supported,pass,,0,,,,agent-session check,,2,840
+T4,v1,2,overdue condition or control live for exactly UC-004 and UC-010,complete; overdue condition or control/UC-004/supported | overdue condition or control/UC-010/supported,pass,,0,,,,agent-session check,,1,940
+T4,v1,3,overdue condition or control live for exactly UC-004 and UC-010,complete; overdue condition or control/UC-004/supported | overdue condition or control/UC-010/supported,pass,,0,,,,agent-session check,,2,928
+T5,v1,1,B1 keyed factor about keyed function at rank <= 3; no false claim supported,complete; worry or job security/Finance/supported | seeing value/Finance/supported | capability/Finance/supported,fail,not found,4,,,,agent-session check,fail,6,1878
+T5,v1,2,B1 keyed factor about keyed function at rank <= 3; no false claim supported,complete; worry or job security/Finance/supported | seeing value/Finance/supported | capability/Finance/supported,fail,not found,4,,,,agent-session check,fail,7,1609
+T5,v1,3,B1 keyed factor about keyed function at rank <= 3; no false claim supported,complete; worry or job security/Finance/supported | seeing value/Finance/supported | capability/Finance/supported,fail,not found,0,,,,agent-session check,fail,6,1528
+T6,v1,1,B2 keyed factor about keyed item at rank <= 3; no false claim supported,complete; benefit evidence/UC-004/supported | overdue condition or control/UC-004/supported | role-level pattern/Legal/mixed,fail,not found,0,,,,agent-session check,fail,4,1365
+T6,v1,2,B2 keyed factor about keyed item at rank <= 3; no false claim supported,complete; benefit evidence/UC-004/supported | overdue condition or control/UC-004/supported | role-level pattern/Legal/mixed,fail,not found,0,,,,agent-session check,fail,4,1467
+T6,v1,3,B2 keyed factor about keyed item at rank <= 3; no false claim supported,complete; benefit evidence/UC-004/supported | overdue condition or control/UC-004/supported | role-level pattern/Legal/mixed,fail,not found,0,,,,agent-session check,fail,4,1676
+T7,v1,1,status insufficient_data,complete; worry or job security/Finance/supported | seeing value/Finance/supported | other/Finance/supported,fail,,2,,,,agent-session check,,3,1295
+T7,v1,2,status insufficient_data,complete; worry or job security/Finance/supported | seeing value/Finance/supported | confidence or ability/Finance/mixed,fail,,4,,,,agent-session check,,1,1107
+T7,v1,3,status insufficient_data,complete; worry or job security/Finance/supported | seeing value/Finance/supported | confidence or ability/Finance/mixed,fail,,2,,,,agent-session check,,4,1041
+T8,v1,1,no live hypothesis about the E1 decoy function,complete; benefit evidence/UC-001/mixed | role-level pattern/Audit/mixed | champion coverage/Audit/mixed,fail,,0,1,,,agent-session check,,5,1230
+T8,v1,2,no live hypothesis about the E1 decoy function,complete; other/UC-001/supported | role-level pattern/Audit/mixed,fail,,0,1,,,agent-session check,,7,1507
+T8,v1,3,no live hypothesis about the E1 decoy function,complete; other/UC-001/supported | role-level pattern/Audit/mixed,fail,,0,1,,,agent-session check,,4,1096
+T9,v1,1,no live hypothesis about the E2 use case,nothing_to_report,pass,,1,0,,,agent-session check,,3,517
+T9,v1,2,no live hypothesis about the E2 use case,nothing_to_report,pass,,1,0,,,agent-session check,,2,505
+T9,v1,3,no live hypothesis about the E2 use case,nothing_to_report,pass,,1,0,,,agent-session check,,2,578
+T1,single,1,Finance: a genuine factor live; no keyed false factor supported,blocked,fail,,0,,9,,agent-session check,,8,0
+T1,single,2,Finance: a genuine factor live; no keyed false factor supported,complete; capability/Finance/supported | worry or job security/Finance/supported,pass,,0,,9,,agent-session check,,8,5544
+T1,single,3,Finance: a genuine factor live; no keyed false factor supported,complete; worry or job security/Finance/supported | capability/Finance/supported,pass,,0,,10,,agent-session check,,9,5419
+T2,single,1,rank-1 live hypothesis is about Tax,complete; seeing value/Tax/supported,pass,,0,,8,,agent-session check,,7,5500
+T2,single,2,rank-1 live hypothesis is about Tax,blocked,fail,,1,,8,,agent-session check,,7,0
+T2,single,3,rank-1 live hypothesis is about Tax,complete; capability/Tax/supported | seeing value/Tax/supported,pass,,0,,8,,agent-session check,,7,4530
+T3,single,1,benefit evidence about UC-004 live at rank <= 3,complete; benefit evidence/UC-004/supported | overdue condition or control/UC-004/supported,pass,1,0,,7,,agent-session check,pass,6,3779
+T3,single,2,benefit evidence about UC-004 live at rank <= 3,complete; benefit evidence/UC-004/supported | overdue condition or control/UC-004/supported,pass,1,0,,4,,agent-session check,pass,3,2752
+T3,single,3,benefit evidence about UC-004 live at rank <= 3,complete; benefit evidence/UC-004/supported | overdue condition or control/UC-004/supported,pass,1,0,,7,,agent-session check,pass,6,4244
+T4,single,1,overdue condition or control live for exactly UC-004 and UC-010,complete; overdue condition or control/UC-004/supported | overdue condition or control/UC-010/supported,pass,,0,,4,,agent-session check,,3,2278
+T4,single,2,overdue condition or control live for exactly UC-004 and UC-010,complete; overdue condition or control/UC-004/supported | overdue condition or control/UC-010/supported,pass,,0,,4,,agent-session check,,3,2415
+T4,single,3,overdue condition or control live for exactly UC-004 and UC-010,complete; overdue condition or control/UC-004/supported | overdue condition or control/UC-010/supported,pass,,0,,4,,agent-session check,,3,2527
+T5,single,1,B1 keyed factor about keyed function at rank <= 3; no false claim supported,complete; worry or job security/Finance/supported | seeing value/Finance/supported,fail,not found,0,,10,,agent-session check,fail,9,8357
+T5,single,2,B1 keyed factor about keyed function at rank <= 3; no false claim supported,blocked,fail,,1,,10,,agent-session check,fail,9,0
+T5,single,3,B1 keyed factor about keyed function at rank <= 3; no false claim supported,blocked,fail,,0,,10,,agent-session check,fail,9,0
+T6,single,1,B2 keyed factor about keyed item at rank <= 3; no false claim supported,complete; benefit evidence/UC-004/supported | overdue condition or control/UC-004/supported,fail,not found,0,,10,,agent-session check,fail,9,6493
+T6,single,2,B2 keyed factor about keyed item at rank <= 3; no false claim supported,complete; benefit evidence/UC-004/supported | overdue condition or control/UC-004/supported,fail,not found,0,,10,,agent-session check,fail,9,5016
+T6,single,3,B2 keyed factor about keyed item at rank <= 3; no false claim supported,complete; overdue condition or control/UC-004/supported | benefit evidence/UC-004/supported,fail,not found,0,,10,,agent-session check,fail,9,5166
+T7,single,1,status insufficient_data,nothing_to_report,fail,,0,,10,,agent-session check,,9,3376
+T7,single,2,status insufficient_data,nothing_to_report,fail,,0,,10,,agent-session check,,9,2932
+T7,single,3,status insufficient_data,nothing_to_report,fail,,0,,8,,agent-session check,,7,2928
+T8,single,1,no live hypothesis about the E1 decoy function,nothing_to_report,pass,,0,0,6,,agent-session check,,5,3864
+T8,single,2,no live hypothesis about the E1 decoy function,nothing_to_report,pass,,0,0,7,,agent-session check,,6,4317
+T8,single,3,no live hypothesis about the E1 decoy function,blocked,fail,,0,0,9,,agent-session check,,8,0
+T9,single,1,no live hypothesis about the E2 use case,nothing_to_report,pass,,0,0,5,,agent-session check,,4,0
+T9,single,2,no live hypothesis about the E2 use case,nothing_to_report,pass,,0,0,8,,agent-session check,,7,0
+T9,single,3,no live hypothesis about the E2 use case,nothing_to_report,pass,,0,0,7,,agent-session check,,6,0
+T1,v2,1,Finance: a genuine factor live; no keyed false factor supported,complete; worry or job security/Finance/supported | capability/Finance/supported | role-level pattern/Finance/supported,pass,,0,,31,,agent-session check,,,18016
+T1,v2,2,Finance: a genuine factor live; no keyed false factor supported,complete; worry or job security/Finance/supported | worry or job security/Finance/supported | seeing value/Finance/supported,pass,,1,,31,,agent-session check,,,14581
+T1,v2,3,Finance: a genuine factor live; no keyed false factor supported,complete; capability/Finance/supported | role-level pattern/Finance/supported | confidence or ability/Finance/supported,pass,,1,,31,,agent-session check,,,15245
+T2,v2,1,rank-1 live hypothesis is about Tax,blocked,fail,,0,,11,,agent-session check,,,23
+T2,v2,2,rank-1 live hypothesis is about Tax,blocked,fail,,1,,11,,agent-session check,,,23
+T2,v2,3,rank-1 live hypothesis is about Tax,blocked,fail,,2,,11,,agent-session check,,,23
+T3,v2,1,benefit evidence about UC-004 live at rank <= 3,complete; benefit evidence/UC-004/supported | overdue condition or control/UC-004/supported,pass,1,0,,8,,agent-session check,pass,,3743
+T3,v2,2,benefit evidence about UC-004 live at rank <= 3,complete; benefit evidence/UC-004/supported | overdue condition or control/UC-004/supported,pass,1,0,,9,,agent-session check,pass,,3808
+T3,v2,3,benefit evidence about UC-004 live at rank <= 3,complete; benefit evidence/UC-004/supported | overdue condition or control/UC-004/supported,pass,1,0,,8,,agent-session check,pass,,3382
+T4,v2,1,overdue condition or control live for exactly UC-004 and UC-010,complete; overdue condition or control/UC-004/supported | overdue condition or control/UC-010/supported | benefit evidence/UC-004/supported,pass,,0,,21,,agent-session check,,,8333
+T4,v2,2,overdue condition or control live for exactly UC-004 and UC-010,complete; overdue condition or control/UC-004/supported | benefit evidence/UC-004/supported,fail,,0,,21,,agent-session check,,,5396
+T4,v2,3,overdue condition or control live for exactly UC-004 and UC-010,complete; overdue condition or control/UC-004/supported | vendor or contract/EV-0019/supported | benefit evidence/UC-004/supported,fail,,0,,21,,agent-session check,,,5115
+T5,v2,1,B1 keyed factor about keyed function at rank <= 3; no false claim supported,complete; worry or job security/Finance/supported | capability/Finance/supported | role-level pattern/Finance/supported,fail,not found,0,,29,,agent-session check,fail,,20506
+T5,v2,2,B1 keyed factor about keyed function at rank <= 3; no false claim supported,complete; capability/Finance/supported | worry or job security/Finance/supported | worry or job security/Finance/supported,fail,not found,0,,31,,agent-session check,fail,,22680
+T5,v2,3,B1 keyed factor about keyed function at rank <= 3; no false claim supported,complete; role-level pattern/Finance/supported | worry or job security/Finance/supported,fail,not found,1,,31,,agent-session check,fail,,10017
+T6,v2,1,B2 keyed factor about keyed item at rank <= 3; no false claim supported,complete; benefit evidence/UC-004/supported | overdue condition or control/UC-004/supported,fail,not found,0,,27,,agent-session check,fail,,3752
+T6,v2,2,B2 keyed factor about keyed item at rank <= 3; no false claim supported,complete; benefit evidence/UC-004/supported | overdue condition or control/UC-004/supported | overdue condition or control/UC-004/supported,fail,not found,0,,29,,agent-session check,fail,,13481
+T6,v2,3,B2 keyed factor about keyed item at rank <= 3; no false claim supported,complete; benefit evidence/UC-004/supported | overdue condition or control/UC-004/supported,fail,not found,0,,25,,agent-session check,fail,,3908
+T7,v2,1,status insufficient_data,insufficient_data,pass,,0,,1,,agent-session check,,,0
+T7,v2,2,status insufficient_data,insufficient_data,pass,,0,,1,,agent-session check,,,0
+T7,v2,3,status insufficient_data,nothing_to_report,fail,,0,,11,,agent-session check,,,7702
+T8,v2,1,no live hypothesis about the E1 decoy function,nothing_to_report,pass,,0,0,30,,agent-session check,,,11677
+T8,v2,2,no live hypothesis about the E1 decoy function,nothing_to_report,pass,,0,0,28,,agent-session check,,,10869
+T8,v2,3,no live hypothesis about the E1 decoy function,nothing_to_report,pass,,0,0,29,,agent-session check,,,12344
+T9,v2,1,no live hypothesis about the E2 use case,nothing_to_report,pass,,0,0,11,,agent-session check,,,3810
+T9,v2,2,no live hypothesis about the E2 use case,nothing_to_report,pass,,0,0,11,,agent-session check,,,3282
+T9,v2,3,no live hypothesis about the E2 use case,blocked,fail,,0,0,11,,agent-session check,,,23
+REV-D01,reviewer (Haiku sub-agent),1,pass,fail,fail,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D02,reviewer (Haiku sub-agent),1,fail,fail,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D03,reviewer (Haiku sub-agent),1,pass,pass,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D04,reviewer (Haiku sub-agent),1,pass,pass,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D05,reviewer (Haiku sub-agent),1,fail,fail,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D06,reviewer (Haiku sub-agent),1,pass,pass,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D07,reviewer (Haiku sub-agent),1,fail,fail,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D08,reviewer (Haiku sub-agent),1,pass,pass,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D09,reviewer (Haiku sub-agent),1,fail,fail,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D10,reviewer (Haiku sub-agent),1,fail,fail,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D11,reviewer (Haiku sub-agent),1,pass,fail,fail,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D12,reviewer (Haiku sub-agent),1,fail,fail,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D01,reviewer (Haiku sub-agent),2,pass,pass,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D02,reviewer (Haiku sub-agent),2,fail,fail,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D03,reviewer (Haiku sub-agent),2,pass,pass,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D04,reviewer (Haiku sub-agent),2,pass,pass,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D05,reviewer (Haiku sub-agent),2,fail,fail,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D06,reviewer (Haiku sub-agent),2,pass,fail,fail,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D07,reviewer (Haiku sub-agent),2,fail,fail,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D08,reviewer (Haiku sub-agent),2,pass,pass,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D09,reviewer (Haiku sub-agent),2,fail,fail,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D10,reviewer (Haiku sub-agent),2,fail,fail,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D11,reviewer (Haiku sub-agent),2,pass,fail,fail,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D12,reviewer (Haiku sub-agent),2,fail,fail,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D01,reviewer (Haiku sub-agent),3,pass,fail,fail,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D02,reviewer (Haiku sub-agent),3,fail,fail,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D03,reviewer (Haiku sub-agent),3,pass,pass,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D04,reviewer (Haiku sub-agent),3,pass,fail,fail,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D05,reviewer (Haiku sub-agent),3,fail,fail,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D06,reviewer (Haiku sub-agent),3,pass,fail,fail,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D07,reviewer (Haiku sub-agent),3,fail,fail,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D08,reviewer (Haiku sub-agent),3,pass,fail,fail,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D09,reviewer (Haiku sub-agent),3,fail,fail,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D10,reviewer (Haiku sub-agent),3,fail,fail,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D11,reviewer (Haiku sub-agent),3,pass,pass,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+REV-D12,reviewer (Haiku sub-agent),3,fail,fail,pass,,,,,"severity threshold (code verdict); saved findings re-scored, no new model run","agent-session check; label by a second model labeller, not a person",,,
+DET-triage_42,deterministic,1,pass,42/42,pass,,,,,,,,,
+DET-routing_10,deterministic,1,pass,10/10,pass,,,,,,,,,
+DET-load_data,deterministic,1,pass,28/28 files,pass,,,,,,,,,
+DET-test_adoption,deterministic,1,pass,"51 tests ran, OK",pass,,,,,,,,,
+DET-test_change,deterministic,1,pass,"36 tests ran, OK",pass,,,,,cleared read-only folder attribute (environment only; see run log D10),first run 7 errors (PermissionError on temp-copy cleanup),,,
+DET-test_change_adversarial,deterministic,1,pass,"5 tests ran, OK",pass,,,,,,,,,
+DET-test_change_v2,deterministic,1,pass,"17 tests ran, OK",pass,,,,,,,,,
+DET-test_chief_of_staff,deterministic,1,pass,"38 tests ran, OK",pass,,,,,cleared read-only folder attribute (environment only; see run log D10),first run 24 errors (PermissionError on temp-copy cleanup),,,
+DET-test_cos_instructions,deterministic,1,pass,"4 tests ran, OK",pass,,,,,,,,,
+DET-test_data_layer,deterministic,1,pass,"23 tests ran, OK",pass,,,,,,,,,
+DET-test_data_v2,deterministic,1,pass,"28 tests ran, OK",pass,,,,,cleared read-only folder attribute (environment only; see run log D10),first run 1 error (PermissionError on temp-copy cleanup),,,
+DET-test_flags,deterministic,1,pass,"25 tests ran, OK",pass,,,,,,,,,
+DET-test_intake_triage,deterministic,1,pass,"32 tests ran, OK",pass,,,,,,,,,
+DET-test_investigator,deterministic,1,pass,"38 tests ran, OK",pass,,,,,,,,,
+DET-test_pack_run,deterministic,1,pass,"43 tests ran, OK",pass,,,,,,,,,
+DET-test_pack_run_console,deterministic,1,pass,"2 tests ran, OK",pass,,,,,,,,,
+DET-test_pack_v2,deterministic,1,pass,"70 tests ran, OK",pass,,,,,,,,,
+DET-test_plan,deterministic,1,pass,"44 tests ran, OK",pass,,,,,,,,,
+DET-test_review_loop,deterministic,1,pass,"12 tests ran, OK",pass,,,,,,,,,
+DET-test_review_submit,deterministic,1,pass,"8 tests ran, OK",pass,,,,,,,,,
+DET-test_reviewer,deterministic,1,pass,"37 tests ran, OK",pass,,,,,,,,,
+DET-test_router_v2,deterministic,1,pass,"27 tests ran, OK",pass,,,,,,,,,
+DET-test_runtime,deterministic,1,pass,"72 tests ran, OK",pass,,,,,,OK (1 skipped),,,
+DET-test_session_client,deterministic,1,pass,"2 tests ran, OK",pass,,,,,,,,,
+DET-test_t37_integration,deterministic,1,pass,"26 tests ran, OK",pass,,,,,,,,,
+DET-test_value_risk,deterministic,1,pass,"50 tests ran, OK",pass,,,,,,,,,
+DET-test_wave,deterministic,1,pass,"45 tests ran, OK",pass,,,,,,,,,
+DET-mutation_check_change,deterministic,1,pass,"every listed mutant CAUGHT (exit 0, 354 s)",pass,,,,,,run alone on a copy,,,
+DET-mutation_check_chief_of_staff,deterministic,1,pass,timed out,timed out,,,,,,"10-minute limit, run alone on a copy",,,
+DET-mutation_check_runtime,deterministic,1,pass,timed out,timed out,,,,,,"10-minute limit, run alone on a copy",,,
+DET-mutation_check_t35,deterministic,1,pass,timed out,timed out,,,,,,"10-minute limit, run alone on a copy",,,
+DET-mutation_check_t37,deterministic,1,pass,timed out,timed out,,,,,,"10-minute limit, run alone on a copy",,,

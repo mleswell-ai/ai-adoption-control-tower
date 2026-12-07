@@ -1,0 +1,13 @@
+use_case_id,idea_id,title,function,owner_role,tier,route,rules_fired,status,approved_by,approved_date,review_date
+UC-001,IDEA-0001,Audit working paper summariser,Audit,Audit lead,Amber,Owner sign-off with conditions,LEGACY,Approved,Helen Marsh,2026-05-14,2027-05-14
+UC-002,IDEA-0002,Tax technical research assistant,Tax,Tax lead,Green,Owner sign-off,LEGACY,Approved,Daniel Osei,2026-05-12,2027-05-12
+UC-003,IDEA-0003,Proposal first-draft generator,Advisory,Advisory lead,Green,Owner sign-off,LEGACY,Approved,Ruth Calloway,2026-05-17,2027-05-17
+UC-004,IDEA-0004,Contract summariser,Legal,Legal lead,Amber,Owner sign-off with conditions,LEGACY,Approved,Imran Haddad,2026-05-15,2027-05-15
+UC-005,IDEA-0005,Month-end commentary drafter,Finance,Finance lead,Green,Owner sign-off,LEGACY,Approved,Priya Shah,2026-05-26,2027-05-26
+UC-006,IDEA-0006,Job advert drafter,People,People lead,Green,Owner sign-off,LEGACY,Approved,Gareth Lloyd,2026-06-01,2027-06-01
+UC-007,IDEA-0007,IT service desk knowledge search,Technology,Technology lead,Green,Owner sign-off,LEGACY,Approved,Mei Lin Chow,2026-05-26,2027-05-26
+UC-008,IDEA-0008,Thought leadership editor,Business Development and Marketing,Business Development and Marketing lead,Green,Owner sign-off,LEGACY,Approved,Tom Ashworth,2026-05-24,2027-05-24
+UC-009,IDEA-0009,Sample selection explainer,Audit,Audit lead,Green,Owner sign-off,LEGACY,Approved,Helen Marsh,2026-06-09,2027-06-09
+UC-010,IDEA-0010,Client email first drafts,Tax,Tax lead,Amber,Owner sign-off with conditions,LEGACY,Approved,Daniel Osei,2026-05-17,2027-05-17
+UC-011,IDEA-0011,Meeting notes and actions,Advisory,Advisory lead,Amber,Owner sign-off with conditions,LEGACY,Approved,Ruth Calloway,2026-05-18,2027-05-18
+UC-012,IDEA-0012,Code review helper,Technology,Technology lead,Green,Owner sign-off,LEGACY,Approved,Mei Lin Chow,2026-06-01,2027-06-01

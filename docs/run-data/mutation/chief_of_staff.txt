@@ -1,0 +1,16 @@
+date 2026-12-07, no model, synthetic data, commit: see RESULTS.md
+CAUGHT  a tie is guessed, not clarified
+CAUGHT  requests to act are routed, not refused
+CAUGHT  R4 with two functions is guessed
+CAUGHT  refusal phrases matched loosely
+CAUGHT  row R0 can be deleted
+CAUGHT  unknown handlers allowed
+CAUGHT  handler order can be changed
+CAUGHT  top issue prefers Watch
+CAUGHT  provenance check off
+CAUGHT  decisions cap lifted
+CAUGHT  overdue conditions in the wrong order
+CAUGHT  A5 approved without the check question
+CAUGHT  A5 approved after a mismatch
+
+[TIMEOUT] exit code None, run time 3600 s

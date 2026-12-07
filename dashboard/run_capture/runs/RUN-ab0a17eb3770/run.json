@@ -1,0 +1,29 @@
+{
+ "run_id": "RUN-ab0a17eb3770",
+ "parent_run_id": "RUN-c07dc1c98d07",
+ "agent": "investigator",
+ "task": "{\"factors\": [\"capability\", \"confidence or ability\", \"worry or job security\", \"seeing value\", \"champion coverage\", \"role-level pattern\", \"location pattern\", \"tool or access friction\", \"workload or time\", \"policy or permission unclear\", \"vendor or contract\", \"benefit evidence\", \"overdue condition or control\", \"insufficient data\", \"other\"], \"menu_id\": \"M1\", \"question\": \"What sits behind the adoption status of Finance?\", \"slots\": {\"function\": \"Finance\"}, \"snapshot\": \".\", \"support_values\": [\"supported\", \"mixed\", \"not_supported\"]}",
+ "mode": "live",
+ "model": "claude-sonnet-5-5",
+ "tools": [
+  "adoption_summary",
+  "usage_cut",
+  "pulse_cut",
+  "capability_cut",
+  "theme_counts",
+  "structured_counts",
+  "value_risk_summary",
+  "item_list",
+  "item_lookup",
+  "compare"
+ ],
+ "prompt_hash": "d1ec75e624c1",
+ "config_version": "2.0-t37",
+ "started_at": "2026-12-06T17:20:26.510187Z",
+ "limits": {
+  "max_steps": 10,
+  "max_seconds": 3600.0,
+  "max_tokens": 150000,
+  "max_output_tokens": 4000
+ }
+}

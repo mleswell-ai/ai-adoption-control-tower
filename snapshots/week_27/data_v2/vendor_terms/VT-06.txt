@@ -1,0 +1,23 @@
+Slotwise Scheduling Ltd (fictional) - Customer Terms of Service (synthetic document for Fictional Services)
+Version 3.1
+
+1. Definitions and scope
+Either party may terminate this Agreement on ninety (90) days' written notice to the other party.
+Standard support is available between 09:00 and 17:30 UK time on Business Days, excluding bank holidays in England.
+
+2. Customer data and model training
+Customer Content is processed solely to provide the Services to the Customer and shall not be used for model training or product development purposes.
+
+3. Retention and deletion
+Customer Data is held only for as long as is necessary to provide the requested output and in any event no longer than fourteen (14) days.
+
+4. Where data is processed
+All Customer Data shall be stored and processed exclusively within data centres located in the United Kingdom.
+
+5. Sub-processors
+A list of authorised sub-processors is published on the Supplier's trust portal and the Customer may object to any new sub-processor on reasonable data protection grounds.
+
+6. General
+The Supplier shall use reasonable endeavours to make the Services available 99.5% of the time in each calendar month, excluding scheduled maintenance.
+Fees are payable annually in advance and are exclusive of VAT, which shall be added at the prevailing rate.
+Standard support is available between 09:00 and 17:30 UK time on Business Days, excluding bank holidays in England.

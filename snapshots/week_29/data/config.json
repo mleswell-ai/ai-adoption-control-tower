@@ -1,0 +1,51 @@
+{
+  "version": "0.5",
+  "organisation": "Fictional Services (fictional)",
+  "as_of_date": "2026-12-20",
+  "adoption_target": 50,
+  "stall_rule": {
+    "block_weeks": 4,
+    "min_fall_points": 3,
+    "min_falling_blocks": 2,
+    "min_gap_to_rest_points": 5
+  },
+  "sentiment_threshold": {
+    "lookback_months": 3,
+    "min_change": 0.3,
+    "min_se_multiple": 2,
+    "min_gap_to_rest": 0.3
+  },
+  "min_group_size": 10,
+  "pathway_bands": {
+    "bronze_below": 40,
+    "gold_from": 65
+  },
+  "change_signals": {
+    "capability_gap_points": 10
+  },
+  "cautious_factor": 0.5,
+  "downside_factor": 0.25,
+  "risk_threshold": 12,
+  "risk_impact_override": 5,
+  "capability_pass_mark": 70,
+  "approvers": {
+    "Audit lead": "Helen Marsh",
+    "Tax lead": "Daniel Osei",
+    "Advisory lead": "Ruth Calloway",
+    "Legal lead": "Imran Haddad",
+    "Finance lead": "Priya Shah",
+    "People lead": "Gareth Lloyd",
+    "Technology lead": "Mei Lin Chow",
+    "Business Development and Marketing lead": "Tom Ashworth",
+    "Data Protection Officer": "Alexis Brennan",
+    "Programme sponsor": "Catherine Ashby",
+    "Programme lead": "Programme Lead"
+  },
+  "_approvers_note": "All approver names are fictional. 'Programme Lead' is a placeholder for the demo user's own name, set in T08.",
+  "_note": "Change only through approval A8.",
+  "_value_risk_note": "cautious_factor 0.5, downside_factor 0.25, risk_threshold 12 and risk_impact_override 5 set in T12 (3 Dec 2026) as judgement calls applying HM Treasury Green Book (2026) optimism-bias guidance and the Orange Book (2023); evidence in agents/value-risk/README.md. Change only through approval A8.",
+  "_adoption_note": "adoption_target, stall_rule, sentiment_threshold and min_group_size set in T10 (3 Dec 2026, config version 0.3) as judgement calls informed by DBT (2025), Dillon et al. (2025), NHS Making Data Count (2018, 2019) and Government Analysis Function (2026); evidence in ADOPTION-ANALYST.md. Change only through approval A8.",
+  "_change_note": "pathway_bands (Bronze below 40%, Silver 40% to under 65%, Gold 65% or more of staff passing the capability diagnostic) and change_signals.capability_gap_points 10 set in T11 (3 Dec 2026, config version 0.4) as judgement calls; evidence in agents/change-enablement/README.md. Change only through approval A8.",
+  "routing_fingerprint": "4f36c94ae774",
+  "_routing_note": "routing_fingerprint (first 12 characters of the SHA-256 of data/routing.csv, line endings normalised) set in T13 (3 Dec 2026, config version 0.5): the approved routing table. The router refuses to run, and load_data.py fails, if routing.csv differs. Change only through approval A8."
+}

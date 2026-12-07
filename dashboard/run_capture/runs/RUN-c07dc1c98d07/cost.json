@@ -1,0 +1,128 @@
+{
+ "mode": "agent-session",
+ "rows": [
+  {
+   "role": "planning",
+   "run_id": "RUN-7da845be152d",
+   "status": "complete",
+   "steps": 1,
+   "tokens_in": 2143,
+   "tokens_out": 142,
+   "seconds": 0.506,
+   "max_seconds": 3600.0,
+   "model": "agent-session (estimated tokens)"
+  },
+  {
+   "role": "investigator_1",
+   "run_id": "RUN-ab0a17eb3770",
+   "status": "complete",
+   "steps": 8,
+   "tokens_in": 36822,
+   "tokens_out": 1068,
+   "seconds": 4.741,
+   "max_seconds": 3600,
+   "model": "agent-session (estimated tokens)"
+  },
+  {
+   "role": "investigator_2",
+   "run_id": "RUN-cdd87f0cebdb",
+   "status": "blocked",
+   "steps": 6,
+   "tokens_in": 22860,
+   "tokens_out": 830,
+   "seconds": 3.856,
+   "max_seconds": 3600,
+   "model": "agent-session (estimated tokens)"
+  },
+  {
+   "role": "investigator_3",
+   "run_id": "RUN-ef8ca5d17e94",
+   "status": "complete",
+   "steps": 4,
+   "tokens_in": 11183,
+   "tokens_out": 505,
+   "seconds": 2.039,
+   "max_seconds": 3600,
+   "model": "agent-session (estimated tokens)"
+  },
+  {
+   "role": "investigator_4",
+   "run_id": "RUN-71e68ef2d98d",
+   "status": "complete",
+   "steps": 5,
+   "tokens_in": 13895,
+   "tokens_out": 676,
+   "seconds": 2.541,
+   "max_seconds": 3600,
+   "model": "agent-session (estimated tokens)"
+  },
+  {
+   "role": "plan_change_enablement_1",
+   "run_id": "RUN-2fd2e79ad837",
+   "status": "complete",
+   "steps": 4,
+   "tokens_in": 30933,
+   "tokens_out": 1298,
+   "seconds": 2.549,
+   "max_seconds": 3600.0,
+   "model": "agent-session (estimated tokens)"
+  },
+  {
+   "role": "plan_change_enablement_2",
+   "run_id": "RUN-1ddbfffdea0c",
+   "status": "complete",
+   "steps": 4,
+   "tokens_in": 31278,
+   "tokens_out": 1253,
+   "seconds": 2.532,
+   "max_seconds": 3600.0,
+   "model": "agent-session (estimated tokens)"
+  },
+  {
+   "role": "plan_reviewer_1",
+   "run_id": "RUN-d82ff77bb6f4",
+   "status": "complete",
+   "steps": 1,
+   "tokens_in": 7724,
+   "tokens_out": 141,
+   "seconds": 0.511,
+   "max_seconds": 3600.0,
+   "model": "agent-session (estimated tokens)"
+  },
+  {
+   "role": "pack_chief_of_staff_steer_1",
+   "run_id": "RUN-fb4a158ef263",
+   "status": "complete",
+   "steps": 1,
+   "tokens_in": 619,
+   "tokens_out": 34,
+   "seconds": 0.503,
+   "max_seconds": 3600.0,
+   "model": "agent-session (estimated tokens)"
+  },
+  {
+   "role": "pack_reviewer_1",
+   "run_id": "RUN-4ff7cc98c7ac",
+   "status": "complete",
+   "steps": 1,
+   "tokens_in": 12774,
+   "tokens_out": 23,
+   "seconds": 0.513,
+   "max_seconds": 3600.0,
+   "model": "agent-session (estimated tokens)"
+  }
+ ],
+ "totals": {
+  "tokens_in": 170231,
+  "tokens_out": 5970,
+  "tokens": 176201,
+  "run_seconds": 20.291,
+  "wall_seconds": 20.579,
+  "tokens_per_pack": 800000,
+  "share_used_percent": 22.0,
+  "runs_launched": 10,
+  "retries": 0,
+  "max_at_once_observed": 3
+ },
+ "agent_session": true
+}

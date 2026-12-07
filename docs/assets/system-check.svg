@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1543" height="350" viewBox="0 0 1543 350" role="img" aria-label="Terminal window showing the output of python tests/system_check.py">
+<rect width="1543" height="350" rx="10" fill="#0D1117"/>
+<rect width="1543" height="34" rx="10" fill="#161B22"/>
+<rect y="24" width="1543" height="10" fill="#161B22"/>
+<circle cx="20" cy="17" r="6" fill="#FF5F56"/>
+<circle cx="40" cy="17" r="6" fill="#FFBD2E"/>
+<circle cx="60" cy="17" r="6" fill="#27C93F"/>
+<text x="771" y="22" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="13" fill="#8B949E">python tests/system_check.py</text>
+<text x="20" y="58" xml:space="preserve" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14" fill="#7EE787">PASS  S01 data files load - 28 of 28 files PASS</text>
+<text x="20" y="78" xml:space="preserve" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14" fill="#7EE787">PASS  S02 pack request routes to R1</text>
+<text x="20" y="98" xml:space="preserve" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14" fill="#7EE787">PASS  S03 a request to act is refused</text>
+<text x="20" y="118" xml:space="preserve" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14" fill="#7EE787">PASS  S04 whole version 2 pack run - re-run from saved answers; pack run RUN-8df6902cad1d</text>
+<text x="20" y="138" xml:space="preserve" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14" fill="#7EE787">PASS  S05 T37 run checker, offline replay included - 14 of 14 checks pass</text>
+<text x="20" y="158" xml:space="preserve" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14" fill="#7EE787">PASS  S06 cost summary for the run</text>
+<text x="20" y="178" xml:space="preserve" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14" fill="#7EE787">PASS  S07 a person other than the named approver is refused</text>
+<text x="20" y="198" xml:space="preserve" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14" fill="#7EE787">PASS  S08 named approver approves the pack (A5) - APR-0002 by Programme Lead</text>
+<text x="20" y="218" xml:space="preserve" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14" fill="#7EE787">PASS  S09 new idea triaged Red by the rules, then A1, then A2 - Recorded. APR-0004: UC-013 set to Approved by Daniel Osei; Alexis Brennan; review 2027-06-07; 9 condition(s) opened</text>
+<text x="20" y="238" xml:space="preserve" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14" fill="#7EE787">PASS  S10 Change and Enablement plan approved (A3 then A4) - Recorded. APR-0005: PLAN-0001 messages Cleared to send (a person sends them outside the system)</text>
+<text x="20" y="258" xml:space="preserve" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14" fill="#7EE787">PASS  S11 four-week follow-up check - Result: did not move.</text>
+<text x="20" y="278" xml:space="preserve" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14" fill="#7EE787">PASS  S12 Decision Log chain intact and data files still load - 21 log rows; 28 of 28 files PASS</text>
+<text x="20" y="298" xml:space="preserve" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14" fill="#C9D1D9"></text>
+<text x="20" y="318" xml:space="preserve" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14" fill="#C9D1D9">RESULT: PASS - 12 of 12 steps (re-run from saved answers)</text>
+</svg>

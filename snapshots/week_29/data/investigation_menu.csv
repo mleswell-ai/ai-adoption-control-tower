@@ -1,0 +1,7 @@
+menu_id,question,slots,eligible_when
+M1,What sits behind the adoption status of {function}?,function,The function is Stalling or Watch
+M2,What sits behind the shift in {measure} in {function}?,function+measure,A sentiment shift of concern is flagged for the function
+M3,Is a capability gap holding {function} back?,function,Tested capability is 10 points or more below the rest of the firm
+M4,Is the benefit claim for {use_case} supported?,use_case,"The claim is unverified, or a new claim arrived this week"
+M5,"What is the exposure from the conditions, risks or events linked to {use_case}{function}?",use_case|function,"An overdue condition, a risk at or above the threshold, or a vendor notice or near-miss event that names a registered use case"
+M6,"What is different in {function}, where adoption is leading, that could be tested elsewhere?",function,The function is Leading

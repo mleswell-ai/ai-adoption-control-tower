@@ -1,0 +1,11 @@
+﻿python : .....................
+At line:2 char:1
++ python -m unittest dashboard/test_dashboard.py > "docs\T16 Demo pack\ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (.....................:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+----------------------------------------------------------------------
+Ran 21 tests in 4.624s
+
+OK

@@ -1,0 +1,18 @@
+{
+  "org": "org_120",
+  "menu_id": "M1",
+  "function": "Finance",
+  "mode": "agent-session check (Haiku sub-agent), not a live run",
+  "status": "blocked",
+  "problems": [
+    "status is insufficient_data but no tool reported insufficient data"
+  ],
+  "run_id": "RUN-3eacef22b9fb",
+  "steps": 6,
+  "tokens_in": 22819,
+  "tokens_out": 725,
+  "stop": "end_turn",
+  "error": "",
+  "facts": 44,
+  "hypotheses": null
+}

@@ -1,0 +1,21 @@
+{
+ "run_id": "RUN-4ff7cc98c7ac",
+ "parent_run_id": "RUN-c07dc1c98d07",
+ "agent": "reviewer",
+ "mode": "live",
+ "status": "complete",
+ "stop_reason": "end_turn",
+ "error_type": null,
+ "steps": 1,
+ "model_calls": 1,
+ "tool_calls": 0,
+ "tools_refused": 0,
+ "tokens_in": 12774,
+ "tokens_out": 23,
+ "tokens_total": 12797,
+ "seconds": 0.513,
+ "model": "agent-session (estimated tokens)",
+ "started_at": "2026-12-06T17:20:42.836908Z",
+ "final_hash": "68dfc47fdd01",
+ "trace": "run:RUN-4ff7cc98c7ac trace:52b1e19f6dfa"
+}

@@ -1,0 +1,23 @@
+Portalwise Client Systems Ltd (fictional) - Customer Terms of Service (synthetic document for Fictional Services)
+Version 3.1
+
+1. Definitions and scope
+This Agreement and any dispute or claim arising out of or in connection with it shall be governed by and construed in accordance with the law of England and Wales.
+The Supplier shall use reasonable endeavours to make the Services available 99.5% of the time in each calendar month, excluding scheduled maintenance.
+
+2. Customer data and model training
+The Supplier shall not use Customer Data, including prompts, inputs and outputs, to train, retrain or improve any machine learning or foundation model.
+
+3. Retention and deletion
+The Supplier may retain Customer Data, including inputs and outputs, for a period of up to twenty-four (24) months for service improvement, security and audit purposes.
+
+4. Where data is processed
+Inference requests may be routed to the Supplier's global infrastructure to optimise availability and performance, and processing location cannot be guaranteed.
+
+5. Sub-processors
+The Customer gives general authorisation for the Supplier to appoint third-party service providers as required from time to time.
+
+6. General
+No variation of this Agreement shall be effective unless it is in writing and signed by the authorised representatives of both parties.
+Either party may terminate this Agreement on ninety (90) days' written notice to the other party.
+This Agreement constitutes the entire agreement between the parties and supersedes all previous agreements, promises and understandings between them relating to its subject matter.

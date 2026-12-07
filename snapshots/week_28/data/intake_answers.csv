@@ -1,0 +1,1 @@
+use_case_id,idea_id,triage_date,confirmed_at,proposer_name,rules_version,guard_flags,function,data_types,client_data,personal_data,special_category,automated_decision,people_decision,monitoring,regulated_output,external_publication,client_facing,vendor,vendor_status,human_review,autonomy,scale,people_told

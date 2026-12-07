@@ -1,0 +1,23 @@
+Runbook Assist Ltd (fictional) - Customer Terms of Service (synthetic document for Fictional Services)
+Version 3.1
+
+1. Definitions and scope
+Either party may terminate this Agreement on ninety (90) days' written notice to the other party.
+Either party may terminate this Agreement with immediate effect if the other party commits a material breach which is not remedied within thirty (30) days of written notice.
+
+2. Customer data and model training
+The Supplier warrants that no Customer inputs or generated outputs will be incorporated into any training dataset, whether for the Customer's models or those of any third party.
+
+3. Retention and deletion
+Following termination, the Supplier may continue to hold Customer Data in backup systems for such period as is consistent with its standard retention schedule, which may exceed two (2) years.
+
+4. Where data is processed
+All Customer Data shall be stored and processed exclusively within data centres located in the United Kingdom.
+
+5. Sub-processors
+A list of authorised sub-processors is published on the Supplier's trust portal and the Customer may object to any new sub-processor on reasonable data protection grounds.
+
+6. General
+The Supplier shall use reasonable endeavours to make the Services available 99.5% of the time in each calendar month, excluding scheduled maintenance.
+Invoices are payable within thirty (30) days of the date of invoice.
+The courts of England and Wales shall have exclusive jurisdiction to settle any dispute or claim arising out of or in connection with this Agreement.

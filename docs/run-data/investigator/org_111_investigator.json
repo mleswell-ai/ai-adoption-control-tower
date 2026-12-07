@@ -1,0 +1,83 @@
+{
+  "org": "org_111",
+  "menu_id": "M1",
+  "function": "Finance",
+  "mode": "agent-session check (Haiku sub-agent), not a live run",
+  "status": "complete",
+  "problems": [],
+  "run_id": "RUN-e411ba0bb944",
+  "steps": 6,
+  "tokens_in": 22838,
+  "tokens_out": 938,
+  "stop": "end_turn",
+  "error": "",
+  "facts": 44,
+  "hypotheses": [
+    {
+      "factor": "worry or job security",
+      "about": "Finance",
+      "support": "supported",
+      "statement": "Worry about AI and job security may be contributing to the Finance position, with the pulse showing a change of {F37} on worry and a change of {F36} on feeling safe to say AI is not working.",
+      "evidence_for": [
+        "F37",
+        "F36"
+      ],
+      "evidence_against": [],
+      "would_settle": "A pulse cut by role level for the same months, to show whether the worry change is spread across Finance roles or sits in one role level."
+    },
+    {
+      "factor": "confidence or ability",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Confidence using AI may have fallen in Finance, with a change of {F35} on the pulse, which could sit alongside the stall shown by {F12}.",
+      "evidence_for": [
+        "F35",
+        "F12"
+      ],
+      "evidence_against": [
+        "F44"
+      ],
+      "would_settle": "Confidence pulse scores by role level, and the tested capability pass rates for both test waves split by role level."
+    },
+    {
+      "factor": "capability",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Tested capability in Finance may still be low at {F40}, although the later test wave is higher than the baseline by {F44}, so capability may not be the main gap.",
+      "evidence_for": [
+        "F40"
+      ],
+      "evidence_against": [
+        "F44"
+      ],
+      "would_settle": "Capability pass rates by role level for both test waves, together with the numbers tested in each wave ({F41} and {F43})."
+    },
+    {
+      "factor": "seeing value",
+      "about": "Finance",
+      "support": "mixed",
+      "statement": "Finance staff may be seeing less value in AI, with a change of {F39} on the pulse, while pressure to use AI moved by {F38}.",
+      "evidence_for": [
+        "F39"
+      ],
+      "evidence_against": [
+        "F38"
+      ],
+      "would_settle": "Pulse scores on seeing value by role level for the same months, and the usage split by role level once it can be shown safely."
+    },
+    {
+      "factor": "champion coverage",
+      "about": "Finance",
+      "support": "not_supported",
+      "statement": "Low champion coverage may explain part of the Finance gap to the rest of the firm, but coverage of {F30} is close to Audit at {F28} and Advisory at {F27}, which have different statuses.",
+      "evidence_for": [
+        "F30"
+      ],
+      "evidence_against": [
+        "F28",
+        "F27"
+      ],
+      "would_settle": "Usage by champion status for Finance once the cut is not suppressed, or a comparison of usage between Finance and the other functions with similar coverage."
+    }
+  ]
+}

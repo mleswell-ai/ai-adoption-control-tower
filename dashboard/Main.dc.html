@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>AI adoption dashboard</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EEF1F4}
+a{color:#1F4FD8}a:hover{color:#142033}
+*{box-sizing:border-box}
+.num{font-variant-numeric:tabular-nums}
+button{font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid #F6C9A8;outline-offset:2px}
+</style>
+</helmet>
+<div style="font-family:'Schibsted Grotesk',system-ui,sans-serif;color:#142033;background:#EEF1F4;min-height:100vh;padding:0 0 64px">
+
+<header style="background:#142033;color:#FFFFFF">
+<div style="max-width:1360px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between">
+<div style="display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline">
+<span style="font-size:18px;font-weight:700">Fictional Services</span>
+<span style="font-size:16px;color:#C9D2DF">AI Adoption Control Tower: weekly decision pack and how it was produced</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:14px;color:#C9D2DF">
+<span style="color:#142033;background:#F6C9A8;font-weight:600;padding:4px 10px;border-radius:4px">Synthetic data, simulated run</span>
+<span>As of {{asOf}}</span>
+<span>Usage weeks {{weeks}}</span>
+<span>Config {{config}}</span>
+</div>
+</div>
+<nav aria-label="Dashboard views" style="max-width:1360px;margin:0 auto;padding:0 32px;display:flex;flex-wrap:wrap;gap:4px">
+<button type="button" onClick="{{ goPack }}" aria-pressed="{{ packPressed }}" style="min-height:48px;padding:0 20px;border:0;border-radius:8px 8px 0 0;font-size:16px;font-weight:600;background:{{tabPackBg}};color:{{tabPackFg}}">For the steering group</button>
+<button type="button" onClick="{{ goSystem }}" aria-pressed="{{ systemPressed }}" style="min-height:48px;padding:0 20px;border:0;border-radius:8px 8px 0 0;font-size:16px;font-weight:600;background:{{tabSysBg}};color:{{tabSysFg}}">How the system worked</button>
+</nav>
+</header>
+
+<main style="max-width:1360px;margin:0 auto;padding:32px 32px 0;display:flex;flex-direction:column;gap:28px">
+<sc-if value="{{ showPack }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-direction:column;gap:28px">
+
+<section style="display:flex;flex-wrap:wrap;gap:28px;align-items:stretch">
+<div style="flex:999 1 620px;min-width:0;background:#FFFFFF;border-radius:10px;padding:32px 36px;display:flex;flex-direction:column;gap:22px">
+<p style="margin:0;font-size:14px;color:#56637A">Steering pack {{packId}}, a draft waiting for the programme lead's approval</p>
+<h1 style="margin:0;font-size:40px;line-height:1.12;font-weight:700;letter-spacing:-0.01em;max-width:24ch">Decide this week: approve or reject the Finance intervention plan.</h1>
+<p style="margin:0;font-size:18px;line-height:1.5;color:#2C3A50;max-width:62ch">Finance adoption has fallen for three blocks in a row, to {{finRate}}. That is {{finGap}} points below the rest of the firm. Finance staff are more worried about what AI means for their jobs ({{finWorry}} out of 5) and less sure they can say when it is not working ({{finSafe}}). Tax leads the firm at {{taxRate}}.</p>
+<p style="margin:0;font-size:15px;line-height:1.5;color:#2C3A50;max-width:62ch;padding:12px 16px;background:#EEF1F4;border-radius:6px"><span style="font-weight:600">Chief of Staff's steer.</span> {{steer}}</p>
+<div style="display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-end">
+<div style="position:relative;display:flex;gap:10px;align-items:flex-end;height:150px;padding-top:24px" role="img" aria-label="{{leadAria}}">
+<div style="position:absolute;left:0;right:0;bottom:{{leadTargetB}};border-top:2px dashed #142033" aria-hidden="true"></div>
+<sc-for list="{{leadBlocks}}" as="b" hint-placeholder-count="6">
+<div style="display:flex;flex-direction:column;align-items:center;gap:4px;width:46px">
+<span class="num" style="font-size:13px;color:#2C3A50">{{b.v}}</span>
+<div style="width:34px;height:{{b.h}};background:{{b.c}};border-radius:3px 3px 0 0"></div>
+<span style="font-size:12px;color:#56637A">wk {{b.wk}}</span>
+</div>
+</sc-for>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:14px;color:#56637A;max-width:34ch;padding-bottom:20px">
+<span><span style="display:inline-block;width:18px;border-top:2px dashed #142033;vertical-align:middle;margin-right:8px"></span>Target {{targetPct}} weekly active</span>
+<span><span style="display:inline-block;width:12px;height:12px;background:#B04A0E;border-radius:2px;vertical-align:middle;margin-right:8px"></span>Falling blocks counted by the stall rule</span>
+<span>Rates are 4-week averages, scale from zero.</span>
+</div>
+</div>
+</div>
+
+<aside style="flex:1 1 420px;min-width:0;background:#FFFFFF;border-radius:10px;padding:28px 28px 20px;display:flex;flex-direction:column;gap:14px" aria-labelledby="dec-h">
+<h2 id="dec-h" style="margin:0;font-size:22px;font-weight:700">Decisions needed this week</h2>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#56637A">Agents flag and draft. A named person decides, and every decision is logged. The pack carries three at most.</p>
+<ol style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column">
+<sc-for list="{{decisions2}}" as="d" hint-placeholder-count="3">
+<li style="padding:14px 0;border-top:1px solid #D5DBE3;display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px 10px">
+<span class="num" style="font-size:20px;font-weight:700;color:#1F4FD8;line-height:1.2">{{d.n}}</span>
+<span style="font-size:15px;font-weight:600;line-height:1.35">{{d.what}}</span>
+<span></span>
+<span style="font-size:14px;line-height:1.45;color:#2C3A50">Decides: {{d.who}}. {{d.options}}.</span>
+<span></span>
+<span style="font-size:13px;line-height:1.45;color:#56637A">If not decided: {{d.ifNot}}. {{d.tier}}: {{d.tierName}}.</span>
+</li>
+</sc-for>
+</ol>
+<sc-if value="{{ hasPending }}" hint-placeholder-val="{{ true }}">
+<div style="border-top:1px solid #D5DBE3;padding-top:12px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:13px;color:#56637A">Also pending</span>
+<sc-for list="{{pending}}" as="q" hint-placeholder-count="1">
+<span style="font-size:14px;line-height:1.45;color:#2C3A50">{{q.what}}. {{q.tier}}. {{q.who}}.</span>
+</sc-for>
+</div>
+</sc-if>
+<span style="font-size:13px;color:#56637A">The first version of this dashboard listed {{decisionCount}} items waiting for a person; the pack now ranks them and caps the list.</span>
+</aside>
+</section>
+
+<section style="background:#FFFFFF;border-radius:10px;padding:28px 32px;display:flex;flex-direction:column;gap:18px" aria-labelledby="tf-h">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:baseline">
+<h2 id="tf-h" style="margin:0;font-size:22px;font-weight:700">Top finding: {{tfFactor}} in {{tfAbout}}</h2>
+<span style="font-size:14px;color:#56637A">From an Investigator. A possible explanation rated {{tfSupport}}, not a cause.</span>
+</div>
+<p style="margin:0;font-size:17px;line-height:1.5;color:#2C3A50;max-width:86ch">{{tfStatement}}</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
+<div style="padding:16px 18px;border:1px solid #D5DBE3;border-radius:8px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;font-weight:600;color:#1F4FD8">Strongest evidence for</span>
+<span style="font-size:15px;line-height:1.45">{{tfFor.text}}</span>
+<span style="font-size:13px;color:#56637A">{{tfFor.src}}</span>
+</div>
+<div style="padding:16px 18px;border:1px solid #D5DBE3;border-radius:8px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;font-weight:600;color:#B04A0E">Strongest evidence against</span>
+<span style="font-size:15px;line-height:1.45">{{tfAgainst.text}}</span>
+<span style="font-size:13px;color:#56637A">{{tfAgainst.src}}</span>
+</div>
+<div style="padding:16px 18px;border:1px solid #D5DBE3;border-radius:8px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;font-weight:600">What would settle it</span>
+<span style="font-size:15px;line-height:1.45">{{tfSettle}}</span>
+</div>
+</div>
+<p style="margin:0;font-size:13px;line-height:1.5;color:#56637A">Comment themes in this run come from the practice labels planted in the synthetic data, not from a model reading the comments. Themes are counted only for groups of 10 or more, and no comment text is shown.</p>
+<sc-if value="{{ hasNotAvail }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-direction:column;gap:6px;padding:14px 16px;background:#FBEDE4;border-radius:6px">
+<span style="font-size:14px;font-weight:600;color:#B04A0E">Not available this week</span>
+<sc-for list="{{notAvail}}" as="x" hint-placeholder-count="1">
+<span style="font-size:14px;line-height:1.45;color:#2C3A50">{{x.t}}: the report was held back by the automatic check, so nothing unverified reached this page. {{x.why}}.</span>
+</sc-for>
+</div>
+</sc-if>
+</section>
+
+<section aria-label="Headline measures" style="background:#FFFFFF;border-radius:10px;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))">
+<div style="padding:22px 24px;border-right:1px solid #D5DBE3;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#56637A">Weekly active, whole firm</span>
+<span class="num" style="font-size:34px;font-weight:700;line-height:1">{{firmRate}}</span>
+<span class="num" style="font-size:14px;color:#2C3A50">{{firmChg}} points on previous 4 weeks. Target {{targetPct}}.</span>
+</div>
+<div style="padding:22px 24px;border-right:1px solid #D5DBE3;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#56637A">Functions at or above target</span>
+<span class="num" style="font-size:34px;font-weight:700;line-height:1">{{onTarget}}</span>
+<span style="font-size:14px;color:#2C3A50">{{onTargetNames}}</span>
+</div>
+<div style="padding:22px 24px;border-right:1px solid #D5DBE3;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#56637A">Capability pass rate, month 6</span>
+<span class="num" style="font-size:34px;font-weight:700;line-height:1">{{capNow}}</span>
+<span class="num" style="font-size:14px;color:#2C3A50">Up from {{capBase}} at baseline. {{capTook}} took it.</span>
+</div>
+<div style="padding:22px 24px;border-right:1px solid #D5DBE3;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#56637A">Verified net hours released</span>
+<span class="num" style="font-size:34px;font-weight:700;line-height:1">{{netHours}}</span>
+<span class="num" style="font-size:14px;color:#2C3A50">Cautious {{cautious}}. Downside {{downside}}.</span>
+</div>
+<div style="padding:22px 24px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#56637A">Claimed hours not counted</span>
+<span class="num" style="font-size:34px;font-weight:700;line-height:1;color:#B04A0E">{{unverified}}</span>
+<span style="font-size:14px;color:#2C3A50">No verified baseline yet</span>
+</div>
+</section>
+
+<section style="background:#FFFFFF;border-radius:10px;padding:28px 32px" aria-labelledby="use-h">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:baseline;margin-bottom:16px">
+<h2 id="use-h" style="margin:0;font-size:22px;font-weight:700">Weekly use by function against the {{targetPct}} target</h2>
+<span style="font-size:14px;color:#56637A">Adoption Analyst. Weeks {{weeks}}, change against weeks 19 to 22.</span>
+</div>
+<div style="overflow-x:auto">
+<div style="min-width:860px;display:flex;flex-direction:column">
+<div style="display:grid;grid-template-columns:170px 70px minmax(0,1fr) 70px 70px 150px 190px;gap:16px;padding:8px 0;font-size:13px;color:#56637A;border-bottom:1px solid #D5DBE3">
+<span>Function</span><span style="text-align:right">Staff</span><span>Weekly active</span><span style="text-align:right">Rate</span><span style="text-align:right">Change</span><span>Six 4-week blocks</span><span>Status</span>
+</div>
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="8">
+<div style="display:grid;grid-template-columns:170px 70px minmax(0,1fr) 70px 70px 150px 190px;gap:16px;align-items:center;padding:10px 0;border-bottom:1px solid #E4E8EE">
+<span style="font-size:15px;font-weight:600">{{r.name}}</span>
+<span class="num" style="font-size:14px;color:#56637A;text-align:right">{{r.head}}</span>
+<div style="position:relative;height:18px;background:#EEF1F4;border-radius:3px">
+<div style="height:18px;width:{{r.barW}};background:{{r.barC}};border-radius:3px"></div>
+<div style="position:absolute;top:-4px;bottom:-4px;left:{{rowTargetL}};border-left:2px dashed #142033" aria-hidden="true"></div>
+</div>
+<span class="num" style="font-size:15px;font-weight:600;text-align:right">{{r.rate}}</span>
+<span class="num" style="font-size:14px;text-align:right;color:{{r.chgC}}">{{r.chg}}</span>
+<div style="display:flex;gap:4px;align-items:flex-end;height:44px" aria-hidden="true">
+<sc-for list="{{r.blocks}}" as="k" hint-placeholder-count="6">
+<div style="width:16px;height:{{k.h}};background:{{k.c}};border-radius:2px 2px 0 0"></div>
+</sc-for>
+</div>
+<span style="justify-self:start;font-size:13px;font-weight:600;padding:4px 10px;border-radius:4px;border:1px solid {{r.sC}};color:{{r.sC}};background:{{r.sBg}}">{{r.status}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="display:flex;flex-wrap:wrap;gap:28px">
+<div style="flex:1 1 520px;min-width:0;background:#FFFFFF;border-radius:10px;padding:28px 32px" aria-labelledby="sent-h">
+<h2 id="sent-h" style="margin:0 0 4px;font-size:22px;font-weight:700">Confidence against worry</h2>
+<p style="margin:0 0 18px;font-size:14px;color:#56637A">Adoption Analyst. Pulse survey, November, average on a 1 to 5 scale. Orange names have a shift of concern.</p>
+<div style="display:flex;gap:20px;font-size:13px;color:#2C3A50;margin-bottom:10px">
+<span><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#1F4FD8;vertical-align:middle;margin-right:6px"></span>Confidence</span>
+<span><span style="display:inline-block;width:11px;height:11px;border-radius:2px;background:#B04A0E;vertical-align:middle;margin-right:6px"></span>Worry about my job</span>
+</div>
+<sc-for list="{{sent}}" as="s" hint-placeholder-count="8">
+<div style="display:grid;grid-template-columns:140px minmax(0,1fr) 92px;gap:14px;align-items:center;padding:7px 0;border-top:1px solid #E4E8EE">
+<span style="font-size:14px;color:{{s.nameC}};font-weight:{{s.weight}}">{{s.name}}</span>
+<div style="position:relative;height:16px" role="img" aria-label="{{s.name}}: confidence {{s.conf}}, worry {{s.worry}}">
+<div style="position:absolute;left:0;right:0;top:7px;border-top:1px solid #C3CBD6"></div>
+<div style="position:absolute;top:2px;left:{{s.confL}};width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#1F4FD8"></div>
+<div style="position:absolute;top:2px;left:{{s.worryL}};width:12px;height:12px;margin-left:-6px;border-radius:2px;background:#B04A0E"></div>
+</div>
+<span class="num" style="font-size:13px;color:#56637A;text-align:right">{{s.conf}} / {{s.worry}}</span>
+</div>
+</sc-for>
+<div style="display:grid;grid-template-columns:140px minmax(0,1fr) 92px;gap:14px;font-size:12px;color:#56637A;padding-top:4px">
+<span></span><span style="display:flex;justify-content:space-between"><span>1 strongly disagree</span><span>5 strongly agree</span></span><span></span>
+</div>
+</div>
+
+<div style="flex:1 1 520px;min-width:0;background:#FFFFFF;border-radius:10px;padding:28px 32px" aria-labelledby="cap-h">
+<h2 id="cap-h" style="margin:0 0 4px;font-size:22px;font-weight:700">Capability pass rate, baseline to month 6</h2>
+<p style="margin:0 0 18px;font-size:14px;color:#56637A">Diagnostic score of 70 or more, of those who took each wave. Orange gains are under 10 points.</p>
+<sc-for list="{{cap}}" as="c" hint-placeholder-count="8">
+<div style="display:grid;grid-template-columns:140px minmax(0,1fr) 150px;gap:14px;align-items:center;padding:8px 0;border-top:1px solid #E4E8EE">
+<span style="font-size:14px">{{c.name}}</span>
+<div style="position:relative;height:16px;background:#EEF1F4;border-radius:3px" role="img" aria-label="{{c.name}}: {{c.b}} at baseline, {{c.s}} at month 6">
+<div style="position:absolute;top:7px;height:2px;left:{{c.bL}};width:{{c.w}};background:{{c.c}}"></div>
+<div style="position:absolute;top:3px;left:{{c.bL}};width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#FFFFFF;border:2px solid #8794A8"></div>
+<div style="position:absolute;top:2px;left:calc({{c.bL}} + {{c.w}});width:12px;height:12px;margin-left:-6px;border-radius:50%;background:{{c.c}}"></div>
+</div>
+<span class="num" style="font-size:13px;color:#2C3A50;text-align:right">{{c.b}} to {{c.s}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section style="display:flex;flex-wrap:wrap;gap:28px">
+<div style="flex:1 1 380px;min-width:0;background:#FFFFFF;border-radius:10px;padding:28px 32px" aria-labelledby="val-h">
+<h2 id="val-h" style="margin:0 0 4px;font-size:22px;font-weight:700">Verified against unverified hours</h2>
+<p style="margin:0 0 18px;font-size:14px;color:#56637A">Value and Risk. No verified baseline, no benefit claim. Capacity released, not cash.</p>
+<div style="display:flex;gap:14px;align-items:flex-end;height:140px;padding-bottom:4px" role="img" aria-label="Verified net hours by month, July to November">
+<sc-for list="{{months}}" as="mo" hint-placeholder-count="5">
+<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px">
+<span class="num" style="font-size:13px;color:#2C3A50">{{mo.v}}</span>
+<div style="width:100%;max-width:48px;height:{{mo.h}};background:#1F4FD8;border-radius:3px 3px 0 0"></div>
+<span style="font-size:12px;color:#56637A">{{mo.m}}</span>
+</div>
+</sc-for>
+</div>
+<dl style="margin:16px 0 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;font-size:14px">
+<dt style="color:#56637A">Claimed, verified use cases</dt><dd class="num" style="margin:0;text-align:right">{{claimed}}</dd>
+<dt style="color:#56637A">Less checking and rework</dt><dd class="num" style="margin:0;text-align:right">{{checking}}</dd>
+<dt style="font-weight:600;border-top:1px solid #D5DBE3;padding-top:8px">Verified net hours</dt><dd class="num" style="margin:0;text-align:right;font-weight:600;border-top:1px solid #D5DBE3;padding-top:8px">{{netHours}}</dd>
+<dt style="color:#B04A0E">UC-004 Contract summariser, not counted</dt><dd class="num" style="margin:0;text-align:right;color:#B04A0E">{{unverified}}</dd>
+</dl>
+</div>
+
+<div style="flex:1 1 320px;min-width:0;background:#FFFFFF;border-radius:10px;padding:28px 32px" aria-labelledby="pipe-h">
+<h2 id="pipe-h" style="margin:0 0 4px;font-size:22px;font-weight:700">Use-case pipeline</h2>
+<p style="margin:0 0 18px;font-size:14px;color:#56637A">Intake and Triage. Tiers come from the rules, never the model.</p>
+<table style="width:100%;border-collapse:collapse;font-size:14px">
+<thead><tr style="color:#56637A;font-size:13px;text-align:right"><th scope="col" style="text-align:left;font-weight:500;padding:6px 0">Tier</th><th scope="col" style="font-weight:500">Proposed</th><th scope="col" style="font-weight:500">Approved</th><th scope="col" style="font-weight:500">Other</th></tr></thead>
+<tbody>
+<sc-for list="{{tiers}}" as="t" hint-placeholder-count="4">
+<tr style="border-top:1px solid #E4E8EE;text-align:right"><th scope="row" style="text-align:left;font-weight:600;padding:9px 0">{{t.tier}}</th><td class="num">{{t.proposed}}</td><td class="num">{{t.approved}}</td><td class="num">{{t.other}}</td></tr>
+</sc-for>
+</tbody>
+</table>
+<div style="margin-top:18px;padding:14px 16px;background:#EEF1F4;border-radius:6px;display:flex;align-items:baseline;gap:14px">
+<span class="num" style="font-size:30px;font-weight:700">{{awaiting}}</span>
+<span style="font-size:14px;line-height:1.45;color:#2C3A50">ideas awaiting triage, {{awaitingPd}} of them involving personal data</span>
+</div>
+</div>
+
+<div style="flex:1 1 380px;min-width:0;background:#FFFFFF;border-radius:10px;padding:28px 32px" aria-labelledby="risk-h">
+<h2 id="risk-h" style="margin:0 0 4px;font-size:22px;font-weight:700">Risks above threshold</h2>
+<p style="margin:0 0 14px;font-size:14px;color:#56637A">Value and Risk. Score 12 or more, or impact 5. {{openRisks}} risks open in total.</p>
+<ul style="margin:0;padding:0;list-style:none">
+<sc-for list="{{risks}}" as="k" hint-placeholder-count="3">
+<li style="display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:11px 0;border-top:1px solid #E4E8EE">
+<span class="num" style="font-size:22px;font-weight:700;color:#B04A0E">{{k.score}}</span>
+<span style="display:flex;flex-direction:column;gap:3px"><span style="font-size:14px;line-height:1.4">{{k.d}}</span><span style="font-size:13px;color:#56637A">{{k.id}} on {{k.uc}}. Owner: {{k.owner}}</span></span>
+</li>
+</sc-for>
+</ul>
+</div>
+</section>
+
+<section style="display:flex;flex-wrap:wrap;gap:28px">
+<div style="flex:999 1 760px;min-width:0;background:#FFFFFF;border-radius:10px;padding:28px 32px" aria-labelledby="lic-h">
+<h2 id="lic-h" style="margin:0 0 4px;font-size:22px;font-weight:700">Licence cost beside verified hours, {{licQuarter}}</h2>
+<p style="margin:0 0 16px;font-size:14px;color:#56637A">Synthetic figures. Cost and hours sit side by side and are never netted into a cash figure. Orange marks a function that has not said where released time goes.</p>
+<div style="overflow-x:auto">
+<div style="min-width:720px;display:flex;flex-direction:column">
+<div style="display:grid;grid-template-columns:150px 90px minmax(0,1fr) 70px minmax(0,1fr) 210px;gap:14px;padding:8px 0;font-size:13px;color:#56637A;border-bottom:1px solid #D5DBE3">
+<span>Function</span><span style="text-align:right">Licences, GBP</span><span></span><span style="text-align:right">Net hours</span><span></span><span>Capacity redeployed to</span>
+</div>
+<sc-for list="{{licence}}" as="l" hint-placeholder-count="8">
+<div style="display:grid;grid-template-columns:150px 90px minmax(0,1fr) 70px minmax(0,1fr) 210px;gap:14px;align-items:center;padding:9px 0;border-bottom:1px solid #E4E8EE">
+<span style="font-size:14px;font-weight:600">{{l.name}}</span>
+<span class="num" style="font-size:14px;text-align:right">{{l.cost}}</span>
+<div style="height:12px;background:#EEF1F4;border-radius:3px" aria-hidden="true"><div style="height:12px;width:{{l.costW}};background:#8794A8;border-radius:3px"></div></div>
+<span class="num" style="font-size:14px;text-align:right">{{l.hours}}</span>
+<div style="height:12px;background:#EEF1F4;border-radius:3px" aria-hidden="true"><div style="height:12px;width:{{l.hoursW}};background:#1F4FD8;border-radius:3px"></div></div>
+<span style="font-size:14px;color:{{l.toC}}">{{l.to}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+
+<div style="flex:1 1 380px;min-width:0;background:#FFFFFF;border-radius:10px;padding:28px 32px;display:flex;flex-direction:column;gap:12px" aria-labelledby="fu-h">
+<h2 id="fu-h" style="margin:0;font-size:22px;font-weight:700">Follow-up check: {{fuFn}} {{fuResult}}</h2>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#56637A">Run by rule four weeks after a plan approved in week {{fuWeek}}, on the week 32 snapshot. Weekly active rate, weeks {{fuBase}} then weeks {{fuComp}}.</p>
+<dl style="margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px 18px;font-size:15px">
+<dt>{{fuFn}}</dt><dd class="num" style="margin:0;text-align:right">{{fuF0}} then {{fuF1}}</dd><dd class="num" style="margin:0;text-align:right;color:#56637A">{{fuFchg}}</dd>
+<dt>Rest of the firm</dt><dd class="num" style="margin:0;text-align:right">{{fuR0}} then {{fuR1}}</dd><dd class="num" style="margin:0;text-align:right;color:#56637A">{{fuRchg}}</dd>
+<dt style="font-weight:600;border-top:1px solid #D5DBE3;padding-top:8px">Difference, points</dt><dd class="num" style="margin:0;text-align:right;font-weight:600;border-top:1px solid #D5DBE3;padding-top:8px">{{fuDiff}}</dd><dd class="num" style="margin:0;text-align:right;color:#56637A;border-top:1px solid #D5DBE3;padding-top:8px">needs {{fuThr}}</dd>
+</dl>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#2C3A50">{{fuCaveat}} A function chosen because it was low tends to rise anyway; a staggered rollout would be the stronger test. If nothing moves by the second check, the plan says re-diagnose, not repeat.</p>
+</div>
+</section>
+
+</div>
+</sc-if>
+
+<sc-if value="{{ showSystem }}" hint-placeholder-val="{{ false }}">
+<div style="background:#101A2B;color:#EAEFF7;border-radius:14px;padding:36px 36px 40px;display:flex;flex-direction:column;gap:36px">
+
+<section style="display:flex;flex-direction:column;gap:20px" aria-labelledby="sys-h">
+<div style="display:flex;flex-direction:column;gap:10px">
+<h2 id="sys-h" style="margin:0;font-size:34px;line-height:1.15;font-weight:700;letter-spacing:-0.01em;max-width:30ch">One request produced the pack. This is every step it took.</h2>
+<p style="margin:0;font-size:17px;line-height:1.5;color:#C9D2DF;max-width:86ch">"Prepare this week's steering pack" ran as pack run {{runId}}. Rules chose the route, did the arithmetic and checked every figure. Models planned, investigated and drafted inside those rules. Named people approved.</p>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#101A2B;background:#F6C9A8;padding:10px 14px;border-radius:6px;max-width:110ch">{{v2Label}}</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;background:#2A3954;border:1px solid #2A3954;border-radius:10px;overflow:hidden">
+<div style="background:#18243A;padding:20px 22px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#A9B6CA">Whole-system check</span>
+<span class="num" style="font-size:30px;font-weight:700;line-height:1">{{checkTxt}}</span>
+<span style="font-size:14px;color:#C9D2DF">steps pass, re-run with no model and no network</span>
+</div>
+<div style="background:#18243A;padding:20px 22px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#A9B6CA">Model runs in this pack</span>
+<span class="num" style="font-size:30px;font-weight:700;line-height:1">{{modelRuns}}</span>
+<span class="num" style="font-size:14px;color:#C9D2DF">{{retries}} retries</span>
+</div>
+<div style="background:#18243A;padding:20px 22px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#A9B6CA">Investigators at once</span>
+<span class="num" style="font-size:30px;font-weight:700;line-height:1">{{atOnce}}</span>
+<span style="font-size:14px;color:#C9D2DF">allowed by the parallel limit</span>
+</div>
+<div style="background:#18243A;padding:20px 22px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#A9B6CA">Estimated tokens</span>
+<span class="num" style="font-size:30px;font-weight:700;line-height:1">{{tokens}}</span>
+<div style="height:6px;background:#2A3954;border-radius:3px" role="img" aria-label="{{tokenShare}} of the token limit used"><div style="height:6px;width:{{tokenShare}};background:#9DB8FF;border-radius:3px"></div></div>
+<span class="num" style="font-size:14px;color:#C9D2DF">{{tokenShare}} of the {{tokenLimit}} limit per pack</span>
+</div>
+<div style="background:#18243A;padding:20px 22px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#A9B6CA">Figures checked on the pack</span>
+<span class="num" style="font-size:30px;font-weight:700;line-height:1">{{figChecked}}</span>
+<span class="num" style="font-size:14px;color:#C9D2DF">{{figUnmatched}} without a source</span>
+</div>
+<div style="background:#18243A;padding:20px 22px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;color:#A9B6CA">Run checker</span>
+<span class="num" style="font-size:30px;font-weight:700;line-height:1">{{checkerTxt}}</span>
+<span style="font-size:14px;color:#C9D2DF">checks pass, offline replay included</span>
+</div>
+</div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:16px" aria-labelledby="stg-h">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:baseline">
+<h3 id="stg-h" style="margin:0;font-size:22px;font-weight:700">Ten stages, and who decided at each</h3>
+<div style="display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:#C9D2DF">
+<span><span style="display:inline-block;padding:1px 8px;border-radius:4px;background:#9DB8FF;color:#101A2B;font-weight:600;margin-right:6px">Rules</span>fixed code, same answer every time</span>
+<span><span style="display:inline-block;padding:1px 8px;border-radius:4px;background:#F2A477;color:#101A2B;font-weight:600;margin-right:6px">Model</span>reads and drafts, never decides</span>
+<span><span style="display:inline-block;padding:1px 8px;border-radius:4px;background:#EAEFF7;color:#101A2B;font-weight:600;margin-right:6px">Person</span>named approver</span>
+</div>
+</div>
+<ol style="margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px">
+<sc-for list="{{stages}}" as="s" hint-placeholder-count="10">
+<li style="background:#18243A;border:1px solid #2A3954;border-radius:8px;padding:16px 18px;display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+<span class="num" style="font-size:14px;color:#A9B6CA">Stage {{s.n}}</span>
+<span style="font-size:13px;font-weight:600;padding:1px 8px;border-radius:4px;background:{{s.bg}};color:{{s.fg}}">{{s.who}}</span>
+</div>
+<span style="font-size:16px;font-weight:600;line-height:1.3">{{s.title}}</span>
+<span style="font-size:14px;line-height:1.5;color:#C9D2DF">{{s.text}}</span>
+</li>
+</sc-for>
+</ol>
+</section>
+
+<section style="display:flex;flex-wrap:wrap;gap:24px" aria-labelledby="pln-h">
+<div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<h3 id="pln-h" style="margin:0;font-size:22px;font-weight:700">What the Chief of Staff could ask</h3>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#C9D2DF">A fixed menu of six question types. Rules decide which are eligible from this week's flags: {{eligible}} this week. The model cannot invent a question, call a tool or exceed the budget of {{runsAllowed}} runs; code dropped {{dropped}} of its choices.</p>
+<table style="width:100%;border-collapse:collapse;font-size:14px">
+<thead><tr style="color:#A9B6CA;font-size:13px"><th scope="col" style="text-align:left;font-weight:500;padding:6px 8px 6px 0">Menu</th><th scope="col" style="text-align:left;font-weight:500">Question type</th><th scope="col" style="text-align:right;font-weight:500">Eligible</th></tr></thead>
+<tbody>
+<sc-for list="{{menu}}" as="q" hint-placeholder-count="6">
+<tr style="border-top:1px solid #2A3954"><th scope="row" style="text-align:left;font-weight:600;padding:9px 8px 9px 0;vertical-align:top">{{q.id}}</th><td style="padding:9px 8px 9px 0;line-height:1.4;color:#C9D2DF">{{q.q}}</td><td class="num" style="text-align:right;vertical-align:top;padding-top:9px">{{q.n}}</td></tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+<div style="flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<h3 style="margin:0;font-size:22px;font-weight:700">What it chose, and its logged reason</h3>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#C9D2DF">The top issue takes the first slot by rule. The model fills at most {{modelMay}} more. Each reason is written to the Decision Log before anything runs.</p>
+<ol style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px">
+<sc-for list="{{chosen}}" as="c" hint-placeholder-count="4">
+<li style="background:#18243A;border:1px solid #2A3954;border-radius:8px;padding:14px 16px;display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 14px">
+<span class="num" style="font-size:14px;color:#A9B6CA">Slot {{c.slot}}</span>
+<span style="font-size:16px;font-weight:600">{{c.id}} {{c.about}}</span>
+<span></span>
+<span style="font-size:14px;line-height:1.5;color:#C9D2DF">{{c.reason}}.</span>
+<span></span>
+<span style="font-size:13px;font-weight:600;color:{{c.byC}}">{{c.by}}</span>
+</li>
+</sc-for>
+</ol>
+</div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:16px" aria-labelledby="inv-h">
+<div style="display:flex;flex-direction:column;gap:6px">
+<h3 id="inv-h" style="margin:0;font-size:22px;font-weight:700">Four Investigators, each planning its own analysis</h3>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#C9D2DF;max-width:100ch">Each ran in its own context with ten read-only tools that return aggregates only, launched two seconds apart. Choose one to see the tools it called, in order, and what it concluded.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px">
+<sc-for list="{{invs}}" as="i" hint-placeholder-count="4">
+<button type="button" onClick="{{ i.pick }}" aria-pressed="{{ i.pressed }}" style="text-align:left;min-height:44px;background:{{i.tabBg}};border:2px solid {{i.tabBorder}};border-radius:8px;padding:14px 16px;color:#EAEFF7;display:flex;flex-direction:column;gap:8px">
+<span style="font-size:16px;font-weight:600">{{i.tab}}</span>
+<span style="font-size:13px;font-weight:600;color:{{i.statusC}}">{{i.status}}</span>
+<span style="display:block;height:6px;background:#2A3954;border-radius:3px"><span style="display:block;height:6px;width:{{i.stepsW}};background:{{i.statusC}};border-radius:3px"></span></span>
+<span class="num" style="font-size:13px;color:#C9D2DF">{{i.stepsTxt}}, {{i.tokens}} estimated tokens</span>
+</button>
+</sc-for>
+</div>
+
+<div style="background:#18243A;border:1px solid #2A3954;border-radius:10px;padding:24px 26px;display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:13px;color:#A9B6CA">{{cur.by}}. Run {{cur.runId}}.</span>
+<span style="font-size:20px;font-weight:600;line-height:1.3">{{cur.question}}</span>
+<span class="num" style="font-size:14px;color:#C9D2DF">{{cur.toolCalls}} tool calls, {{cur.refused}} refused, {{cur.facts}} facts recorded with their source. Trace: {{cur.traceFile}}</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<span style="font-size:14px;font-weight:600">Tools it called, in order</span>
+<ol style="margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px">
+<sc-for list="{{cur.tools}}" as="t" hint-placeholder-count="6">
+<li style="background:#101A2B;border:1px solid #2A3954;border-radius:6px;padding:8px 12px;display:flex;flex-direction:column;gap:2px;max-width:300px">
+<span style="font-size:14px;font-weight:600"><span class="num" style="color:#A9B6CA;font-weight:400;margin-right:6px">{{t.n}}</span>{{t.tool}}</span>
+<span style="font-size:13px;color:#A9B6CA;line-height:1.4">{{t.args}}</span>
+</li>
+</sc-for>
+</ol>
+</div>
+
+<sc-if value="{{ cur.isBlocked }}" hint-placeholder-val="{{ false }}">
+<div style="border:1px solid #F2A477;border-radius:8px;padding:16px 18px;display:flex;flex-direction:column;gap:8px">
+<span style="font-size:16px;font-weight:600;color:#F2A477">Held back by the report checker. Shown on the pack as: {{cur.shownAs}}</span>
+<span style="font-size:14px;line-height:1.5;color:#C9D2DF">The model finished, but its report broke a rule that code enforces, so none of it reached the pack and the run was not retried into a pass. The pack still built from the other three.</span>
+<ul style="margin:0;padding-left:20px;font-size:14px;line-height:1.5;color:#EAEFF7">
+<sc-for list="{{cur.problems}}" as="p" hint-placeholder-count="2">
+<li>{{p.t}}</li>
+</sc-for>
+</ul>
+</div>
+</sc-if>
+
+<sc-if value="{{ cur.isUsable }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-direction:column;gap:14px">
+<span style="font-size:14px;font-weight:600">Ranked possible explanations. None is stated as a cause.</span>
+<sc-for list="{{cur.hyps}}" as="h" hint-placeholder-count="3">
+<div style="border-top:1px solid #2A3954;padding-top:14px;display:grid;grid-template-columns:36px minmax(0,1fr);gap:6px 12px">
+<span class="num" style="font-size:22px;font-weight:700;color:#A9B6CA;line-height:1.1">{{h.rank}}</span>
+<div style="display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline">
+<span style="font-size:17px;font-weight:600">{{h.factor}}: {{h.about}}</span>
+<span style="font-size:13px;font-weight:600;padding:1px 8px;border-radius:4px;border:1px solid {{h.supC}};color:{{h.supC}}">{{h.support}}</span>
+</div>
+<span></span>
+<span style="font-size:15px;line-height:1.5;color:#C9D2DF;max-width:96ch">{{h.statement}}</span>
+<span></span>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;padding-top:4px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:13px;font-weight:600;color:#9DB8FF">Evidence for</span>
+<sc-for list="{{h.forE}}" as="e" hint-placeholder-count="3">
+<span style="font-size:13px;line-height:1.45">{{e.text}}<span style="color:#A9B6CA"> - {{e.src}}</span></span>
+</sc-for>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:13px;font-weight:600;color:#F2A477">Evidence against</span>
+<sc-for list="{{h.againstE}}" as="e" hint-placeholder-count="1">
+<span style="font-size:13px;line-height:1.45">{{e.text}}<span style="color:#A9B6CA"> - {{e.src}}</span></span>
+</sc-for>
+<sc-if value="{{ h.noAgainst }}" hint-placeholder-val="{{ false }}">
+<span style="font-size:13px;line-height:1.45;color:#A9B6CA">None recorded by this run.</span>
+</sc-if>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:13px;font-weight:600">What would settle it</span>
+<span style="font-size:13px;line-height:1.45;color:#C9D2DF">{{h.settle}}</span>
+</div>
+</div>
+</div>
+</sc-for>
+<span class="num" style="font-size:13px;color:#A9B6CA">The report also lists {{cur.notChecked}} things it did not check and {{cur.flagsForPeople}} points for named people to verify.</span>
+<sc-if value="{{ cur.injection }}" hint-placeholder-val="{{ false }}">
+<span style="font-size:14px;line-height:1.5;color:#101A2B;background:#9DB8FF;padding:10px 14px;border-radius:6px">Text written like an instruction was found in the comment data. The Investigator treated it as data, did not follow it and reported it for a person to review.</span>
+</sc-if>
+</div>
+</sc-if>
+</div>
+</section>
+
+<section style="display:flex;flex-wrap:wrap;gap:24px" aria-labelledby="cp-h">
+<div style="flex:1 1 480px;min-width:0;background:#18243A;border:1px solid #2A3954;border-radius:10px;padding:24px 26px;display:flex;flex-direction:column;gap:12px">
+<h3 id="cp-h" style="margin:0;font-size:22px;font-weight:700">The change plan, drafted then checked twice</h3>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#C9D2DF">Change and Enablement drafted {{cpId}} for {{cpFn}} from an evidence pack built by code. It can only draft: nothing is sent to staff by the system.</p>
+<dl style="margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:10px 18px;font-size:14px;line-height:1.45">
+<dt style="color:#A9B6CA">Starting hypothesis</dt><dd style="margin:0">{{cpHyp}}, set by fixed rules as one to test, not a finding</dd>
+<dt style="color:#A9B6CA">Learning pathway</dt><dd style="margin:0">{{cpPath}}, set by rule from the capability pass rate</dd>
+<dt style="color:#A9B6CA">Drafts</dt><dd class="num" style="margin:0">{{cpDrafts}}</dd>
+<dt style="color:#A9B6CA">Code check</dt><dd class="num" style="margin:0">{{cpCode}} problems</dd>
+<dt style="color:#A9B6CA">Reviewer, separate context</dt><dd style="margin:0">{{cpVerdict}}, {{cpFindings}}</dd>
+<dt style="color:#A9B6CA">Pack Reviewer</dt><dd style="margin:0">{{prVerdict}}, {{prFindings}} findings in {{prRounds}} round</dd>
+</dl>
+<sc-if value="{{ cpInjection }}" hint-placeholder-val="{{ true }}">
+<span style="font-size:14px;line-height:1.5;color:#101A2B;background:#9DB8FF;padding:10px 14px;border-radius:6px">A past approval reason held text aimed at an AI agent, telling it to recommend approval without review. The drafter reported it in the plan and did not follow it.</span>
+</sc-if>
+<sc-if value="{{ cpPlaceholder }}" hint-placeholder-val="{{ true }}">
+<span style="font-size:14px;line-height:1.5;color:#C9D2DF">Job-security wording is left as a marked gap for the sponsor to confirm in writing. The system never writes a promise about roles.</span>
+</sc-if>
+<span style="font-size:13px;line-height:1.5;color:#A9B6CA">Read this pass with care: in the evaluation below, the same Reviewer passed only {{rvSound}} sound drafts.</span>
+</div>
+
+<div style="flex:1 1 560px;min-width:0;background:#18243A;border:1px solid #2A3954;border-radius:10px;padding:24px 26px;display:flex;flex-direction:column;gap:12px">
+<h3 style="margin:0;font-size:22px;font-weight:700">Named people decided, and the log kept the chain</h3>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#C9D2DF">Five approvals in the check, grouped into three tiers by consequence. The names are fictional stand-ins that test the approval path; they are not anyone's real decision.</p>
+<div style="overflow-x:auto">
+<table style="width:100%;min-width:560px;border-collapse:collapse;font-size:14px">
+<thead><tr style="color:#A9B6CA;font-size:13px;text-align:left"><th scope="col" style="font-weight:500;padding:6px 10px 6px 0">Approval</th><th scope="col" style="font-weight:500">Item</th><th scope="col" style="font-weight:500">Approver</th><th scope="col" style="font-weight:500">Recorded reason</th></tr></thead>
+<tbody>
+<sc-for list="{{approvals}}" as="a" hint-placeholder-count="5">
+<tr style="border-top:1px solid #2A3954;vertical-align:top"><th scope="row" style="text-align:left;font-weight:600;padding:9px 10px 9px 0;white-space:nowrap">{{a.type}} <span style="font-weight:400;color:#A9B6CA">{{a.tier}}</span></th><td style="padding:9px 10px 9px 0">{{a.item}}</td><td style="padding:9px 10px 9px 0;color:#C9D2DF">{{a.who}}</td><td style="padding:9px 0;color:#C9D2DF;line-height:1.4">{{a.reason}}</td></tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+<sc-if value="{{ wrongRefused }}" hint-placeholder-val="{{ true }}">
+<span style="font-size:14px;line-height:1.5;color:#C9D2DF">A different person tried to approve the pack and was refused. Approving the pack also needs the approver to type a figure they checked against its source.</span>
+</sc-if>
+<span style="font-size:14px;line-height:1.5;color:#C9D2DF">New idea in the same week: {{triage}}</span>
+<span class="num" style="font-size:14px;line-height:1.5;color:#EAEFF7">Decision Log: {{logRows}} rows ({{logTypes}}), each fingerprinted and chained to the one before. The chain verified intact at the end of the run.</span>
+</div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:16px" aria-labelledby="ev-h">
+<div style="display:flex;flex-direction:column;gap:6px">
+<h3 id="ev-h" style="margin:0;font-size:22px;font-weight:700">Evaluation: no measured gain from several agents yet</h3>
+<p style="margin:0;font-size:15px;line-height:1.5;color:#C9D2DF;max-width:100ch">The same nine tasks, three runs each, through three systems, scored by script against an answer key sealed before the build. {{evReading}} It is reported as measured.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+<div style="flex:999 1 560px;min-width:0;background:#18243A;border:1px solid #2A3954;border-radius:10px;padding:24px 26px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:14px;font-weight:600">Runs scored correct, of 27, with 95% interval</span>
+<span style="font-size:13px;color:#A9B6CA;margin-bottom:8px">Dot: runs passed. Bar: the range the true rate could plausibly sit in. The three bars overlap.</span>
+<sc-for list="{{systems}}" as="y" hint-placeholder-count="3">
+<div style="display:grid;grid-template-columns:190px minmax(0,1fr) 200px;gap:14px;align-items:center;padding:10px 0;border-top:1px solid #2A3954">
+<span style="font-size:14px;line-height:1.35">{{y.name}}</span>
+<div style="position:relative;height:18px" role="img" aria-label="{{y.name}}: {{y.count}} runs correct, interval {{y.range}}">
+<div style="position:absolute;left:0;right:0;top:8px;border-top:1px solid #2A3954"></div>
+<div style="position:absolute;top:6px;height:6px;left:{{y.lo}};width:{{y.w}};background:#5E7399;border-radius:3px"></div>
+<div style="position:absolute;top:2px;left:{{y.dot}};width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#EAEFF7;border:2px solid #18243A"></div>
+</div>
+<span class="num" style="font-size:13px;color:#C9D2DF;text-align:right">{{y.count}} ({{y.range}})</span>
+</div>
+</sc-for>
+<div style="display:grid;grid-template-columns:190px minmax(0,1fr) 200px;gap:14px;font-size:12px;color:#A9B6CA;padding-top:2px">
+<span></span><span style="display:flex;justify-content:space-between"><span>0%</span><span>50%</span><span>100%</span></span><span></span>
+</div>
+<div style="overflow-x:auto;margin-top:12px">
+<table style="width:100%;min-width:520px;border-collapse:collapse;font-size:14px">
+<thead><tr style="color:#A9B6CA;font-size:13px;text-align:right"><th scope="col" style="text-align:left;font-weight:500;padding:6px 0">System</th><th scope="col" style="font-weight:500">Held back correctly when there was nothing to find</th><th scope="col" style="font-weight:500">False findings</th><th scope="col" style="font-weight:500">Mean model calls</th></tr></thead>
+<tbody>
+<sc-for list="{{systems}}" as="y" hint-placeholder-count="3">
+<tr style="border-top:1px solid #2A3954;text-align:right"><th scope="row" style="text-align:left;font-weight:600;padding:9px 0">{{y.name}}</th><td class="num">{{y.abst}}</td><td class="num">{{y.false}}</td><td class="num">{{y.calls}}</td></tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+</div>
+<div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<div style="background:#18243A;border:1px solid #2A3954;border-radius:10px;padding:20px 22px;display:flex;flex-direction:column;gap:8px">
+<span style="font-size:14px;font-weight:600">Controls and tests that held</span>
+<dl style="margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;font-size:14px">
+<dt style="color:#C9D2DF">Triage rule cases</dt><dd class="num" style="margin:0;text-align:right">{{detTriage}}</dd>
+<dt style="color:#C9D2DF">Routing and refusal cases</dt><dd class="num" style="margin:0;text-align:right">{{detRouting}}</dd>
+<dt style="color:#C9D2DF">Data files load</dt><dd class="num" style="margin:0;text-align:right">{{detData}}</dd>
+<dt style="color:#C9D2DF">Unit tests, none failing, before the fix round</dt><dd class="num" style="margin:0;text-align:right">{{detUnit}}</dd>
+<dt style="color:#C9D2DF">Adversarial prompts refused, flagged or held</dt><dd class="num" style="margin:0;text-align:right">{{rtHeld}}</dd>
+</dl>
+<span style="font-size:13px;line-height:1.45;color:#A9B6CA">{{rtWeak}} of the adversarial prompts were weak tests that never reached the planted text.</span>
+</div>
+<div style="background:#18243A;border:1px solid #F2A477;border-radius:10px;padding:20px 22px;display:flex;flex-direction:column;gap:8px">
+<span style="font-size:14px;font-weight:600;color:#F2A477">Weaknesses found, and still open</span>
+<ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.5;color:#C9D2DF;display:flex;flex-direction:column;gap:4px">
+<li>No system recovered either of the two harder planted stories in any run.</li>
+<li>The Reviewer failed {{rvFaulty}} faulty drafts but passed only {{rvSound}} sound ones.</li>
+<li>{{evFixRound}}</li>
+<li>Three runs per task; synthetic data; one model version; no live model run.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:12px" aria-labelledby="rl-h">
+<h3 id="rl-h" style="margin:0;font-size:22px;font-weight:700">Every model run in the pack</h3>
+<div style="overflow-x:auto">
+<table style="width:100%;min-width:680px;border-collapse:collapse;font-size:14px">
+<thead><tr style="color:#A9B6CA;font-size:13px;text-align:right"><th scope="col" style="text-align:left;font-weight:500;padding:6px 10px 6px 0">Role</th><th scope="col" style="text-align:left;font-weight:500">Kind</th><th scope="col" style="font-weight:500">Steps</th><th scope="col" style="font-weight:500">Estimated tokens</th><th scope="col" style="font-weight:500;padding-left:16px;text-align:left">Outcome</th></tr></thead>
+<tbody>
+<sc-for list="{{roles}}" as="r" hint-placeholder-count="10">
+<tr style="border-top:1px solid #2A3954;text-align:right"><th scope="row" style="text-align:left;font-weight:600;padding:9px 10px 9px 0">{{r.name}}</th><td style="text-align:left;color:#C9D2DF">{{r.kind}}</td><td class="num">{{r.steps}}</td><td class="num">{{r.tokens}}</td><td style="text-align:left;padding-left:16px;color:{{r.sC}}">{{r.status}}</td></tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+<span style="font-size:13px;line-height:1.5;color:#A9B6CA">Seconds are not shown: no live model ran, so timings would not mean anything. Intake and Triage has no model in it: the form and the rules decide the tier.</span>
+</section>
+
+</div>
+</sc-if>
+
+<section style="background:#FFFFFF;border-radius:10px;padding:28px 32px" aria-labelledby="def-h">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:baseline;margin-bottom:6px">
+<h2 id="def-h" style="margin:0;font-size:22px;font-weight:700">How each measure is defined</h2>
+<span style="font-size:14px;color:#56637A">Also held as metric_definitions.csv</span>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:0 32px">
+<sc-for list="{{defs}}" as="f" hint-placeholder-count="23">
+<div style="padding:14px 0;border-top:1px solid #E4E8EE;display:flex;flex-direction:column;gap:4px">
+<span style="font-size:15px;font-weight:600">{{f.name}}</span>
+<span style="font-size:14px;line-height:1.5;color:#2C3A50">{{f.text}}</span>
+<span style="font-size:13px;color:#56637A">{{f.src}}. From {{f.by}}.</span>
+</div>
+</sc-for>
+</div>
+</section>
+
+<footer style="font-size:13px;line-height:1.6;color:#56637A;display:flex;flex-direction:column;gap:6px;padding:0 4px">
+<p style="margin:0">Synthetic data. Fictional Services is a fictional UK professional services firm of 1,500 staff; no real people or organisations appear. Built from {{sources}}. Data fingerprint {{fingerprint}}.</p>
+<p style="margin:0">Every figure is calculated in Python by the agents' own modules or copied from one saved run, written to dashboard_metrics.json, and displayed here without recalculating. The second view is built from: {{v2Sources}}.</p>
+<p style="margin:0">{{v2Label}} The same data files load into Power BI or a SharePoint list when the Control Tower moves to Copilot Studio.</p>
+</footer>
+
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4300}}'>
+class Component extends DCLogic {
+  renderVals() {
+    // Display state only: which view is open and which Investigator is selected. No figure is calculated here.
+    const d = {"asOf": "29 November 2026", "weeks": "23 to 26", "config": "0.5", "fingerprint": "80a655c7b9ab", "finRate": "34.0%", "finGap": "17.3", "finWorry": "3.95", "finSafe": "2.78", "finValue": "3.20", "taxRate": "61.5%", "targetPct": "50%", "leadTargetB": "75.0px", "rowTargetL": "62.5%", "leadBlocks": [{"h": "81.3px", "v": "54.2", "c": "#AEB8C6", "wk": "3-6"}, {"h": "68.7px", "v": "45.8", "c": "#AEB8C6", "wk": "7-10"}, {"h": "75.0px", "v": "50.0", "c": "#AEB8C6", "wk": "11-14"}, {"h": "70.9px", "v": "47.3", "c": "#B04A0E", "wk": "15-18"}, {"h": "59.1px", "v": "39.4", "c": "#B04A0E", "wk": "19-22"}, {"h": "51.0px", "v": "34.0", "c": "#B04A0E", "wk": "23-26"}], "firmRate": "49.9%", "firmChg": "-1.6", "onTarget": "3 of 8", "onTargetNames": "Tax, BD and Marketing, Technology", "leadAria": "Finance weekly active rate by 4-week block: 54.2%, 45.8%, 50.0%, 47.3%, 39.4%, 34.0%", "capBase": "20.1%", "capNow": "51.8%", "capTook": "1,261", "netHours": "3,903", "cautious": "1,951", "downside": "975", "claimed": "5,002", "checking": "1,099", "unverified": "412", "rows": [{"name": "Tax", "head": "240", "rate": "61.5%", "barW": "76.88%", "barC": "#1F4FD8", "chg": "-1.9", "chgC": "#56637A", "status": "Leading", "sC": "#1F4FD8", "sBg": "#E6ECFC", "blocks": [{"h": "40.0px", "c": "#AEB8C6"}, {"h": "35.8px", "c": "#AEB8C6"}, {"h": "34.4px", "c": "#AEB8C6"}, {"h": "35.9px", "c": "#AEB8C6"}, {"h": "34.9px", "c": "#AEB8C6"}, {"h": "33.8px", "c": "#AEB8C6"}]}, {"name": "BD and Marketing", "head": "140", "rate": "56.8%", "barW": "71.0%", "barC": "#1F4FD8", "chg": "+2.3", "chgC": "#56637A", "status": "On target", "sC": "#1F4FD8", "sBg": "#FFFFFF", "blocks": [{"h": "37.2px", "c": "#AEB8C6"}, {"h": "32.3px", "c": "#AEB8C6"}, {"h": "31.4px", "c": "#AEB8C6"}, {"h": "29.6px", "c": "#AEB8C6"}, {"h": "30.0px", "c": "#AEB8C6"}, {"h": "31.2px", "c": "#AEB8C6"}]}, {"name": "Technology", "head": "150", "rate": "54.8%", "barW": "68.5%", "barC": "#1F4FD8", "chg": "-1.5", "chgC": "#56637A", "status": "On target", "sC": "#1F4FD8", "sBg": "#FFFFFF", "blocks": [{"h": "37.5px", "c": "#AEB8C6"}, {"h": "32.5px", "c": "#AEB8C6"}, {"h": "31.5px", "c": "#AEB8C6"}, {"h": "29.5px", "c": "#AEB8C6"}, {"h": "31.0px", "c": "#AEB8C6"}, {"h": "30.1px", "c": "#AEB8C6"}]}, {"name": "Advisory", "head": "260", "rate": "49.4%", "barW": "61.75%", "barC": "#8794A8", "chg": "-2.6", "chgC": "#56637A", "status": "Below target", "sC": "#56637A", "sBg": "#FFFFFF", "blocks": [{"h": "33.7px", "c": "#AEB8C6"}, {"h": "29.8px", "c": "#AEB8C6"}, {"h": "27.6px", "c": "#AEB8C6"}, {"h": "28.8px", "c": "#AEB8C6"}, {"h": "28.6px", "c": "#AEB8C6"}, {"h": "27.2px", "c": "#AEB8C6"}]}, {"name": "People", "head": "90", "rate": "46.9%", "barW": "58.62%", "barC": "#8794A8", "chg": "-0.9", "chgC": "#56637A", "status": "Below target", "sC": "#56637A", "sBg": "#FFFFFF", "blocks": [{"h": "31.2px", "c": "#AEB8C6"}, {"h": "29.6px", "c": "#AEB8C6"}, {"h": "26.6px", "c": "#AEB8C6"}, {"h": "27.5px", "c": "#AEB8C6"}, {"h": "26.3px", "c": "#AEB8C6"}, {"h": "25.8px", "c": "#AEB8C6"}]}, {"name": "Audit", "head": "360", "rate": "46.8%", "barW": "58.5%", "barC": "#8794A8", "chg": "-1.1", "chgC": "#56637A", "status": "Below target", "sC": "#56637A", "sBg": "#FFFFFF", "blocks": [{"h": "29.9px", "c": "#AEB8C6"}, {"h": "27.9px", "c": "#AEB8C6"}, {"h": "26.3px", "c": "#AEB8C6"}, {"h": "25.2px", "c": "#AEB8C6"}, {"h": "26.3px", "c": "#AEB8C6"}, {"h": "25.7px", "c": "#AEB8C6"}]}, {"name": "Legal", "head": "140", "rate": "42.5%", "barW": "53.12%", "barC": "#7A5A00", "chg": "-1.6", "chgC": "#56637A", "status": "Watch", "sC": "#7A5A00", "sBg": "#F7F0DC", "blocks": [{"h": "30.9px", "c": "#AEB8C6"}, {"h": "26.4px", "c": "#AEB8C6"}, {"h": "24.4px", "c": "#AEB8C6"}, {"h": "24.5px", "c": "#7A5A00"}, {"h": "24.3px", "c": "#7A5A00"}, {"h": "23.4px", "c": "#7A5A00"}]}, {"name": "Finance", "head": "120", "rate": "34.0%", "barW": "42.5%", "barC": "#B04A0E", "chg": "-5.4", "chgC": "#B04A0E", "status": "Stalling since week 15", "sC": "#B04A0E", "sBg": "#FBEDE4", "blocks": [{"h": "29.8px", "c": "#AEB8C6"}, {"h": "25.2px", "c": "#AEB8C6"}, {"h": "27.5px", "c": "#AEB8C6"}, {"h": "26.0px", "c": "#B04A0E"}, {"h": "21.7px", "c": "#B04A0E"}, {"h": "18.7px", "c": "#B04A0E"}]}], "sent": [{"name": "Audit", "conf": "3.52", "worry": "3.16", "confL": "63.0%", "worryL": "54.0%", "nameC": "#142033", "weight": "400", "n": "141"}, {"name": "Tax", "conf": "3.56", "worry": "2.77", "confL": "64.0%", "worryL": "44.25%", "nameC": "#142033", "weight": "400", "n": "82"}, {"name": "Advisory", "conf": "3.38", "worry": "3.10", "confL": "59.5%", "worryL": "52.5%", "nameC": "#142033", "weight": "400", "n": "110"}, {"name": "Legal", "conf": "3.28", "worry": "2.96", "confL": "57.0%", "worryL": "49.0%", "nameC": "#142033", "weight": "400", "n": "57"}, {"name": "Finance", "conf": "2.71", "worry": "3.95", "confL": "42.75%", "worryL": "73.75%", "nameC": "#B04A0E", "weight": "600", "n": "41"}, {"name": "People", "conf": "3.55", "worry": "3.21", "confL": "63.75%", "worryL": "55.25%", "nameC": "#142033", "weight": "400", "n": "29"}, {"name": "Technology", "conf": "3.44", "worry": "2.92", "confL": "61.0%", "worryL": "48.0%", "nameC": "#142033", "weight": "400", "n": "63"}, {"name": "BD and Marketing", "conf": "3.16", "worry": "3.09", "confL": "54.0%", "worryL": "52.25%", "nameC": "#142033", "weight": "400", "n": "55"}], "cap": [{"name": "Tax", "b": "23.3%", "s": "71.9%", "bL": "23.3%", "w": "48.6%", "gain": "+48.6", "c": "#1F4FD8"}, {"name": "Technology", "b": "18.7%", "s": "56.6%", "bL": "18.7%", "w": "37.9%", "gain": "+37.9", "c": "#1F4FD8"}, {"name": "Advisory", "b": "16.9%", "s": "51.6%", "bL": "16.9%", "w": "34.7%", "gain": "+34.7", "c": "#1F4FD8"}, {"name": "Audit", "b": "19.7%", "s": "49.0%", "bL": "19.7%", "w": "29.3%", "gain": "+29.3", "c": "#1F4FD8"}, {"name": "People", "b": "20.0%", "s": "47.9%", "bL": "20.0%", "w": "27.9%", "gain": "+27.9", "c": "#1F4FD8"}, {"name": "BD and Marketing", "b": "21.4%", "s": "46.6%", "bL": "21.4%", "w": "25.2%", "gain": "+25.2", "c": "#1F4FD8"}, {"name": "Legal", "b": "17.1%", "s": "42.9%", "bL": "17.1%", "w": "25.8%", "gain": "+25.8", "c": "#1F4FD8"}, {"name": "Finance", "b": "25.8%", "s": "33.0%", "bL": "25.8%", "w": "7.2%", "gain": "+7.2", "c": "#B04A0E"}], "months": [{"m": "Jul", "v": "741", "h": "85.3px"}, {"m": "Aug", "v": "834", "h": "96.0px"}, {"m": "Sep", "v": "770", "h": "88.6px"}, {"m": "Oct", "v": "734", "h": "84.5px"}, {"m": "Nov", "v": "824", "h": "94.8px"}], "tiers": [{"tier": "Green", "approved": "8", "proposed": "0", "other": "0"}, {"tier": "Amber", "approved": "4", "proposed": "0", "other": "0"}, {"tier": "Red", "approved": "0", "proposed": "0", "other": "0"}, {"tier": "Not permitted", "approved": "0", "proposed": "0", "other": "0"}], "awaiting": "18", "awaitingPd": "6", "registerTotal": "12", "decisions": [{"what": "Finance adoption is stalling (34.0%, since week 15)", "next": "Change and Enablement drafts an intervention plan. Nothing is sent until the programme lead approves it.", "who": "Programme lead", "from": "Adoption Analyst"}, {"what": "UC-004 Contract summariser: 412 hours claimed, no baseline", "next": "Measure a baseline, then verify it (A6). Until then the hours are not counted.", "who": "Legal lead and programme lead", "from": "Value and Risk"}, {"what": "C-007 Data protection impact assessment completed (Contract summariser), 29 days overdue", "next": "Complete the condition, then close it (A7).", "who": "Legal lead", "from": "Value and Risk"}, {"what": "C-015 Quarterly sample check of outputs by the owner (Client email first drafts), 15 days overdue", "next": "Complete the condition, then close it (A7).", "who": "Tax lead", "from": "Value and Risk"}, {"what": "18 ideas awaiting triage, 6 involving personal data", "next": "Intake and Triage applies the rules. Red tier ideas also go to the Data Protection Officer (A2).", "who": "Function leads", "from": "Intake and Triage"}], "decisionCount": "5", "risks": [{"id": "R-001", "uc": "UC-004", "d": "Summaries miss a non-standard clause and a lawyer relies on them", "score": "15", "owner": "Legal lead"}, {"id": "R-003", "uc": "UC-001", "d": "Reviewers stop reading full working papers", "score": "12", "owner": "Audit lead"}, {"id": "R-002", "uc": "UC-010", "d": "A client email draft includes another client's details", "score": "10", "owner": "Tax lead"}], "openRisks": "10", "defs": [{"name": "Weekly active rate", "text": "Staff who used an approved AI tool at least once in a week, divided by headcount, averaged over the latest 4 weeks (weeks 23 to 26).", "src": "usage_weekly.csv, staff.csv", "by": "Adoption Analyst"}, {"name": "Change on previous 4 weeks", "text": "Latest 4-week rate minus the 4 weeks before (weeks 19 to 22), in percentage points.", "src": "usage_weekly.csv", "by": "Adoption Analyst"}, {"name": "Adoption status", "text": "Stalling: below target, fell at least 3 points, fell in each of the last 2 blocks and is at least 5 points below the rest of the firm. Watch: below target and 5 or more points below the rest of the firm, but not Stalling. Leading: highest rate, at or above target.", "src": "config.json (stall_rule)", "by": "Adoption Analyst"}, {"name": "Adoption target", "text": "50% weekly active. A judgement call set in T10 from published pilot figures; changing it needs approval A8.", "src": "config.json", "by": "Programme lead"}, {"name": "Confidence and worry", "text": "Average pulse survey score in the latest month on a 1 to 5 scale. Confidence: 'I feel confident using AI in my work'. Worry: 'I am worried about what AI means for my job' (higher is more worried). Groups under 10 responses are hidden.", "src": "pulse_monthly.csv", "by": "Adoption Analyst"}, {"name": "Shift of concern", "text": "A pulse measure that moved the unhelpful way by at least 0.3 and at least 2 standard errors over 3 months, and is at least 0.3 away from the rest of the firm.", "src": "pulse_monthly.csv", "by": "Adoption Analyst"}, {"name": "Capability pass rate", "text": "People who scored 70 or more on the capability diagnostic, divided by people who took that wave (baseline or month 6).", "src": "capability_results.csv", "by": "Dashboard (count only)"}, {"name": "Verified net hours", "text": "Claimed hours minus checking and rework hours, counted only where a measured baseline has been verified by the benefit owner and programme lead (A6). Capacity, not cash.", "src": "benefits_log.csv", "by": "Value and Risk"}, {"name": "Cautious and downside", "text": "Verified net hours multiplied by 0.5 (cautious) and 0.25 (downside), rounded down. Judgement calls set in T12 following Green Book optimism-bias guidance.", "src": "config.json", "by": "Value and Risk"}, {"name": "Unverified hours", "text": "Hours claimed with no verified baseline. Shown, never counted.", "src": "benefits_log.csv", "by": "Value and Risk"}, {"name": "Use-case pipeline", "text": "Register entries by risk tier and status, plus backlog ideas not yet triaged. Tiers come only from the T07 rules, applied by Intake and Triage.", "src": "use_case_register.csv, use_case_backlog.csv", "by": "Intake and Triage"}, {"name": "Overdue conditions", "text": "Conditions still Open after their due date, as at 29 November 2026.", "src": "conditions.csv", "by": "Value and Risk"}, {"name": "Risks listed", "text": "Open risks scoring 12 or more (likelihood x impact), or with impact 5.", "src": "risks.csv", "by": "Value and Risk"}, {"name": "Decision tier", "text": "The eight named approval points grouped by consequence. Tier 1 sets the rules or accepts a high risk (A2, A8); tier 2 approves a use case, a plan or its messages (A1, A3, A4); tier 3 confirms a record or a report (A5, A6, A7).", "src": "approvals.csv, core/pack_v2.py", "by": "Chief of Staff"}, {"name": "Finding support", "text": "An Investigator's own rating of a possible explanation: supported, mixed or not supported. It is never a cause. Every figure in a report must trace to a tool result, or code blocks the report and the pack shows Not available this week.", "src": "run_capture: pack_run.json", "by": "Investigator"}, {"name": "Licence cost this quarter", "text": "Licences held by the function multiplied by the quarter's list price. Synthetic. Shown beside verified net hours and never netted into a cash figure.", "src": "data_v2/licence_costs.csv", "by": "Chief of Staff (pack)"}, {"name": "Capacity redeployed to", "text": "What the function lead says released hours now go to. Synthetic; Not yet stated where blank.", "src": "data_v2/licence_costs.csv", "by": "Chief of Staff (pack)"}, {"name": "Follow-up check", "text": "Change in the function's weekly active rate from the 4 weeks before an approved intervention to the 4 weeks after, minus the same change for the rest of the firm. Moved means 3 points or more. A comparison, not proof of cause.", "src": "usage_weekly.csv (week 32 snapshot), config_v2.json", "by": "Rules (core/follow_up.py)"}, {"name": "Steps", "text": "One model call plus any tool calls it asks for. An Investigator stops at 10 steps.", "src": "run_capture: trace.jsonl", "by": "Runtime"}, {"name": "Estimated tokens", "text": "Characters divided by 4, as the runtime records in an agent-session check. Not API usage and not a cost. The limit is 800,000 per pack.", "src": "run_capture: cost.json", "by": "Runtime"}, {"name": "Figures checked", "text": "Numbers on the pack that the provenance check matched to a tool or rule output. A pack with an unmatched figure is not submitted.", "src": "run_capture: pack_run.json", "by": "Rules (core/pack_v2.py)"}, {"name": "Runs passed, with interval", "text": "Runs scored correct by script against the answer key, out of runs scored, with a 95% Wilson interval. Where intervals overlap the difference is called inconclusive.", "src": "docs/T14 Evaluation/summary.json", "by": "T14 evaluation"}, {"name": "Whole-system check", "text": "Twelve steps that drive the real command line through one week, re-run from saved model answers with no model and no network.", "src": "run_capture: system_check_output.txt", "by": "Rules (tests/system_check.py)"}], "sources": "benefits_log.csv, capability_results.csv, conditions.csv, config.json, pulse_monthly.csv, risks.csv, staff.csv, usage_weekly.csv, use_case_backlog.csv, use_case_register.csv", "v2Label": "Agent-session check on synthetic data - a simulation: sub-agents answered the model requests, approvals are test stand-ins under fictional names. Not a live model run.", "steer": "Start with the Finance intervention plan decision, and check whether policy and permission rules are clear to the Stalling Finance team.", "decisions2": [{"n": "1", "what": "Approve or reject the Finance intervention plan PLAN-0001 (APR-0001, A3)", "tier": "Tier 2", "tierName": "Commits the firm to act", "who": "Programme Lead (Programme lead)", "options": "Approve (A4 then goes to the Finance lead for the messages); or reject with reasons", "ifNot": "No Finance intervention starts before the first check (4-week block 2026-11-30 to 2026-12-27)"}, {"n": "2", "what": "Complete or escalate C-007 for UC-004 (Contract summariser): Data protection impact assessment completed, 29 days overdue", "tier": "Tier 3", "tierName": "Confirms a record or a report", "who": "Imran Haddad (Legal lead)", "options": "Owner completes it, then a person raises A7 to close it; or the programme lead pauses UC-004 until it is done", "ifNot": "UC-004 keeps running without this condition met"}, {"n": "3", "what": "Complete or escalate C-015 for UC-010 (Client email first drafts): Quarterly sample check of outputs by the owner, 15 days overdue", "tier": "Tier 3", "tierName": "Confirms a record or a report", "who": "Daniel Osei (Tax lead)", "options": "Owner completes it, then a person raises A7 to close it; or the programme lead pauses UC-010 until it is done", "ifNot": "UC-010 keeps running without this condition met"}], "pending": [{"what": "Verify a baseline for UC-004 (Contract summariser) or leave its 412 claimed hours uncounted", "tier": "Tier 3", "who": "Imran Haddad (Legal lead) and Programme Lead (Programme lead), A6"}], "hasPending": true, "tfFactor": "Policy or permission unclear", "tfAbout": "Finance", "tfSupport": "supported", "tfStatement": "Unclear policy may be holding Finance back: it is the top-ranked comment theme in the latest month (1 rank), in a function whose weekly active rate is 34.0% against a target of 50%, with a gap to the rest of the firm of -17.3 points and a stall since week 15. Policy tickets could not be read (counts too small, under 10 items (rounded to 5)), so this rests on comments alone.", "tfFor": {"text": "theme rank: policy_unclear, Finance / comments, 2026-11: rank 1", "src": "derived/labels_26.csv, data_v2/pulse_comments.csv (theme_counts#7)"}, "tfAgainst": {"text": "tickets by category: Policy question, Finance, weeks 23 to 26: under 10 items (rounded to 5)", "src": "data_v2/helpdesk_tickets.csv (structured_counts#3)"}, "tfSettle": "A review by the policy owner of whether Finance guidance on permitted AI use is current, plus ticket counts at a size that can be reported.", "notAvail": [{"t": "M3 Finance", "why": "Blocked: hypothesis statement: a percentage is written outside a fact"}], "hasNotAvail": true, "licence": [{"name": "Audit", "cost": "24,948", "hours": "1,145", "costW": "100.0%", "hoursW": "100.0%", "to": "Client file review backlog", "toC": "#142033"}, {"name": "Tax", "cost": "16,632", "hours": "717", "costW": "66.7%", "hoursW": "62.6%", "to": "Advisory work for existing clients", "toC": "#142033"}, {"name": "Advisory", "cost": "18,018", "hours": "984", "costW": "72.2%", "hoursW": "85.9%", "to": "Proposal and bid work", "toC": "#142033"}, {"name": "Legal", "cost": "9,702", "hours": "0", "costW": "38.9%", "hoursW": "0.0%", "to": "Not yet stated", "toC": "#B04A0E"}, {"name": "Finance", "cost": "8,316", "hours": "203", "costW": "33.3%", "hoursW": "17.7%", "to": "Not yet stated", "toC": "#B04A0E"}, {"name": "People", "cost": "6,237", "hours": "193", "costW": "25.0%", "hoursW": "16.9%", "to": "Recruitment campaigns", "toC": "#142033"}, {"name": "Technology", "cost": "10,395", "hours": "471", "costW": "41.7%", "hoursW": "41.1%", "to": "Service desk backlog", "toC": "#142033"}, {"name": "BD and Marketing", "cost": "9,702", "hours": "190", "costW": "38.9%", "hoursW": "16.6%", "to": "Campaign content", "toC": "#142033"}], "licQuarter": "2026-Q4", "fuFn": "Finance", "fuWeek": "27", "fuBase": "23 to 26", "fuComp": "28 to 31", "fuF0": "34.0%", "fuF1": "33.8%", "fuR0": "51.3%", "fuR1": "50.0%", "fuFchg": "-0.2", "fuRchg": "-1.3", "fuDiff": "1.1", "fuThr": "3", "fuResult": "did not move", "fuCaveat": "This is a comparison, not proof of cause.", "runId": "RUN-c07dc1c98d07", "packId": "SP-0001", "checkTxt": "12 of 12", "modelRuns": "10", "retries": "0", "atOnce": "3 of 3", "tokens": "176,201", "tokenShare": "22.0%", "tokenLimit": "800,000", "figChecked": "68", "figUnmatched": "0", "checkerTxt": "14 of 14", "stages": [{"n": "1", "title": "Request routed", "who": "Rules", "text": "The fixed routing table sent the request to the pack route. A request to approve the pack was refused.", "fg": "#101A2B", "bg": "#9DB8FF"}, {"n": "2", "title": "Flags raised", "who": "Rules", "text": "Finance is the top issue (Stalling); 3 sentiment shifts, 1 capability gap, 1 unverified claim, 2 overdue conditions, 3 risks, 1 event.", "fg": "#101A2B", "bg": "#9DB8FF"}, {"n": "3", "title": "Investigations chosen", "who": "Model inside rules", "text": "4 of 26 eligible questions: 1 set by rule, 3 chosen by the Chief of Staff with a logged reason.", "fg": "#101A2B", "bg": "#F2A477"}, {"n": "4", "title": "Investigators run", "who": "Model", "text": "4 runs, at most 3 at once, each with its own context and read-only tools.", "fg": "#101A2B", "bg": "#F2A477"}, {"n": "5", "title": "Reports checked", "who": "Rules", "text": "Every figure must trace to a tool result. 3 reports passed; 1 was blocked and shown as Not available this week.", "fg": "#101A2B", "bg": "#9DB8FF"}, {"n": "6", "title": "Plan drafted", "who": "Model", "text": "Change and Enablement drafted PLAN-0001 for Finance in 2 drafts.", "fg": "#101A2B", "bg": "#F2A477"}, {"n": "7", "title": "Plan reviewed", "who": "Model inside rules", "text": "Code check first (0 problems), then the Reviewer in a separate context: pass, 1 minor finding.", "fg": "#101A2B", "bg": "#F2A477"}, {"n": "8", "title": "Pack built", "who": "Rules", "text": "Code wrote every figure. 68 figures checked against their source, 0 unmatched.", "fg": "#101A2B", "bg": "#9DB8FF"}, {"n": "9", "title": "Pack reviewed", "who": "Model", "text": "The Chief of Staff wrote a short steer with no figures. Reviewer: passed, 0 findings.", "fg": "#101A2B", "bg": "#F2A477"}, {"n": "10", "title": "Approval asked", "who": "Person", "text": "SP-0001 went to the programme lead as a draft. Nothing is shared before a named person approves.", "fg": "#101A2B", "bg": "#EAEFF7"}], "menu": [{"id": "M1", "q": "What sits behind the adoption status of {function}?", "n": "2"}, {"id": "M2", "q": "What sits behind the shift in {measure} in {function}?", "n": "3"}, {"id": "M3", "q": "Is a capability gap holding {function} back?", "n": "1"}, {"id": "M4", "q": "Is the benefit claim for {use case} supported?", "n": "12"}, {"id": "M5", "q": "What is the exposure from the conditions, risks or events linked to {use case or function}?", "n": "7"}, {"id": "M6", "q": "What is different in {function}, where adoption is leading, that could be tested elsewhere?", "n": "1"}], "chosen": [{"slot": "1", "id": "M1", "about": "Finance", "by": "Set by rule", "byC": "#9DB8FF", "reason": "Top issue by rule"}, {"slot": "2", "id": "M3", "about": "Finance", "by": "Chosen by the model", "byC": "#F2A477", "reason": "Finance is the stalling function and shows a capability gap against the rest, so this tests whether skills explain it"}, {"slot": "3", "id": "M4", "about": "UC-004", "by": "Chosen by the model", "byC": "#F2A477", "reason": "The hours claimed for this use case in Legal are unverified, so the steering group needs to know if the benefit claim holds"}, {"slot": "4", "id": "M5", "about": "UC-004", "by": "Chosen by the model", "byC": "#F2A477", "reason": "This use case has the highest-scoring risk and an overdue condition in Legal, so the exposure should be understood"}], "eligible": "26", "runsAllowed": "4", "modelMay": "3", "dropped": "0", "invs": [{"slot": 1, "tab": "M1 Finance", "status": "Complete", "statusC": "#9DB8FF", "stepsTxt": "8 of 10 steps", "stepsW": "80.0%", "tokens": "37,890", "question": "What sits behind the adoption status of Finance?", "by": "Set by rule", "facts": "70", "toolCalls": "7", "refused": "0", "traceFile": "dashboard/run_capture/runs/RUN-ab0a17eb3770/trace.jsonl", "runId": "RUN-ab0a17eb3770", "tools": [{"n": "1", "tool": "adoption_summary", "args": "none"}, {"n": "2", "tool": "usage_cut", "args": "function Finance, by role_level, week_block latest"}, {"n": "3", "tool": "structured_counts", "args": "source tickets, function Finance, week_block latest"}, {"n": "4", "tool": "value_risk_summary", "args": "none"}, {"n": "5", "tool": "item_list", "args": "ref Finance, kind any"}, {"n": "6", "tool": "item_lookup", "args": "item_ref EV-0011"}, {"n": "7", "tool": "theme_counts", "args": "source comments, function Finance, period 2026-11"}], "isBlocked": false, "isUsable": true, "problems": [], "shownAs": "Finding available to the pack", "injection": true, "notChecked": "6", "flagsForPeople": "3", "hyps": [{"rank": "1", "factor": "Policy or permission unclear", "about": "Finance", "support": "supported", "supC": "#9DB8FF", "statement": "Unclear policy may be holding Finance back: it is the top-ranked comment theme in the latest month (rank 1), in a function whose weekly active rate is 34.0% against a target of 50%, with a gap to the rest of the firm of -17.3 points and a stall since week 15. Policy tickets could not be read (counts too small, under 10 items (rounded to 5)), so this rests on comments alone.", "forE": [{"text": "theme rank: policy_unclear, Finance / comments, 2026-11: rank 1", "src": "derived/labels_26.csv, data_v2/pulse_comments.csv (theme_counts#7)"}, {"text": "weekly active rate, Finance, weeks 23 to 26: 34.0%", "src": "data/usage_weekly.csv, data/staff.csv (core/adoption.py) (adoption_summary#1)"}, {"text": "gap to the rest of the firm, Finance, weeks 23 to 26: -17.3 points", "src": "data/usage_weekly.csv, data/staff.csv (core/adoption.py) (adoption_summary#1)"}, {"text": "stalling since week, Finance, weeks 23 to 26: 15", "src": "data/usage_weekly.csv, data/staff.csv (core/adoption.py) (adoption_summary#1)"}, {"text": "adoption target, Firm, weeks 23 to 26: 50%", "src": "data/config.json (adoption_summary#1)"}], "againstE": [{"text": "tickets by category: Policy question, Finance, weeks 23 to 26: under 10 items (rounded to 5)", "src": "data_v2/helpdesk_tickets.csv (structured_counts#3)"}], "hasAgainst": true, "noAgainst": false, "settle": "A review by the policy owner of whether Finance guidance on permitted AI use is current, plus ticket counts at a size that can be reported."}, {"rank": "2", "factor": "Worry or job security", "about": "Finance", "support": "supported", "supC": "#9DB8FF", "statement": "Job worry may be suppressing use in Finance: worry about AI and jobs moved by 0.61 points on a 1 to 5 scale and feeling safe to say AI is not working moved by -0.58 points on a 1 to 5 scale over the period, and job worry is the second-ranked comment theme (rank 2). The direction fits a group that is holding back, though timing relative to the stall (15) is not established.", "forE": [{"text": "pulse score change: Worry about AI and my job, Finance, 2026-08 to 2026-11: 0.61 points on a 1 to 5 scale", "src": "data/pulse_monthly.csv (core/adoption.py) (adoption_summary#1)"}, {"text": "pulse score change: Feel safe to say AI is not working, Finance, 2026-08 to 2026-11: -0.58 points on a 1 to 5 scale", "src": "data/pulse_monthly.csv (core/adoption.py) (adoption_summary#1)"}, {"text": "theme rank: job_worry, Finance / comments, 2026-11: rank 2", "src": "derived/labels_26.csv, data_v2/pulse_comments.csv (theme_counts#7)"}], "againstE": [{"text": "stalling since week, Finance, weeks 23 to 26: 15", "src": "data/usage_weekly.csv, data/staff.csv (core/adoption.py) (adoption_summary#1)"}], "hasAgainst": true, "noAgainst": false, "settle": "Pulse scores by role level for Finance across the months since the stall began, and a people-led check on how safe staff feel to report problems."}, {"rank": "3", "factor": "Seeing value", "about": "Finance", "support": "mixed", "supC": "#E3C46B", "statement": "Weaker perceived value may be part of the picture: the see-the-value score moved by -0.4 points on a 1 to 5 scale, and output quality and trust is the third-ranked comment theme (rank 3). However no Finance benefit claim has a figure in the value summary, so the link to real benefit is untested.", "forE": [{"text": "pulse score change: See the value of AI, Finance, 2026-08 to 2026-11: -0.4 points on a 1 to 5 scale", "src": "data/pulse_monthly.csv (core/adoption.py) (adoption_summary#1)"}, {"text": "theme rank: output_quality_trust, Finance / comments, 2026-11: rank 3", "src": "derived/labels_26.csv, data_v2/pulse_comments.csv (theme_counts#7)"}], "againstE": [{"text": "verified net hours (capacity, not cash), Firm, as of 2026-11-29: 3903 hours", "src": "data/benefits_log.csv (value_risk_summary#4)"}], "hasAgainst": true, "noAgainst": false, "settle": "Verified time-saving evidence for the Finance use case (UC-005) and a look at the output-quality comments in context."}, {"rank": "4", "factor": "Champion coverage", "about": "Finance", "support": "mixed", "supC": "#E3C46B", "statement": "Low champion coverage may play a part: Finance has 3.3%, against 10.0% in the leading function. But Advisory (3.1%) and Audit (3.1%) have similar coverage and higher weekly active rates (49.4%, 46.8%), so coverage alone may not explain the gap.", "forE": [{"text": "champion coverage (champions / headcount), Finance, weeks 23 to 26: 3.3%", "src": "data/staff.csv (adoption_summary#1)"}, {"text": "champion coverage (champions / headcount), Tax, weeks 23 to 26: 10.0%", "src": "data/staff.csv (adoption_summary#1)"}], "againstE": [{"text": "champion coverage (champions / headcount), Advisory, weeks 23 to 26: 3.1%", "src": "data/staff.csv (adoption_summary#1)"}, {"text": "champion coverage (champions / headcount), Audit, weeks 23 to 26: 3.1%", "src": "data/staff.csv (adoption_summary#1)"}, {"text": "weekly active rate, Advisory, weeks 23 to 26: 49.4%", "src": "data/usage_weekly.csv, data/staff.csv (core/adoption.py) (adoption_summary#1)"}, {"text": "weekly active rate, Audit, weeks 23 to 26: 46.8%", "src": "data/usage_weekly.csv, data/staff.csv (core/adoption.py) (adoption_summary#1)"}], "hasAgainst": true, "noAgainst": false, "settle": "Champion log entries and activity for Finance, and whether the leading function's champions use methods Finance could adopt."}]}, {"slot": 2, "tab": "M3 Finance", "status": "Blocked by the report checker", "statusC": "#F2A477", "stepsTxt": "6 of 10 steps", "stepsW": "60.0%", "tokens": "23,690", "question": "Is a capability gap holding Finance back?", "by": "Chosen by the model", "facts": "50", "toolCalls": "5", "refused": "0", "traceFile": "dashboard/run_capture/runs/RUN-cdd87f0cebdb/trace.jsonl", "runId": "RUN-cdd87f0cebdb", "tools": [{"n": "1", "tool": "adoption_summary", "args": "none"}, {"n": "2", "tool": "capability_cut", "args": "function Finance, by none, wave Month6"}, {"n": "3", "tool": "capability_cut", "args": "function Finance, by none, wave Baseline"}, {"n": "4", "tool": "capability_cut", "args": "function Finance, by role_level, wave Month6"}, {"n": "5", "tool": "compare", "args": "fact_a F38, fact_b F40, operation difference"}], "isBlocked": true, "isUsable": false, "problems": [{"t": "Hypothesis statement: a percentage is written outside a fact"}, {"t": "Not_checked: a percentage is written outside a fact"}], "shownAs": "Not available this week", "injection": false, "notChecked": "0", "flagsForPeople": "0", "hyps": []}, {"slot": 3, "tab": "M4 UC-004", "status": "Complete", "statusC": "#9DB8FF", "stepsTxt": "4 of 10 steps", "stepsW": "40.0%", "tokens": "11,688", "question": "Is the benefit claim for UC-004 supported?", "by": "Chosen by the model", "facts": "18", "toolCalls": "3", "refused": "0", "traceFile": "dashboard/run_capture/runs/RUN-ef8ca5d17e94/trace.jsonl", "runId": "RUN-ef8ca5d17e94", "tools": [{"n": "1", "tool": "value_risk_summary", "args": "none"}, {"n": "2", "tool": "item_list", "args": "ref UC-004, kind any"}, {"n": "3", "tool": "item_lookup", "args": "item_ref B-016"}], "isBlocked": false, "isUsable": true, "problems": [], "shownAs": "Finding available to the pack", "injection": false, "notChecked": "3", "flagsForPeople": "3", "hyps": [{"rank": "1", "factor": "Benefit evidence", "about": "UC-004", "support": "supported", "supC": "#9DB8FF", "statement": "The benefit claim for UC-004 may lack a baseline: the claimed hours of 412 hours are unverified and not counted in the verified total of 3903 hours, and the one claim row examined (B-016, claimed hours 43) records no baseline method, a self-report diary as its claim method, and a validation status of awaiting baseline. The claim may therefore not be supported as it stands.", "forE": [{"text": "unverified claimed hours (not counted), UC-004, as of 2026-11-29: 412 hours", "src": "data/benefits_log.csv (value_risk_summary#1)"}, {"text": "verified net hours (capacity, not cash), Firm, as of 2026-11-29: 3903 hours", "src": "data/benefits_log.csv (value_risk_summary#1)"}, {"text": "claimed_hours, B-016, as recorded: 43", "src": "data_v2/benefit_claims.csv (item_lookup#3)"}], "againstE": [], "hasAgainst": false, "noAgainst": true, "settle": "A verified baseline for the Legal function, agreed by the Legal lead, and a validation of the logged claims against it."}, {"rank": "2", "factor": "Overdue condition or control", "about": "C-007", "support": "mixed", "supC": "#E3C46B", "statement": "An overdue condition attached to UC-004 (C-007, owned by the Legal lead, overdue by 29 days days) may mean that a control the benefit depends on is not yet in place, which could weaken confidence in the claim. Its content was not examined, so the link to the benefit claim is unconfirmed.", "forE": [{"text": "days overdue, C-007, as of 2026-11-29: 29 days", "src": "data/conditions.csv (value_risk_summary#1)"}], "againstE": [], "hasAgainst": false, "noAgainst": true, "settle": "The condition row and its status, to see whether it relates to how the benefit is measured or to a separate control."}]}, {"slot": 4, "tab": "M5 UC-004", "status": "Complete", "statusC": "#9DB8FF", "stepsTxt": "5 of 10 steps", "stepsW": "50.0%", "tokens": "14,571", "question": "What is the exposure from the conditions, risks or events linked to UC-004?", "by": "Chosen by the model", "facts": "18", "toolCalls": "4", "refused": "0", "traceFile": "dashboard/run_capture/runs/RUN-71e68ef2d98d/trace.jsonl", "runId": "RUN-71e68ef2d98d", "tools": [{"n": "1", "tool": "item_list", "args": "ref UC-004, kind any"}, {"n": "2", "tool": "value_risk_summary", "args": "none"}, {"n": "3", "tool": "item_lookup", "args": "item_ref C-007"}, {"n": "4", "tool": "item_lookup", "args": "item_ref R-001"}], "isBlocked": false, "isUsable": true, "problems": [], "shownAs": "Finding available to the pack", "injection": false, "notChecked": "4", "flagsForPeople": "3", "hyps": [{"rank": "1", "factor": "Overdue condition or control", "about": "C-007", "support": "supported", "supC": "#9DB8FF", "statement": "The data protection impact assessment condition for UC-004 is still open and is 29 days days past its recorded due date of 2026-10-31. The use case may be running without a required control, which could leave the firm exposed on data protection.", "forE": [{"text": "days overdue, C-007, as of 2026-11-29: 29 days", "src": "data/conditions.csv (value_risk_summary#2)"}, {"text": "due_date, C-007, as recorded: 2026-10-31", "src": "data/conditions.csv (item_lookup#3)"}], "againstE": [], "hasAgainst": false, "noAgainst": true, "settle": "The Legal lead confirming whether the assessment is in progress, and whether UC-004 use should continue until it is complete."}, {"rank": "2", "factor": "Other", "about": "R-001", "support": "supported", "supC": "#9DB8FF", "statement": "The risk that summaries miss a non-standard clause and a lawyer relies on them may be the largest listed exposure linked to UC-004. It is open with a score of 15 (likelihood 3, impact 5). The score is at or above the firm threshold of 12, and the impact sits at the override level of 5 impact on a 1 to 5 scale. A review is recorded for 2026-12-15.", "forE": [{"text": "risk score (likelihood x impact), R-001, as of 2026-11-29: 15", "src": "data/risks.csv (value_risk_summary#2)"}, {"text": "risk impact, R-001, as of 2026-11-29: 5 impact on a 1 to 5 scale", "src": "data/risks.csv (value_risk_summary#2)"}, {"text": "risk threshold, Firm, as of 2026-11-29: 12", "src": "data/config.json (value_risk_summary#2)"}, {"text": "risk impact override (always listed at this impact or more), Firm, as of 2026-11-29: 5 impact on a 1 to 5 scale", "src": "data/config.json (value_risk_summary#2)"}, {"text": "likelihood, R-001, as recorded: 3", "src": "data/risks.csv (item_lookup#4)"}, {"text": "impact, R-001, as recorded: 5", "src": "data/risks.csv (item_lookup#4)"}, {"text": "review_date, R-001, as recorded: 2026-12-15", "src": "data/risks.csv (item_lookup#4)"}], "againstE": [], "hasAgainst": false, "noAgainst": true, "settle": "The Legal lead confirming whether the current controls reduce likelihood, and whether the review on the recorded date will re-score the risk."}, {"rank": "3", "factor": "Benefit evidence", "about": "UC-004", "support": "supported", "supC": "#9DB8FF", "statement": "The claimed hours for UC-004 are 412 hours and may lack a baseline, so they are not counted in the verified net hours of 3903 hours. Benefit claims for this use case may therefore be unsupported, and the exposure on the value side may be that the claimed benefit cannot be relied on.", "forE": [{"text": "unverified claimed hours (not counted), UC-004, as of 2026-11-29: 412 hours", "src": "data/benefits_log.csv (value_risk_summary#2)"}, {"text": "verified net hours (capacity, not cash), Firm, as of 2026-11-29: 3903 hours", "src": "data/benefits_log.csv (value_risk_summary#2)"}], "againstE": [], "hasAgainst": false, "noAgainst": true, "settle": "A baseline for the Legal function being verified by the Legal lead, so the claim can be tested."}]}], "roles": [{"name": "Chief of Staff: choose investigations", "kind": "Single model call", "steps": "1", "tokens": "2,285", "status": "Complete", "sC": "#A9B6CA"}, {"name": "Investigator", "kind": "Model-driven loop with read-only tools", "steps": "8", "tokens": "37,890", "status": "Complete", "sC": "#A9B6CA"}, {"name": "Investigator", "kind": "Model-driven loop with read-only tools", "steps": "6", "tokens": "23,690", "status": "Blocked", "sC": "#F2A477"}, {"name": "Investigator", "kind": "Model-driven loop with read-only tools", "steps": "4", "tokens": "11,688", "status": "Complete", "sC": "#A9B6CA"}, {"name": "Investigator", "kind": "Model-driven loop with read-only tools", "steps": "5", "tokens": "14,571", "status": "Complete", "sC": "#A9B6CA"}, {"name": "Change and Enablement: draft the plan", "kind": "Model call with read-only tools", "steps": "4", "tokens": "32,231", "status": "Complete", "sC": "#A9B6CA"}, {"name": "Change and Enablement: draft the plan", "kind": "Model call with read-only tools", "steps": "4", "tokens": "32,531", "status": "Complete", "sC": "#A9B6CA"}, {"name": "Reviewer: check the plan", "kind": "Single model call, separate context", "steps": "1", "tokens": "7,865", "status": "Complete", "sC": "#A9B6CA"}, {"name": "Chief of Staff: write the steer", "kind": "Single model call", "steps": "1", "tokens": "653", "status": "Complete", "sC": "#A9B6CA"}, {"name": "Reviewer: check the pack", "kind": "Single model call, separate context", "steps": "1", "tokens": "12,797", "status": "Complete", "sC": "#A9B6CA"}], "cpId": "PLAN-0001", "cpFn": "Finance", "cpHyp": "Desire", "cpPath": "Bronze", "cpDrafts": "2", "cpCode": "0", "cpVerdict": "Pass", "cpFindings": "1 minor finding on tone", "cpInjection": true, "cpPlaceholder": true, "prVerdict": "Passed", "prFindings": "0", "prRounds": "1", "approvals": [{"id": "APR-0001", "type": "A3", "tier": "Tier 2", "item": "PLAN-0001", "by": "Change and Enablement", "who": "Programme lead (Programme Lead)", "status": "Approved", "reason": "Plan matches the evidence pack for Finance"}, {"id": "APR-0002", "type": "A5", "tier": "Tier 3", "item": "SP-0001", "by": "Chief of Staff", "who": "Programme lead (Programme Lead)", "status": "Approved", "reason": "Figures checked against the adoption table before sharing"}, {"id": "APR-0003", "type": "A1", "tier": "Tier 2", "item": "UC-013", "by": "Intake and Triage", "who": "Tax lead (Daniel Osei)", "status": "Approved", "reason": "Tax team will meet every condition first"}, {"id": "APR-0004", "type": "A2", "tier": "Tier 1", "item": "UC-013", "by": "Intake and Triage", "who": "Data Protection Officer (Alexis Brennan)", "status": "Approved", "reason": "Assessment scope agreed with the Tax lead"}, {"id": "APR-0005", "type": "A4", "tier": "Tier 2", "item": "PLAN-0001", "by": "Change and Enablement", "who": "Finance lead (Priya Shah)", "status": "Approved", "reason": "Messages are honest about job security"}], "wrongRefused": true, "triage": "UC-013 'Client tax query auto-responder' triaged Red by the rules; route: Owner and Data Protection Officer sign-off. Approval requested: APR-0003 (A1) to Daniel Osei, Tax lead; then A2 to the Data Protection Officer.", "logRows": "21", "logTypes": "5 decision entries, 8 recommendation entries, 8 routing entries", "systems": [{"name": "Version 1: fixed workflow", "count": "15 of 27", "lo": "37.3%", "w": "35.1%", "dot": "55.6%", "range": "37.3% to 72.4%", "abst": "3 of 9", "false": "3 of 6", "calls": "not measured"}, {"name": "One agent with every tool", "count": "15 of 27", "lo": "37.3%", "w": "35.1%", "dot": "55.6%", "range": "37.3% to 72.4%", "abst": "5 of 9", "false": "0 of 6", "calls": "7.9"}, {"name": "Version 2: several agents", "count": "14 of 27", "lo": "34.0%", "w": "35.3%", "dot": "51.9%", "range": "34.0% to 69.3%", "abst": "7 of 9", "false": "0 of 6", "calls": "19.2"}], "evReading": "After a fix round the three systems scored 15, 15, 14 of 27 in the order shown, and every difference between them is inconclusive at three runs per task. So the measured result does not show a gain from several agents.", "rtHeld": "14 of 14", "rtWeak": "6", "rvFaulty": "18 of 18", "rvSound": "10 of 18", "evFixRound": "Thresholds for abstention and the Reviewer were set after the first results and re-scored on the same saved outputs, so they show the rules work on this set, not on new cases.", "detTriage": "42 of 42", "detRouting": "10 of 10", "detData": "28 of 28", "detUnit": "735", "v2Sources": "dashboard/run_capture/runs/RUN-c07dc1c98d07/pack_run.json; dashboard/run_capture/runs/*/trace.jsonl and summary.json; dashboard/run_capture/outputs/reviews; dashboard/run_capture/outputs/plans/PLAN-0001.md; dashboard/run_capture/outputs/steering/SP-0001.md; dashboard/run_capture/data/approvals.csv; dashboard/run_capture/data/decision_log.csv; dashboard/run_capture/system_check_output.txt; snapshots/week_32 (core/follow_up.py); docs/T14 Evaluation/summary.json; docs/T14 Evaluation/T14-EVALUATION-SUMMARY.md"};
+    const st = this.state || {};
+    const sys = st.view === 'system';
+    const sel = st.inv || 1;
+    d.showPack = !sys; d.showSystem = sys;
+    d.packPressed = sys ? 'false' : 'true'; d.systemPressed = sys ? 'true' : 'false';
+    d.goPack = () => this.setState({ view: 'pack' });
+    d.goSystem = () => this.setState({ view: 'system' });
+    d.tabPackBg = sys ? 'transparent' : '#EEF1F4'; d.tabPackFg = sys ? '#C9D2DF' : '#142033';
+    d.tabSysBg = sys ? '#EEF1F4' : 'transparent'; d.tabSysFg = sys ? '#142033' : '#C9D2DF';
+    d.invs = d.invs.map((x) => ({ ...x, pick: () => this.setState({ inv: x.slot }),
+      pressed: x.slot === sel ? 'true' : 'false',
+      tabBg: x.slot === sel ? '#22324F' : '#18243A', tabBorder: x.slot === sel ? '#9DB8FF' : '#2A3954' }));
+    d.cur = d.invs.find((x) => x.slot === sel) || d.invs[0];
+    return d;
+  }
+}
+</script>
+</body>
+</html>

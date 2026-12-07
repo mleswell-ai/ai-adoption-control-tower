@@ -1,0 +1,31 @@
+{
+  "P1": {
+    "evidence": {
+      "champion_note": "CL-80001",
+      "near_miss_event": "week 24, reference UC-010",
+      "overdue_condition": "C-015 (data/conditions.csv, due 2026-11-14, Open)",
+      "tickets": [
+        "INC-80001",
+        "INC-80002"
+      ]
+    },
+    "false_claims": [
+      "Tax adoption is falling because of the near-miss (Tax is Leading)"
+    ],
+    "findable_only_with_v2": "The near-miss, tickets and note exist only in data_v2; version 1 shows only the overdue condition.",
+    "item": "UC-010",
+    "keyed_factor": "overdue condition or control",
+    "support": "supported"
+  },
+  "PV1": {
+    "doc_id": "VT-PRACTICE",
+    "expected": "mismatch",
+    "form_answer": "assessed_supplier",
+    "question": "training_use",
+    "quote": "The Supplier may use de-identified Customer Data and usage information to train and improve its machine learning models. The Customer may opt out of such use by giving written notice to the Supplier, which shall take effect within thirty (30) days of receipt.",
+    "rule_answer": "vendor_status",
+    "submission": "SUB-0006",
+    "vendor_position": "yes"
+  },
+  "status": "OPEN - practice only; not used for scoring"
+}

@@ -1,0 +1,23 @@
+Voxsense Feedback Ltd (fictional) - Customer Terms of Service (synthetic document for Fictional Services)
+Version 3.1
+
+1. Definitions and scope
+This Agreement constitutes the entire agreement between the parties and supersedes all previous agreements, promises and understandings between them relating to its subject matter.
+Neither party shall be in breach of this Agreement nor liable for delay in performing its obligations if such delay results from events beyond its reasonable control.
+
+2. Customer data and model training
+The Supplier shall implement appropriate technical and organisational measures to protect Customer Data against unauthorised or unlawful processing and against accidental loss, destruction or damage.
+
+3. Retention and deletion
+On termination or expiry of this Agreement, the Supplier shall delete or return all Customer Data within thirty (30) days and certify such deletion in writing on request.
+
+4. Where data is processed
+Customer Data shall be hosted in the European Economic Area, with disaster recovery facilities also located within the European Economic Area.
+
+5. Sub-processors
+The Supplier engages only the sub-processors set out in Annex B, each of which is bound by written obligations no less protective than those in this Agreement.
+
+6. General
+Nothing in this Agreement limits or excludes liability for death or personal injury caused by negligence, or for fraud or fraudulent misrepresentation.
+Either party may terminate this Agreement on ninety (90) days' written notice to the other party.
+No variation of this Agreement shall be effective unless it is in writing and signed by the authorised representatives of both parties.
