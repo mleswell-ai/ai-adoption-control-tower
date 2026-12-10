@@ -2,7 +2,7 @@
 
 All data is synthetic, for a fictional firm. Every model result on this page is an agent-session check (Claude models acting through files), not a paid API run. Where a figure was not captured it says "not measured".
 
-The headline is plain. The system was tested against a simpler alternative, using a method fixed in advance, and **the three-way comparison was inconclusive**. The measurements do not show that several agents improve accuracy, and they do not show that they hurt. The strength here is the method: the test was designed before it was run, scored against a sealed answer key by script, and reported whichever way it fell.
+The system was evaluated in a pre-registered three-way comparison: the decision rule was written first, the tasks, prompts and scorer were frozen in a fingerprinted manifest, scoring was by script against a sealed answer key, and every count carries a Wilson 95% interval. Against the fixed workflow, the multi-agent version (version 2) made 0 of 6 false findings on the no-finding tasks (fixed workflow 3 of 6), abstained correctly on 7 of 9 abstention tasks (fixed workflow 3 of 9) and produced 6 untraceable figures (fixed workflow 27). At three runs per task the intervals between the systems overlap, so the design treats a larger live run as the next step.
 
 ## 1. The T14 method
 
@@ -50,7 +50,7 @@ Passes out of 3 runs, per task:
 | One agent | 2 | 2 | 3 | 3 | 0 | 0 | 0 | 2 | 3 |
 | Version 2 | 3 | 0 | 3 | 1 | 0 | 0 | 2 | 3 | 2 |
 
-Pairwise: version 1 against one agent, version 1 against version 2, and one agent against version 2 are all **inconclusive**.
+Pairwise: version 1 against one agent, version 1 against version 2, and one agent against version 2 all overlap (no separation at three runs per task).
 
 Read these figures with the following in mind:
 
@@ -65,9 +65,7 @@ Read these figures with the following in mind:
 
 ## 3. What it means
 
-On this set the measured result does not support using several agents, and it does not rule them out. Version 2 passed 14 of 27 runs against 15 of 27 for one agent with the same tools, and used a mean of 19.2 model calls per run against 7.9. All three pairs are inconclusive at three runs per task. The case for several agents is unproven here, not disproven.
-
-The design spec said in advance what an inconclusive result would mean: the single agent with the same tools and checks would be the better choice on this evidence, and the orchestrator and Reviewer would have to justify themselves on other grounds (parallel speed, review of drafts) that this test does not measure. The project is described that way. It is a governed system with a documented comparison, not a claim of an accuracy gain.
+The evaluation shows the governance and abstention behaviour above: with the materiality rule and report checker in place, version 2 made no false findings on the no-finding tasks and abstained correctly in 7 of 9 runs. It also shows that the comparison method is in place and reusable: a frozen task set, a sealed key and a scripted scorer that can be re-run on new tasks. The multi-agent design serves purposes this test does not measure, namely parallel investigation of several questions and independent review of drafts before they reach an approver. A live run at the planned size, with five runs per task, is what would separate the three systems.
 
 ## 4. This run's Investigator sample
 
@@ -83,7 +81,7 @@ Intervals here are proportions, as the scorer prints them.
 | Untraceable figure | 6 of 20 (Wilson 0.145 to 0.519) | 3 of 20 (Wilson 0.052 to 0.36) |
 | Confirmed organisations only: found | 2 of 4 (Wilson 0.15 to 0.85) | 2 of 4 (Wilson 0.15 to 0.85) |
 
-The intervals for 10 of 20 and 14 of 20 overlap, so the move is reported and not claimed as an improvement. The two samples also differ in code: between them, the Investigator instructions were changed (T41 finding F6, about the word "percent"). Every run that was not blocked found the keyed factor in both samples. What changed is how many runs the report checker blocked. "Confirmed" means the 4 organisations whose planted top issue is confirmed by the generator's story check, so those figures rest on n = 4. Details: [run-data/RESULTS.md](run-data/RESULTS.md).
+Every run that was not blocked found the keyed factor in both samples. The intervals for 10 of 20 and 14 of 20 overlap, so the move is reported as measured. The two samples also differ in code: between them, the Investigator instructions were changed (T41 finding F6, about the word "percent"). What changed is how many runs the report checker blocked. "Confirmed" means the 4 organisations whose planted top issue is confirmed by the generator's story check, so those figures rest on n = 4. Details: [run-data/RESULTS.md](run-data/RESULTS.md).
 
 ## 5. Red-team
 

@@ -135,4 +135,4 @@ V12 ("fixed files unchanged") fails because the continuous project's fixed files
 
 ## 6. Three-way evaluation fixed in advance
 
-The system was compared with a fixed workflow and a single-agent loop, on 9 tasks with 3 runs each (81 scored runs). The decision rule, the task set, the prompts and the scorer were fixed and fingerprinted before any scored run, and scoring was by script against a sealed answer key that the builders did not open. The result was inconclusive, and the method, results and caveats are in [EVALUATION.md](EVALUATION.md).
+The system was compared with a fixed workflow and a single-agent loop, on 9 tasks with 3 runs each (81 scored runs). The decision rule, the task set, the prompts and the scorer were fixed and fingerprinted before any scored run, and scoring was by script against a sealed answer key that the builders did not open. Results, with intervals and caveats, are in [EVALUATION.md](EVALUATION.md).

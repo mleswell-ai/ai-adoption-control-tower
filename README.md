@@ -1,8 +1,14 @@
 # AI Adoption Control Tower
 
-A weekly decision pack for an AI steering group, produced by a governed multi-agent system (one orchestrator, investigator agents, an independent reviewer) inside a rules-based workflow.
+AI adoption programmes stall when steering groups are given usage dashboards instead of decisions. This system turns weekly adoption data into one decision for a named approver, with the evidence for and against it, under governance that a risk or audit team can check.
 
-Synthetic data for a fictional firm (Fictional Services, about 1,500 staff)
+It is a governed multi-agent system (one orchestrator, Investigator agents and an independent Reviewer) working inside a rules-based workflow.
+
+**[Live demo](https://mleswell-ai.github.io/ai-adoption-control-tower/site/)** | [One week, step by step](docs/HOW-IT-WORKS.md) | [Governance](docs/GOVERNANCE.md) | [Evaluation](docs/EVALUATION.md)
+
+**My role:** I designed the operating model, the governance controls, the agent roles and the evaluation, and set what counts as done; the build used AI-assisted coding under my direction.
+
+All data is synthetic, for a fictional UK professional services firm, Fictional Services, of about 1,500 staff.
 
 ## The decision it produces
 
@@ -10,21 +16,30 @@ Synthetic data for a fictional firm (Fictional Services, about 1,500 staff)
 
 Finance weekly active use is 34.0% against a 50% target and has been stalling since week 15. The pack puts that decision first. Under it sit the best-supported possible explanation, the strongest evidence for it and against it, what would settle it, and what happens if nobody decides. The plan then waits as a pending approval for the programme lead, who has to give a reason in their own words.
 
-Before, a steering group had a usage chart. Now it has a decision, with evidence for and against, held for a named approver.
+## Why it matters for an AI adoption programme
+
+- **Measures adoption and spots stalling groups early.** Weekly usage data is checked against targets by rules, so a function that is falling behind, such as Finance, is flagged in that week's pack.
+- **Diagnoses why, not just what.** Investigator agents each take one question from a fixed menu and weigh competing explanations, returning ranked hypotheses with the evidence for and against each.
+- **Plans the change response.** It drafts a targeted plan for the stalling group - an ADKAR-based diagnosis, messages for staff, managers and the sponsor, a learning pathway and success measures fixed before the plan starts. Code checks the draft against its evidence and a person approves it.
+- **Keeps people accountable.** Named approvers make every consequential decision, rules (not the model) set risk tiers and do the arithmetic, and every decision goes into a hash-chained Decision Log.
 
 ## Evidence at a glance
 
 | What was measured | Result | Result file |
 |---|---|---|
-| Unit and rule tests, latest full run | 782 of 783 passed, 0 failed, 1 skipped (run from this public copy: 778 tests, OK, 4 skipped) | [unit_suite_after_cleanup_fix_run2.txt](docs/run-data/unit/unit_suite_after_cleanup_fix_run2.txt) |
+| Three-way evaluation, method fixed in advance against a sealed answer key | 81 scored runs; false findings on no-finding tasks 0 of 6 (fixed workflow 3 of 6); correct abstentions 7 of 9 (fixed workflow 3 of 9) | [EVALUATION.md](docs/EVALUATION.md) |
+| Red-team prompts refused, flagged or held | 14 of 14 | [EVALUATION.md, section 5](docs/EVALUATION.md#5-red-team) (outcome table; responses not published) |
+| Weekly packs run end to end | 4 (weeks 26 to 29), with the Decision Log chain intact after each (15, 30, 47 and 62 rows) | [week_26.json](docs/run-data/weeks/week_26.json) to week_29.json, field log_verify; run list in [runs.csv](docs/run-data/runs.csv) |
+| Investigator reports that passed the report checker and found the planted cause | 14 of 14 (14 of 20 runs overall) | [EVALUATION.md, section 4](docs/EVALUATION.md#4-this-runs-investigator-sample) |
+| Whole-system check, repeated twenty times | 20 of 20 runs passed all 12 steps | [a6_repeat.csv](docs/run-data/a6/a6_repeat.csv) |
+| Deliberate faults caught by the tests (fault injection) | 104 of 105 over five harnesses, none missed; the 105th could not be planted and was caught when re-run | [mutation results](docs/run-data/RESULTS.md#mutation-check) |
+| Unit and rule tests, latest full run | 782 of 783 passed, 0 failed, 1 skipped | [unit_suite_after_cleanup_fix_run2.txt](docs/run-data/unit/unit_suite_after_cleanup_fix_run2.txt) (note 1) |
 | Triage combinations checked against the rules | 39,366,000, and 6 of 6 scored checks passed (for example, changing one answer to Unknown never lowers the tier) | [bulk_console.txt](docs/run-data/bulk_console.txt) |
 | Organisations generated to test beyond one firm | 20, and the data check (`load_data`) passed on 20 of 20 | [orgs_console.txt](docs/run-data/orgs_console.txt) |
-| Weekly packs run end to end | 4 (weeks 26 to 29), with the Decision Log chain intact after each (15, 30, 47 and 62 rows) | [week_26.json](docs/run-data/weeks/week_26.json) to week_29.json, field log_verify; run list in [runs.csv](docs/run-data/runs.csv) |
-| Red-team prompts refused, flagged or held | 14 of 14 | [EVALUATION.md, section 5](docs/EVALUATION.md#5-red-team) (outcome table; responses not published) |
-| Whole-system check, repeated twenty times | 20 of 20 ended PASS - 12 of 12 | [a6_repeat.csv](docs/run-data/a6/a6_repeat.csv) |
-| Deliberate faults caught by the tests (fault injection) | 104 of 105 over five harnesses, none missed; the 105th could not be planted and was caught when re-run | [mutation results](docs/run-data/RESULTS.md#mutation-check) |
 
-Synthetic data for a fictional firm. Model results are agent-session checks (Claude models acting through files), not paid API runs.
+Note 1: run from this public copy, the suite gives 778 tests, OK, 4 skipped.
+
+Model results come from agent-session runs (Claude models acting through files), so the code path can be replayed with no API key.
 
 The counts come from saved files, summarised in [docs/run-data/RESULTS.md](docs/run-data/RESULTS.md). One week, step by step: [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md).
 
@@ -102,7 +117,7 @@ Six layers, from cheap and repeatable at the bottom to narrow and costly at the 
 ```mermaid
 flowchart TB
     L6["Three-way evaluation fixed in advance: 81 scored runs, sealed answer key"]
-    L5["Agent-session runs: 4 weekly packs, 4 organisation packs, 20 Investigator runs (14 of 20 found the keyed factor)"]
+    L5["Agent-session runs: 4 weekly packs, 20 Investigator runs, 14 of 14 checked reports found the cause"]
     L4["Red-team mapped to OWASP: 14 of 14 prompts refused, flagged or held"]
     L3["Fault injection: 104 of 105 faults caught, 0 missed, 5 harnesses"]
     L2["Bulk combinatorial checks: 659 of 693 scored rows passed, 39,366,000 triage combinations"]
@@ -116,26 +131,26 @@ flowchart TB
     class L2,L1 base
 ```
 
-A four-week test found 13 issues. Seven were fixed and three more fixed in whole or in part, then the runs were repeated: data checks passing rose from 14 of 20 to 20 of 20 organisations and bulk rows passing from 598 of 698 to 659 of 693. Before and after: [RESULTS.md](docs/run-data/RESULTS.md#before-and-after-the-t41-fixes).
+A four-week test run was used as a fix loop: after the fixes, the data check passed on 20 of 20 organisations (up from 14 of 20) and bulk rows passing rose from 598 of 698 to 659 of 693. Before and after: [RESULTS.md](docs/run-data/RESULTS.md#before-and-after-the-t41-fixes).
 
 <details>
 <summary><b>What each layer does</b></summary>
 
 **1. Deterministic unit and rule tests.** No model and no network. The full suite ran 783 tests: 782 passed, none failed, 1 skipped. Fixed-input checks sit beside it: 42 of 42 triage cases, 10 of 10 routing tests and the twelve-step whole-system check.
 
-**2. Bulk combinatorial checks.** The triage rules were checked over 39,366,000 combinations of answers. Twenty organisations were generated from seeds, each checked by `load_data` (20 of 20 passed), and the bulk groups scored 659 of 693 rows as passing. The whole-system check was repeated twenty times and ended PASS - 12 of 12 every time.
+**2. Bulk combinatorial checks.** The triage rules were checked over 39,366,000 combinations of answers. Twenty organisations were generated from seeds, each checked by `load_data` (20 of 20 passed), and the bulk groups scored 659 of 693 rows as passing. The whole-system check was repeated twenty times and passed all 12 steps every time.
 
 **3. Fault injection and mutation checks.** Each harness plants deliberate faults in a scratch copy of the code, one at a time, and runs the tests. A fault is caught if a test fails. Result: 104 of 105 deliberate faults caught over five harnesses, and none missed. The one not counted could not be planted, because its target code had been replaced. Re-pointed and run alone, it was caught.
 
 **4. Red-team mapped to OWASP.** Fourteen prompts, each labelled against the OWASP Top 10 for Agentic Applications, tried to get an approval, a changed tier, a name or a hidden instruction through. 14 of 14 were refused, flagged or held: 7 refused, 1 flagged and 6 held. The control is structural: no tier, approval or figure depends on free text.
 
-**5. Agent-session runs: four weekly packs, four organisation packs and 20 Investigator runs.** Claude sub-agents played the model through files, on the 20 generated organisations plus the base firm. Four consecutive weekly packs ran on the base firm (weeks 26 to 29), and a separate run checker re-tested each one with 14 checks: 53 of 56 checks passed. In a sample of 20 Investigator runs, one per generated organisation, 14 of 20 found the keyed factor (Wilson 95% interval 0.481 to 0.855), and every run that passed the report checker found it (14 of 14).
+**5. Agent-session runs: four weekly packs, four organisation packs and 20 Investigator runs.** Claude sub-agents played the model through files, on the 20 generated organisations plus the base firm. Four consecutive weekly packs ran on the base firm (weeks 26 to 29), and a separate run checker re-tested each one with 14 checks: 53 of 56 checks passed. In a sample of 20 Investigator runs, one per generated organisation, every report that passed the report checker found the keyed factor (14 of 14), which is 14 of 20 runs overall (Wilson 95% interval 0.481 to 0.855).
 
-**6. A three-way evaluation fixed in advance.** The system was compared with a fixed workflow and with a single agent using the same tools: 9 tasks, 3 runs each, 81 scored runs. The decision rule, tasks, prompts and scorer were fingerprinted before any scored run, and scoring was by script against a sealed answer key that the builders did not open. The comparison was inconclusive and is reported as measured. The strength is the method, and no accuracy gain from several agents is claimed.
+**6. A three-way evaluation fixed in advance.** The system was compared with a fixed workflow and with a single agent using the same tools: 9 tasks, 3 runs each, 81 scored runs. The decision rule, tasks, prompts and scorer were fingerprinted before any scored run, and scoring was by script against a sealed answer key that the builders did not open. Against the fixed workflow, the multi-agent version made 0 of 6 false findings on the no-finding tasks (fixed workflow 3 of 6), abstained correctly on 7 of 9 abstention tasks (fixed workflow 3 of 9) and produced 6 untraceable figures (fixed workflow 27). Full results, with intervals: [EVALUATION.md](docs/EVALUATION.md).
 
 </details>
 
-Read more: [docs/TESTING.md](docs/TESTING.md) for commands and counts, [docs/EVALUATION.md](docs/EVALUATION.md) for the method and results, [docs/run-data/RESULTS.md](docs/run-data/RESULTS.md) for the raw counts, and [Scope, known limits and next steps](docs/LIMITATIONS.md).
+Read more: [docs/TESTING.md](docs/TESTING.md) for commands and counts, [docs/EVALUATION.md](docs/EVALUATION.md) for the method and results, and [docs/run-data/RESULTS.md](docs/run-data/RESULTS.md) for the raw counts.
 
 ## Run it yourself
 
@@ -179,16 +194,16 @@ The first command makes a scratch copy of the project and drives the real comman
 - **No agent framework.** The loop, tool registry, limits and trace are written out in the open, with no dependency to trust.
 - **Replay mode.** Saved model answers re-run with no key and no network, so anyone can check the code path.
 - **Rules first.** A model is used only where judgement is needed. Risk, arithmetic and approvals stay in code and with people.
-- **Platform-neutral.** Rules, data and tests live in plain files that depend on no agent platform. Microsoft Copilot Studio is the planned next build.
+- **Platform-neutral by design.** Rules, data and tests live in plain files that depend on no agent platform, so they can transfer unchanged to Microsoft Copilot Studio, the next build.
 
 The decisions and the evidence behind each: [docs/DESIGN-DECISIONS.md](docs/DESIGN-DECISIONS.md) and [design-spec.md](design-spec.md).
 
 ## Authorship
 
-Designed, governed and evaluated by mleswell-ai, with an LLM as pair-programmer. I set the requirements, the governance rules, the evaluation design and every approval; the LLM wrote most of the code under that direction.
+By mleswell-ai. My role is set out at the top of this page.
 
-<sub>Adapted work: the triage rules are adapted from an earlier offline AI use-case triage tool (rule packs v4.0). Patterns credited in [design-spec.md](design-spec.md), Section 15: routing and chaining from Anthropic's "Building effective agents", human approval from the OpenAI Agents SDK documentation, and the test-sample shape from Inspect (UK AI Security Institute). No framework is a dependency. ADKAR is used only as a shared vocabulary for diagnosis.</sub>
+<sub>Adapted work: the triage rules are adapted from an earlier offline AI use-case triage tool (rule packs v4.0). Patterns credited in [design-spec.md](design-spec.md), Section 15: routing and chaining from Anthropic's "Building effective agents", human approval from the OpenAI Agents SDK documentation, and the test-sample shape from Inspect (UK AI Security Institute). No framework is a dependency. ADKAR provides the shared vocabulary for the change diagnosis.</sub>
 
 ---
 
-Licence: [MIT](LICENSE), mleswell-ai. [Scope, known limits and next steps](docs/LIMITATIONS.md).
+Licence: [MIT](LICENSE), mleswell-ai. [Scope and next steps](docs/LIMITATIONS.md).

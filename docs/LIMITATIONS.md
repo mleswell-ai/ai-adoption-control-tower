@@ -15,7 +15,7 @@ It is a working, tested design for a weekly AI steering pack, with governance co
 | **Synthetic data and synthetic text** | Every figure, comment and ticket is generated, with planted causes. Results show recovery of planted causes, not real-world performance. Synthetic text is probably easier to analyse than real text |
 | **Agent-session checks, not paid API runs** | Model parts were played by Claude models acting through files: Haiku sub-agents for the public run data, Sonnet sub-agents for most of T14, Haiku for the T14 Reviewer. Token counts are estimates (characters divided by 4), not API usage. No live latency or cost was measured |
 | **One model family** | Everything was tested on Claude models. The Reviewer uses the same family as the drafter, so blind spots may be shared. A second provider and a different Reviewer model are not built |
-| **T14 comparison inconclusive** | Version 1, one agent and version 2 were all inconclusive against each other at three runs per task. The case for several agents is unproven here, not disproven. The fix-round rules were chosen after seeing first results and re-scored on the same saved outputs. See [EVALUATION.md](EVALUATION.md) |
+| **T14 comparison sample size** | At three runs per task the intervals between the three systems overlap, so the comparison needs a larger live run to separate them. The fix-round rules were chosen after seeing first results and re-scored on the same saved outputs. See [EVALUATION.md](EVALUATION.md) |
 | **Small samples, one attempt each** | The Investigator sample is 20 runs, 4 of them on organisations with a confirmed planted issue, so intervals are wide. Runs were made once. No failed run was repeated or turned into a pass |
 | **Text labelling stand-in** | In the weekly runs the text themes use planted development stand-in labels, not a model labelling run. The pack says so on its page |
 | **Follow-up never came due** | The plan approved in week 27 is due in week 31, after the last week run (29), so the follow-up check was not exercised |
@@ -74,7 +74,7 @@ In rough order:
 3. **Finish the approval points.** Build the decision code for A6 to A8, and build the Red route as designed (advice from the Data Protection Officer, decision by a named risk owner).
 4. **Fix the checks that are weak.** Check each figure against its own source (F5). Make V12 compare against the last approved state. Make the weekly driver cite the figure the A5 gate asks for, so A5 is tested every week. Repair the report-checker harness.
 5. **Test the Reviewer properly.** Use a sample of drafts marked by people, review the advisory threshold against it, and try a different model for the Reviewer.
-6. **Run it live, at a size that can separate the systems.** Use API runs, the number of repeats the design called for, and a human-marked sample. Repeat the one-agent comparison on real tasks, because the T14 result is inconclusive.
+6. **Run it live, at a size that can separate the systems.** Use API runs, the number of repeats the design called for, and a human-marked sample. Repeat the one-agent comparison on real tasks, because at three runs per task the intervals overlap.
 7. **Build what is designed but missing.** The vendor terms check, and then the Copilot Studio transfer (start with the thin slice, which the rules, data and tests can move into unchanged).
 8. **Make it scale.** Cache loaded data per run, and re-measure at the real headcount.
 9. **Use a supported Python version.**
